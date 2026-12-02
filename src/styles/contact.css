@@ -1,0 +1,230 @@
+/* Contact page (/contact/), see docs/contact-page-v1.md */
+
+/* 01 Hero: a full-bleed photo with a slow parallax, a soft dark gradient and a large,
+   light title; the three channel cards overlap its foot. -------------------------- */
+.page-contact main { padding-block-start: 0; }
+.contact-hero { padding-block-end: var(--space-9); }
+.contact-hero__band { position: relative; isolation: isolate; display: grid; min-block-size: clamp(34rem, 78vh, 46rem); overflow: hidden; background: var(--c-night); color: var(--c-white); }
+.contact-hero__media { position: absolute; inset: 0; z-index: -2; margin: 0; overflow: hidden; }
+.contact-hero__media picture, .contact-hero__media img { display: block; inline-size: 100%; block-size: 116%; object-fit: cover; object-position: 55% 55%; }
+.contact-hero__media img { transform: translateY(calc(var(--parallax, 0) * -12%)); will-change: transform; }
+.contact-hero__band::before { content: ''; position: absolute; inset: 0; z-index: -1; background:
+  linear-gradient(90deg, rgb(16 15 15 / 0.78) 0%, rgb(16 15 15 / 0.45) 45%, rgb(16 15 15 / 0) 78%),
+  linear-gradient(to bottom, rgb(16 15 15 / 0.55) 0%, rgb(16 15 15 / 0) 26%, rgb(16 15 15 / 0) 60%, rgb(16 15 15 / 0.6) 100%); }
+.contact-hero__inner { display: grid; grid-template-rows: auto 1fr auto; padding-block: calc(var(--header-h) + var(--space-5)) calc(var(--space-9) + var(--space-6)); }
+.contact-hero__crumbs .breadcrumb { margin: 0; color: rgb(255 255 255 / 0.75); }
+.contact-hero__crumbs .breadcrumb [aria-current="page"] { color: var(--c-white); }
+.contact-hero__crumbs .breadcrumb a:hover { color: var(--c-white); text-decoration-color: rgb(255 255 255 / 0.5); }
+.contact-hero__text { align-self: end; max-inline-size: 40rem; }
+.contact-hero__eyebrow { margin-block-end: var(--space-4); font-size: var(--step--1); font-weight: var(--weight-medium); letter-spacing: 0.18em; text-transform: uppercase; color: rgb(255 255 255 / 0.8); }
+.contact-hero__eyebrow span { color: #e8c9a6; }
+.contact-hero__title { font-size: clamp(2.75rem, 1.6rem + 4.6vw, 5.5rem); font-weight: 200; line-height: 1.02; letter-spacing: -0.03em; margin-block-end: var(--space-5); }
+:lang(th) .contact-hero__title { font-weight: 300; letter-spacing: -0.01em; line-height: 1.12; }
+.contact-hero__lead { max-inline-size: 32rem; font-size: var(--step-1); font-weight: var(--weight-light); line-height: var(--leading-body); color: rgb(255 255 255 / 0.82); }
+.contact-hero__badge { position: absolute; inset-block-start: calc(var(--header-h) + var(--space-5)); inset-inline-end: var(--gutter); display: flex; gap: var(--space-3); align-items: center; padding: var(--space-2) var(--space-4); border: 1px solid rgb(255 255 255 / 0.25); border-radius: var(--radius-pill); background: rgb(16 15 15 / 0.35); backdrop-filter: blur(10px); color: var(--c-white); font-size: 0.75rem; }
+.contact-hero__badge .icon { color: #e8c9a6; flex: none; }
+.contact-hero__badge span { display: grid; line-height: 1.35; }
+.contact-hero__badge strong { font-weight: var(--weight-semibold); }
+@media (min-width: 90em) { .contact-hero__badge { inset-inline-end: calc((100vw - var(--container)) / 2); } }
+
+/* Channel cards: white, quiet, with a long soft shadow; LINE stands out in ink. */
+.channels { position: relative; z-index: 1; display: grid; gap: var(--space-3); margin: calc(-1 * var(--space-9)) var(--space-5) 0; }
+.channel { display: grid; grid-template-columns: 2.75rem 1fr auto; gap: var(--space-4); align-items: center; block-size: 100%; padding: var(--space-5); border: 1px solid rgb(31 29 30 / 0.06); border-radius: var(--radius-md); background: var(--color-bg); color: inherit; text-decoration: none; box-shadow: var(--shadow-soft); transition: transform var(--dur-slow) var(--ease-out), box-shadow var(--dur-slow) var(--ease-out), background-color var(--dur-med); }
+.channel:hover { transform: translateY(-3px); box-shadow: var(--shadow-lift); }
+.channel > .icon { align-self: start; color: var(--color-ink-muted); transition: transform var(--dur-med) var(--ease-out); }
+.channel:hover > .icon { transform: translate(2px, -2px); }
+.channel__icon { display: grid; place-items: center; inline-size: 2.75rem; block-size: 2.75rem; border-radius: 50%; border: 1px solid var(--color-line); }
+.channel__body { display: grid; gap: 0.1rem; min-inline-size: 0; }
+.channel__label { display: flex; align-items: center; gap: var(--space-2); font-size: 0.6875rem; font-weight: var(--weight-semibold); letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-ink-muted); }
+.channel__tag { padding: 0.05rem 0.45rem; border-radius: var(--radius-pill); background: var(--c-timber-100); color: var(--c-timber); font-size: 0.625rem; letter-spacing: 0.04em; text-transform: none; }
+.channel__value { font-family: var(--font-latin); font-size: var(--step-1); font-weight: var(--weight-regular); letter-spacing: -0.01em; overflow-wrap: anywhere; }
+.channel__hint { font-size: 0.75rem; color: var(--color-ink-muted); line-height: 1.4; }
+.channel--primary { border-color: var(--color-ink); background: var(--color-ink); color: var(--color-inverse-ink); }
+.channel--primary .channel__icon { border-color: rgb(255 255 255 / 0.2); }
+.channel--primary .channel__label, .channel--primary .channel__hint, .channel--primary > .icon { color: var(--color-inverse-muted); }
+.channel--primary .channel__tag { background: #e8c9a6; color: var(--color-ink); }
+@media (min-width: 64em) { .channels { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-inline: var(--space-7); } }
+@media (max-width: 63.99em) and (min-width: 48em) { .channels { grid-template-columns: repeat(3, minmax(0, 1fr)); } .channel { grid-template-columns: 1fr auto; } .channel__icon { display: none; } }
+@media (max-width: 47.99em) {
+  .contact-hero__band { min-block-size: 32rem; }
+  .contact-hero__inner { padding-block-end: calc(var(--space-8) + var(--space-5)); }
+  .contact-hero__inner { grid-template-rows: auto auto 1fr; }
+  .contact-hero__badge { position: static; justify-self: start; margin-block-start: var(--space-4); grid-row: 2; align-self: start; }
+  .contact-hero__text { grid-row: 3; margin-block-start: var(--space-6); }
+  .channels { margin: calc(-1 * var(--space-8)) 0 0; }
+  .channel { padding: var(--space-4); }
+}
+
+
+/* 02 LINE message composer ------------------------------------------------------------
+   One card: numbered questions (tap chips) on the left; on the right a LINE-style chat
+   preview of the message and the send button, sticky on desktop. */
+.contact-book { background: var(--color-surface); scroll-margin-block-start: var(--header-h-compact); }
+.book { display: grid; overflow: hidden; border-radius: var(--radius-md); background: var(--color-bg); box-shadow: var(--shadow-1); }
+.book__form { padding: clamp(1.25rem, 3vw, 3rem); }
+.book__form .eyebrow { display: inline-flex; align-items: center; gap: 0.35rem; margin: 0 0 var(--space-3); color: var(--c-timber); }
+.book__title { font-size: var(--step-3); font-weight: var(--weight-light); margin-block-end: var(--space-2); }
+:lang(th) .book__title { font-weight: var(--weight-regular); font-size: var(--step-2); }
+.book__lead { color: var(--color-ink-muted); max-inline-size: 34rem; margin-block-end: var(--space-6); }
+.composer { display: grid; gap: var(--space-6); }
+.q { display: grid; gap: var(--space-3); margin: 0; padding: 0; border: 0; min-inline-size: 0; }
+.q__label { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); padding: 0; font-weight: var(--weight-semibold); }
+.q__num { display: grid; place-items: center; inline-size: 1.5rem; block-size: 1.5rem; border-radius: 50%; background: var(--color-ink); color: var(--color-inverse-ink); font-family: var(--font-latin); font-size: 0.75rem; }
+.q__opt { font-size: 0.75rem; font-weight: var(--weight-regular); color: var(--color-ink-muted); }
+/* Optional details: one soft panel; each field is a pill with a leading icon and an
+   example as placeholder, so it reads as a quick note rather than a form to fill in. */
+.q--more .q__fields { padding: var(--space-4); border-radius: var(--radius-md); background: var(--color-surface); }
+.q__fields { display: grid; gap: var(--space-3) var(--space-4); }
+@media (min-width: 48em) { .q__fields { grid-template-columns: 1fr 1fr; } }
+.q__field { display: grid; gap: 0.35rem; }
+.q__field-label { padding-inline-start: var(--space-2); font-size: 0.75rem; font-weight: var(--weight-semibold); color: var(--color-ink-muted); }
+.q__control { display: flex; align-items: center; gap: var(--space-2); min-block-size: 3rem; padding-inline: var(--space-4) var(--space-3); border: 1px solid transparent; border-radius: var(--radius-pill); background: var(--color-bg); box-shadow: 0 1px 2px rgb(31 29 30 / 0.06); transition: border-color var(--dur-fast), box-shadow var(--dur-fast); }
+.q__control .icon { flex: none; color: var(--c-timber); }
+.q__control input { flex: 1; min-inline-size: 0; block-size: 100%; padding: 0.6rem 0; border: 0; background: transparent; color: var(--color-ink); font: inherit; font-size: var(--step-0); }
+.q__control input::placeholder { color: var(--color-ink-muted); opacity: 1; }
+.q__control input:focus { outline: none; }
+.q__control:hover { border-color: var(--color-line-strong); }
+.q__control:focus-within { border-color: var(--color-ink); box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-focus) 35%, transparent); }
+
+.choice-chips { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.choice-chip { position: relative; cursor: pointer; }
+.choice-chip input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+.choice-chip > span { display: inline-grid; align-content: center; min-block-size: 2.75rem; padding: 0.35rem 0.95rem; border: 1px solid var(--color-control); border-radius: var(--radius-pill); font-size: var(--step--1); font-weight: var(--weight-medium); line-height: 1.25; transition: background-color var(--dur-fast), border-color var(--dur-fast), color var(--dur-fast); }
+.choice-chip__series { font-size: 0.625rem; font-weight: var(--weight-semibold); letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-ink-muted); }
+.choice-chip:hover > span { border-color: var(--color-ink); background: var(--color-surface); }
+.choice-chip input:checked + span { background: var(--color-ink); border-color: var(--color-ink); color: var(--color-inverse-ink); }
+.choice-chip input:checked + span .choice-chip__series { color: var(--color-inverse-muted); }
+.choice-chip input:focus-visible + span { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+
+/* Left: questions 1 and 2 side by side (short chip rows), then the designs, then the
+   optional fields in one grid, so the column is about as tall as the phone. */
+.composer__pair { display: grid; gap: var(--space-6); }
+@media (min-width: 48em) { .composer__pair { grid-template-columns: 1.15fr 1fr; } .q__fields { grid-template-columns: 1fr 1fr; } .q__field--wide { grid-column: 1 / -1; } }
+
+/* Send pane: a phone showing the LINE chat, centred on a dark panel with a soft warm
+   glow; the send button and note sit under it. */
+.book__send { position: relative; isolation: isolate; display: grid; gap: var(--space-4); justify-items: center; align-content: center; padding: clamp(1.5rem, 3vw, 3rem); background: var(--color-inverse-bg); color: var(--color-inverse-ink); overflow: hidden; }
+.book__send::before { content: ''; position: absolute; z-index: -1; inset: auto -20% -30% -20%; block-size: 70%; background: radial-gradient(closest-side, rgb(138 90 52 / 0.45), transparent); pointer-events: none; }
+.book__send-label { justify-self: center; font-size: 0.75rem; font-weight: var(--weight-semibold); letter-spacing: 0.06em; color: var(--color-inverse-muted); }
+.phone { inline-size: min(100%, 20rem); padding: 0.55rem; border-radius: 2.4rem; background: #0e0d0d; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.12), 0 30px 60px -20px rgb(0 0 0 / 0.7); }
+.phone__screen { display: grid; grid-template-rows: auto 1fr auto; min-block-size: 28rem; overflow: hidden; border-radius: 1.9rem; }
+.chat { background: #8fa8c4; color: var(--color-ink); }
+.chat__head { display: flex; align-items: center; gap: var(--space-2); padding: var(--space-5) var(--space-4) var(--space-3); background: #2b3445; color: var(--c-white); }
+.chat__head > span:last-child { display: grid; line-height: 1.3; }
+.chat__head strong { font-size: var(--step--1); }
+.chat__head strong + span { font-size: 0.6875rem; color: rgb(255 255 255 / 0.7); }
+.chat__avatar { display: grid; place-items: center; inline-size: 2rem; block-size: 2rem; border-radius: 50%; background: var(--c-paper); color: var(--color-ink); font-family: var(--font-latin); font-size: 0.625rem; font-weight: var(--weight-semibold); }
+.chat__body { display: flex; flex-direction: column; align-items: flex-end; gap: var(--space-3); padding: var(--space-4) var(--space-3); }
+.chat__day { align-self: center; padding: 0.1rem 0.6rem; border-radius: var(--radius-pill); background: rgb(0 0 0 / 0.18); color: var(--c-white); font-size: 0.6875rem; }
+.chat__bubble { max-inline-size: 90%; padding: var(--space-3) var(--space-4); border-radius: 1.1rem 1.1rem 0.3rem 1.1rem; background: #b8f09a; font-size: 0.8125rem; line-height: var(--leading-snug); white-space: pre-line; overflow-wrap: anywhere; box-shadow: 0 1px 1px rgb(0 0 0 / 0.12); transition: background-color var(--dur-med); }
+.chat__input { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); margin: 0 var(--space-3) var(--space-3); padding: 0.4rem 0.45rem 0.4rem 0.9rem; border-radius: var(--radius-pill); background: var(--c-white); color: var(--color-ink-muted); font-size: 0.75rem; }
+.chat__input .icon { display: grid; place-items: center; inline-size: 1.5rem; block-size: 1.5rem; padding: 0.2rem; border-radius: 50%; background: #06c755; color: var(--c-white); }
+.book__btn { justify-self: stretch; justify-content: center; min-block-size: 3.25rem; max-inline-size: 22rem; inline-size: 100%; margin-inline: auto; }
+.book__send .btn--primary { --btn-bg: var(--c-white); --btn-ink: var(--color-ink); }
+.book__send .btn--primary:hover { --btn-bg: var(--c-stone-100); }
+.book__note { display: flex; gap: var(--space-2); align-items: flex-start; max-inline-size: 22rem; font-size: 0.75rem; color: var(--color-inverse-muted); line-height: var(--leading-snug); }
+.book__note .icon { flex: none; margin-block-start: 0.15em; }
+@media (min-width: 64em) {
+  .book { grid-template-columns: 7fr 5fr; align-items: stretch; }
+  .book__form { align-self: center; }
+}
+
+
+/* 03 Showroom ----------------------------------------------------------------------
+   One card (details | drawn map), then one even row: three interior photos and a dark
+   social tile of the same height. */
+.showroom-card { display: grid; overflow: hidden; border: 1px solid var(--color-line); border-radius: var(--radius-md); background: var(--color-bg); box-shadow: var(--shadow-1); }
+.showroom-card__info { display: grid; gap: var(--space-4); align-content: center; padding: clamp(1.25rem, 3vw, 3rem); }
+.contact-showroom .eyebrow { margin: 0; }
+.contact-showroom__name { font-size: var(--step-3); font-weight: var(--weight-light); line-height: var(--leading-tight); }
+:lang(th) .contact-showroom__name { font-weight: var(--weight-regular); font-size: var(--step-2); }
+.contact-showroom__address { display: flex; gap: var(--space-2); align-items: flex-start; max-inline-size: 30rem; }
+.contact-showroom__address .icon { flex: none; margin-block-start: 0.25em; color: var(--c-timber); }
+.contact-showroom__address address { font-style: normal; }
+.contact-showroom__appt { justify-self: start; display: inline-flex; align-items: center; gap: var(--space-2); padding: 0.25rem 0.75rem; border-radius: var(--radius-pill); background: var(--c-timber-100); color: var(--c-timber); font-size: var(--step--1); font-weight: var(--weight-semibold); }
+.contact-showroom__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+.contact-showroom__actions [hidden] { display: none; }
+.contact-install { display: grid; grid-template-columns: 2.75rem 1fr; gap: var(--space-3); align-items: start; margin-block-start: var(--space-2); padding-block-start: var(--space-4); border-block-start: 1px solid var(--color-line); }
+.contact-install__icon { display: grid; place-items: center; inline-size: 2.75rem; block-size: 2.75rem; border-radius: 50%; background: var(--color-surface); color: var(--c-timber); }
+.contact-install__title { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); font-weight: var(--weight-semibold); margin-block-end: var(--space-1); }
+.contact-install__text { font-size: var(--step--1); color: var(--color-ink-muted); line-height: var(--leading-snug); }
+
+/* The drawn map: land, a river and three roads, then the pin with a pulse ring. */
+.contact-map { position: relative; isolation: isolate; min-block-size: 24rem; overflow: hidden; background: #ece7df; }
+.contact-map__art { position: absolute; inset: 0; z-index: -1; background:
+  radial-gradient(circle at 18% 22%, #dfe8d3 0 12%, transparent 12.5%),
+  radial-gradient(circle at 82% 78%, #dfe8d3 0 16%, transparent 16.5%),
+  repeating-linear-gradient(0deg, transparent 0 46px, rgb(255 255 255 / 0.55) 46px 48px),
+  repeating-linear-gradient(90deg, transparent 0 46px, rgb(255 255 255 / 0.55) 46px 48px); }
+.contact-map__river { position: absolute; inset-block: -10%; inset-inline-start: 62%; inline-size: 2.4rem; border-radius: 999px; background: #b9d3e6; transform: rotate(14deg); }
+.contact-map__road { position: absolute; background: var(--c-white); box-shadow: 0 0 0 1px rgb(0 0 0 / 0.05); }
+.contact-map__road--a { inset-inline: -10%; inset-block-start: 56%; block-size: 0.9rem; transform: rotate(-6deg); }
+.contact-map__road--b { inset-block: -10%; inset-inline-start: 34%; inline-size: 0.7rem; transform: rotate(8deg); }
+.contact-map__road--c { inset-inline: 40% -10%; inset-block-start: 28%; block-size: 0.5rem; background: #f6dfa8; transform: rotate(22deg); }
+.contact-map__placeholder { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: var(--space-3); padding: var(--space-6); text-align: center; }
+.contact-map__pin { position: relative; display: grid; place-items: center; inline-size: 3.5rem; block-size: 3.5rem; border-radius: 50%; background: var(--color-ink); color: var(--color-inverse-ink); box-shadow: var(--shadow-2); }
+.contact-map__pin::before { content: ''; position: absolute; inset: -0.6rem; border-radius: 50%; border: 2px solid var(--color-ink); opacity: 0; animation: map-pulse 2.4s var(--ease-out) infinite; }
+@keyframes map-pulse { 0% { transform: scale(0.7); opacity: 0.5; } 100% { transform: scale(1.6); opacity: 0; } }
+.contact-map__place { display: grid; gap: 0.1rem; max-inline-size: 18rem; padding: var(--space-2) var(--space-4); border-radius: var(--radius-sm); background: var(--c-white); box-shadow: var(--shadow-1); font-size: var(--step--1); }
+.contact-map__place strong { font-weight: var(--weight-semibold); }
+.contact-map__load { box-shadow: var(--shadow-1); }
+.contact-map [data-map-load][hidden] { display: none; }
+.contact-map__note { padding: 0.15rem 0.6rem; border-radius: var(--radius-pill); background: rgb(255 255 255 / 0.85); font-size: 0.75rem; color: var(--color-ink-muted); }
+.contact-map__frame { display: block; inline-size: 100%; block-size: 100%; min-block-size: 24rem; border: 0; }
+@media (min-width: 64em) { .showroom-card { grid-template-columns: 5fr 6fr; } }
+@media (prefers-reduced-motion: reduce) { .contact-map__pin::before { animation: none; } }
+
+/* Interior photos + social tile: four equal cells on desktop, two by two on phones. */
+.contact-gallery__title { margin-block: var(--space-8) var(--space-4); font-size: var(--step--1); font-weight: var(--weight-semibold); color: var(--color-ink-muted); }
+.contact-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-3); }
+.contact-gallery__photo { aspect-ratio: 4 / 5; overflow: hidden; border-radius: var(--radius-sm); background: var(--color-surface-2); }
+.contact-gallery__photo picture, .contact-gallery__photo img { display: block; inline-size: 100%; block-size: 100%; object-fit: cover; transition: transform var(--dur-slow) var(--ease-out); }
+.contact-gallery__photo:hover img { transform: scale(1.04); }
+.contact-social { display: grid; align-content: space-between; gap: var(--space-4); padding: var(--space-5); border-radius: var(--radius-sm); background: var(--color-inverse-bg); color: var(--color-inverse-ink); }
+.contact-social__title { font-size: var(--step-1); font-weight: var(--weight-medium); }
+.contact-social__list { display: grid; gap: var(--space-2); }
+.contact-social__list a { display: grid; grid-template-columns: 1.25rem 1fr auto; gap: var(--space-3); align-items: center; min-block-size: 2.75rem; padding: 0 var(--space-3); border: 1px solid color-mix(in srgb, var(--c-paper) 20%, transparent); border-radius: var(--radius-pill); color: inherit; font-size: var(--step--1); text-decoration: none; transition: background-color var(--dur-fast), border-color var(--dur-fast); }
+.contact-social__list a:hover { background: color-mix(in srgb, var(--c-paper) 10%, transparent); border-color: color-mix(in srgb, var(--c-paper) 45%, transparent); }
+.contact-social__list a > .icon:last-child { color: var(--color-inverse-muted); }
+@media (min-width: 64em) { .contact-gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+/* Editorial refinements: lighter, larger headings with letter-spaced small caps above
+   them, white sections separated by space and hairlines rather than grey bands, and the
+   same long soft shadow on every floating card. */
+.contact-book { background: var(--color-bg); padding-block-start: var(--space-7); }
+.book { border: 1px solid rgb(31 29 30 / 0.06); box-shadow: var(--shadow-soft); }
+.book__form .eyebrow, .contact-showroom .eyebrow { display: inline-flex; align-items: center; gap: var(--space-3); font-size: 0.6875rem; font-weight: var(--weight-semibold); letter-spacing: 0.18em; text-transform: uppercase; color: var(--c-timber); }
+.contact-showroom .eyebrow::before { content: ''; inline-size: 1.5rem; block-size: 1px; background: currentColor; }
+.book__title, .contact-showroom__name { font-size: clamp(1.75rem, 1.3rem + 1.6vw, 2.75rem); font-weight: 200; letter-spacing: -0.02em; line-height: 1.12; }
+:lang(th) .book__title, :lang(th) .contact-showroom__name { font-weight: 300; letter-spacing: 0; font-size: clamp(1.6rem, 1.25rem + 1.3vw, 2.4rem); }
+.contact-showroom { padding-block-start: var(--space-7); }
+.showroom-card { border-color: rgb(31 29 30 / 0.06); box-shadow: var(--shadow-soft); }
+.contact-gallery__title { display: flex; align-items: center; gap: var(--space-4); font-size: 0.6875rem; letter-spacing: 0.18em; text-transform: uppercase; }
+.contact-gallery__title::after { content: ''; flex: 1; block-size: 1px; background: var(--color-line); }
+.choice-chip > span, .q__control, .btn, .contact-social__list a { transition-timing-function: var(--ease-out); }
+
+/* 04 Closing: the brand promise in large light type and one owner's words. */
+.contact-quote { padding-block: clamp(3rem, 2rem + 3.5vw, 5rem); border-block-end: 1px solid rgb(255 255 255 / 0.08); background: #2a2627; color: var(--color-inverse-ink); text-align: center; }
+.contact-quote__inner { display: grid; justify-items: center; gap: var(--space-4); max-inline-size: 72rem; }
+.contact-quote__eyebrow { font-size: 0.6875rem; font-weight: var(--weight-semibold); letter-spacing: 0.22em; text-transform: uppercase; color: var(--color-inverse-muted); }
+.contact-quote__eyebrow span { color: #e8c9a6; }
+.contact-quote__promise { font-size: clamp(1.6rem, 1.1rem + 1.9vw, 2.75rem); font-weight: 200; line-height: 1.12; letter-spacing: -0.02em; }
+:lang(th) .contact-quote__promise { font-weight: 300; letter-spacing: 0; line-height: 1.25; }
+.contact-quote__owner { display: grid; gap: var(--space-2); max-inline-size: 32rem; margin: 0; padding-block-start: var(--space-4); border-block-start: 1px solid color-mix(in srgb, var(--c-paper) 16%, transparent); }
+.contact-quote__owner blockquote { margin: 0; }
+.contact-quote__owner blockquote p { font-size: var(--step-0); font-weight: var(--weight-light); line-height: var(--leading-snug); color: rgb(255 255 255 / 0.88); }
+.contact-quote__owner blockquote p::before { content: '“'; }
+.contact-quote__owner blockquote p::after { content: '”'; }
+.contact-quote__owner .owner__meta { font-size: var(--step--1); color: var(--color-inverse-muted); }
+.contact-quote__owner .owner__name { color: var(--color-inverse-ink); }
+.contact-quote__owner .owner__meta a { color: inherit; text-decoration-color: rgb(255 255 255 / 0.35); }
+.contact-quote__cta { margin-block-start: var(--space-2); }
+/* Desktop: the promise on the left, the review and the button on the right. */
+@media (min-width: 64em) {
+  .contact-quote { text-align: start; }
+  .contact-quote__inner { grid-template-columns: 1fr 1fr; grid-template-areas: "eye owner" "promise owner" "promise cta"; justify-items: start; align-items: start; column-gap: var(--space-9); row-gap: var(--space-3); }
+  .contact-quote__eyebrow { grid-area: eye; }
+  .contact-quote__promise { grid-area: promise; }
+  .contact-quote__owner { grid-area: owner; align-self: center; padding: 0 0 0 var(--space-6); border-block-start: 0; border-inline-start: 1px solid color-mix(in srgb, var(--c-paper) 16%, transparent); }
+  .contact-quote__cta { grid-area: cta; margin: var(--space-3) 0 0 var(--space-6); }
+}

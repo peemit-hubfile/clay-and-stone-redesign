@@ -2,6 +2,13 @@
 import { renderHome } from './home.js';
 import { renderStub } from './stub.js';
 import { renderHomes } from './homes.js';
+import { renderModel } from './model.js';
+import { renderSeries } from './series.js';
+import { renderProjects } from './projects.js';
+import { renderProcess } from './process.js';
+import { renderContact } from './contact.js';
+import { renderKnowledge } from './knowledge.js';
+import { renderCompare } from './compare.js';
 
 const L = (th, en) => ({ th, en });
 
@@ -11,18 +18,18 @@ export function buildRoutes(content) {
 
   routes.push({ path: 'homes', render: renderHomes });
   for (const s of content.series.filter((x) => x.status === 'available')) {
-    stub(`homes/${s.slug}`, s.name, s.tagline);
+    routes.push({ path: `homes/${s.slug}`, title: s.name, series: s, render: renderSeries });
   }
   for (const m of content.models) {
     const s = content.series.find((x) => x.id === m.series_id);
-    stub(m.path.replace(/^\//, ''), L(`${s.name.th} ${m.name.th}`, `${s.name.en} ${m.name.en}`), null, { model: m });
+    routes.push({ path: m.path.replace(/^\//, ''), title: L(`${s.name.th} ${m.name.th}`, `${s.name.en} ${m.name.en}`), model: m, render: renderModel });
   }
-  stub('compare', L('เปรียบเทียบแบบบ้าน', 'Compare Homes'));
+  routes.push({ path: 'compare', render: renderCompare });
   stub('home-finder', L('ค้นหาบ้านที่ใช่', 'Home Finder'), content.finder.intro.lead);
-  stub('projects', L('โปรเจค', 'Projects'), L('ผลงานบ้าน Clay & Stone ที่ส่งมอบแล้ว', 'Completed Clay & Stone homes.'));
-  stub('how-we-build', L('กระบวนการ', 'How We Build'), L('จากแบบบ้าน สู่บ้านที่พร้อมอยู่ ใน 4 ขั้นตอน', 'From plan to move-in in four steps.'));
-  stub('knowledge', L('สิ่งที่ควรรู้', 'Good to Know'), L('คำถามที่พบบ่อย วิดีโอ และบทความเรื่องบ้านโมดูลาร์', 'FAQs, videos and articles about modular homes.'));
+  routes.push({ path: 'projects', render: renderProjects });
+  routes.push({ path: 'how-we-build', render: renderProcess });
+  routes.push({ path: 'knowledge', render: renderKnowledge });
   stub('about', L('เกี่ยวกับเรา', 'About Clay & Stone'));
-  stub('contact', L('ติดต่อเรา', 'Contact'), L('คุยกับทีมงานผ่าน LINE โทรศัพท์ หรืออีเมล หรือนัดชมโชว์รูมที่นนทบุรี', 'Reach us on LINE, by phone or email, or book a showroom visit in Nonthaburi.'));
+  routes.push({ path: 'contact', render: renderContact });
   return routes;
 }

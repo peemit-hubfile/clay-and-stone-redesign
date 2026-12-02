@@ -1,0 +1,61 @@
+{
+  "_meta": {
+    "collection": "article-cards",
+    "hand_authored": true,
+    "description": "Cover image and excerpt for each article card on /knowledge. Excerpt = the live article page meta description (verbatim). Cover = the article's first image on the live page (matched by its Webflow asset id). null = not published in that language.",
+    "extracted_on": "2026-11-20"
+  },
+  "items": [
+    {
+      "id": "prefab-homes-lifespan",
+      "article_id": "prefab-homes-lifespan",
+      "cover": "/images/source/blog/6a4cbe2a634693c8f1c54fc5_-1-.png",
+      "excerpt": {
+        "th": "คลายทุกข้อสงสัย บ้านสำเร็จรูปอยู่ได้กี่ปี? พบคำตอบเรื่องความทนทาน ปัจจัยที่ส่งผลต่อโครงสร้างพร้อมเทคนิคการเลือกซื้อบ้านสำเร็จรูปให้คุ้มค่าที่สุด",
+        "en": "Curious how long a prefab home really lasts? Discover the truth about durability, the factors that affect structural longevity, and tips for choosing a prefab home that's built to last."
+      }
+    },
+    {
+      "id": "modular-house-rainy-season-problems",
+      "article_id": "modular-house-rainy-season-problems",
+      "cover": "/images/source/blog/6a336193e306715b8932b647_-3-1-.png",
+      "excerpt": {
+        "th": "สรุปครบทุกคำตอบหน้าฝนนี้บ้านโมดูลาร์จะรอดไหม? ไม่ว่าจะเป็นเรื่องความชื้น น้ำซึม หรือฐานรากในพื้นที่น้ำขัง บทความนี้ตอบครบในที่เดียว",
+        "en": "Will your modular house survive the rainy season? Everything you need to know about humidity, water leaks, and foundations in flood-prone areas, all in one place."
+      }
+    },
+    {
+      "id": "modular-house-price",
+      "article_id": "modular-house-price",
+      "cover": "/images/source/blog/6a3263b8e20ccff14d1cefb9_-1-.png",
+      "excerpt": {
+        "th": "อยากสร้างบ้านโมดูลาร์? เช็กราคาอัปเดตล่าสุด เทคนิคการเลือกขนาดบ้านให้เหมาะกับคุณ พร้อมเจาะลึกงบประมาณแฝงที่ต้องเตรียมก่อนเริ่มสร้าง คลิกเลย!",
+        "en": "Planning to build a modular house? Check the latest pricing, tips for choosing the right size for your needs, and a breakdown of the hidden costs you should budget for before you start."
+      }
+    },
+    {
+      "id": "modular-vs-knockdown-house",
+      "article_id": "modular-vs-knockdown-house",
+      "cover": "/images/source/blog/6a3259a22510ef80bdb3a2a8_-2-1-.png",
+      "excerpt": {
+        "th": "สรุปชัด! บ้านโมดูลาร์ และบ้านน็อคดาวน์ คืออะไร? ต่างกันตรงไหน พร้อมเช็คราคาและข้อดีข้อเสีย ให้คุณเลือกบ้านที่ใช่และตกแต่งได้สวยถูกใจ",
+        "en": "A clear breakdown: what are modular houses and knockdown houses, and how do they differ? Compare pricing and pros and cons to help you choose the right home and decorate it beautifully."
+      }
+    },
+    {
+      "id": "knockdown-house-ideas",
+      "article_id": "knockdown-house-ideas",
+      "cover": "/images/source/blog/6a0a822e8ff272d9b4586c0c_4-1-.png",
+      "excerpt": {
+        "th": "รวมไอเดียแต่งบ้านน็อคดาวน์ สไตล์รีสอร์ท ให้สวยหรูดูแพง ด้วยวัสดุตกแต่งที่คัดมาเพื่อคุณ เปลี่ยนบ้านน็อคดาวน์ธรรมดาให้เป็นที่พักในฝัน",
+        "en": null
+      }
+    }
+  ],
+  "flags": [
+    "knockdown-house-ideas: the EN page carries the Thai description, so excerpt.en is null"
+  ],
+  "sources": [
+    "docs/source-archive/text/*_blogs_*.txt"
+  ]
+}

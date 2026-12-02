@@ -3,6 +3,17 @@ import { html, raw, attrs } from '../lib/html.js';
 import { makeT, pick, formatTHB } from '../lib/content.js';
 import { makePicture } from '../lib/picture.js';
 import { icon } from './icons.js';
+import { logoSvg } from './logo.js';
+
+// The real logo when its file is present, otherwise the typographic wordmark.
+const wordmarkInner = () => logoSvg('primary', 'wordmark__svg') ?? html`<span class="wordmark__clay">CLAY</span><span class="wordmark__stone">&amp; stone</span>`;
+const footerWordmark = () => {
+  const clay = logoSvg('clay', 'site-footer__logo-clay');
+  const stone = logoSvg('stone', 'site-footer__logo-stone');
+  return clay && stone
+    ? html`<p class="site-footer__wordmark site-footer__wordmark--logo" aria-hidden="true">${clay}${stone}</p>`
+    : html`<p class="site-footer__wordmark" aria-hidden="true" data-a="CLAY" data-b="&amp; stone"></p>`;
+};
 
 export const SITE_URL = (process.env.SITE_URL || 'http://localhost:5173').replace(/\/$/, '');
 // Showcase build (docs/showcase.md): only the homepage is published; links to other
@@ -95,7 +106,7 @@ function header({ lang, t, path, content }) {
 <header class="site-header" data-header>
   <div class="site-header__inner container">
     <a class="wordmark" href="${href(lang)}" aria-label="Clay &amp; Stone — ${t('nav.homes')}">
-      <span class="wordmark__clay">CLAY</span><span class="wordmark__stone">&amp; stone</span>
+      ${wordmarkInner()}
     </a>
     <nav class="site-nav" aria-label="${lang === 'th' ? 'เมนูหลัก' : 'Main'}">
       <ul class="site-nav__list" role="list">
@@ -114,7 +125,7 @@ function header({ lang, t, path, content }) {
   ${megaHomes({ lang, t, content })}
   <dialog class="mobile-menu" id="site-menu" aria-label="${t('nav.menu')}">
     <div class="mobile-menu__top container">
-      <span class="wordmark" aria-hidden="true"><span class="wordmark__clay">CLAY</span><span class="wordmark__stone">&amp; stone</span></span>
+      <span class="wordmark" aria-hidden="true">${wordmarkInner()}</span>
       ${langSwitch({ lang, t, path, className: 'mobile-menu__lang' })}
       <button class="menu-close" type="button" data-menu-close aria-label="${t('nav.close')}">${icon('x', { size: 20 })}</button>
     </div>
@@ -185,7 +196,7 @@ function footer({ lang, t, content }) {
       </div>
     </div>
 
-    <p class="site-footer__wordmark" aria-hidden="true" data-a="CLAY" data-b="&amp; stone"></p>
+    ${footerWordmark()}
 
     <div class="site-footer__bottom">
       <ul class="social" role="list">

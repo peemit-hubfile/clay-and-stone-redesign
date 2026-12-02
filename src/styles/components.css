@@ -52,11 +52,13 @@
 .badge--pending-light { background: color-mix(in srgb, var(--color-pending-bg) 90%, transparent); color: var(--color-pending-ink); }
 .badge--overlay { position: absolute; inset-block-start: var(--space-3); inset-inline-start: var(--space-3); background: rgb(27 25 22 / 0.72); color: var(--c-paper); backdrop-filter: blur(4px); }
 
-/* Wordmark (placeholder until the client supplies the SVG logo) */
+/* Wordmark: the client's SVG logo (src/components/logo.js), with a typographic
+   fallback (.wordmark__clay / __stone) when the logo file is not present. */
 .wordmark { display: inline-grid; justify-items: center; line-height: 1; text-decoration: none; color: inherit; font-family: var(--font-latin); }
 .wordmark__clay { font-size: 1.45rem; font-weight: var(--weight-regular); letter-spacing: 0.16em; padding-inline-start: 0.16em; }
 .wordmark__stone { font-size: 0.68rem; letter-spacing: 0.12em; margin-block-start: 0.2rem; }
 .wordmark--light { color: var(--color-inverse-ink); }
+.wordmark__svg { display: block; block-size: 2.6rem; inline-size: auto; aspect-ratio: 420 / 180; }
 
 /* Header v2 (docs/header-v2.md) ------------------------------------------------
    Always on screen. Past the top it tightens (4.5rem -> 3.75rem, smaller wordmark,
@@ -278,6 +280,11 @@ a.lang-switch__item:hover { color: var(--color-ink); text-decoration: underline;
    text that contrast checkers measure. */
 .site-footer__wordmark::before { content: attr(data-a); }
 .site-footer__wordmark::after { content: attr(data-b); font-size: 0.32em; letter-spacing: 0.08em; }
+/* The real logo split in two: "CLAY" across most of the width, "& stone" on its baseline. */
+.site-footer__wordmark--logo { align-items: flex-end; }
+.site-footer__wordmark--logo::before, .site-footer__wordmark--logo::after { content: none; }
+.site-footer__logo-clay { display: block; inline-size: 68%; block-size: auto; aspect-ratio: 303 / 88; }
+.site-footer__logo-stone { display: block; inline-size: 24%; block-size: auto; aspect-ratio: 108 / 18; }
 
 .site-footer__bottom { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-4) var(--space-5); justify-content: space-between; padding-block-start: var(--space-5); border-block-start: 1px solid color-mix(in srgb, var(--c-paper) 16%, transparent); font-size: var(--step--1); }
 .site-footer__notice { display: inline-flex; align-items: center; gap: var(--space-2); color: var(--color-inverse-muted); }
@@ -317,6 +324,9 @@ a.lang-switch__item:hover { color: var(--color-ink); text-decoration: underline;
   .site-footer__col--menu .site-footer__list a { min-block-size: 2.75rem; inline-size: 100%; border-block-end: 1px solid color-mix(in srgb, var(--c-paper) 12%, transparent); text-decoration: none; }
 
   .site-footer__wordmark { justify-content: flex-start; gap: 0.25em; padding-block: var(--space-4); font-size: 21vw; color: color-mix(in srgb, var(--c-paper) 12%, transparent); }
+  .site-footer__wordmark--logo { flex-direction: column; align-items: flex-start; gap: var(--space-3); }
+  .site-footer__logo-clay { inline-size: 100%; }
+  .site-footer__logo-stone { inline-size: 42%; align-self: flex-end; }
   .site-footer__bottom { display: grid; grid-template-columns: 1fr auto; gap: var(--space-4); }
   .site-footer__bottom .social { grid-column: 1 / -1; grid-row: 1; }
   .site-footer__notice, .site-footer__bottom > .muted { grid-column: 1 / -1; margin: 0; font-size: 0.75rem; }
@@ -368,8 +378,17 @@ a.lang-switch__item:hover { color: var(--color-ink); text-decoration: underline;
 .contact-option--primary:hover { background: var(--c-white); }
 
 /* Breadcrumb */
-.breadcrumb { font-size: var(--step--1); color: var(--color-ink-muted); margin-block-end: var(--space-5); }
-.breadcrumb a { display: inline-flex; align-items: center; min-block-size: 1.5rem; color: inherit; } /* WCAG 2.5.8: 24px target */
+/* Quiet trail: small muted text, chevron separators, links underline only on hover,
+   the current page in ink. Links keep a 24px target (WCAG 2.5.8). */
+.breadcrumb { margin-block-end: var(--space-5); font-size: 0.8125rem; line-height: 1.4; color: var(--color-ink-muted); }
+.breadcrumb__list { display: flex; flex-wrap: wrap; align-items: center; row-gap: var(--space-1); }
+.breadcrumb__item { display: inline-flex; align-items: center; min-inline-size: 0; }
+.breadcrumb__item + .breadcrumb__item::before { content: ''; flex: none; inline-size: 0.38rem; block-size: 0.38rem; margin-inline: 0.7rem 0.8rem; border-block-start: 1.25px solid currentColor; border-inline-end: 1.25px solid currentColor; transform: rotate(45deg); opacity: 0.5; }
+.breadcrumb a { display: inline-flex; align-items: center; min-block-size: 1.5rem; color: inherit; text-decoration: none; transition: color var(--dur-fast); }
+.breadcrumb a:hover { color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-line-strong); text-underline-offset: 0.3em; }
+.breadcrumb__home { min-inline-size: 1.5rem; justify-content: center; }
+.breadcrumb__home .icon { display: block; }
+.breadcrumb [aria-current='page'] { color: var(--color-ink); font-weight: var(--weight-medium); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
 /* Showcase build (docs/showcase.md) ------------------------------------------------ */
 .showcase-toast {

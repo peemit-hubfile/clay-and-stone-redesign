@@ -4,12 +4,78 @@ import { pick, formatTHB, formatSqm } from '../lib/content.js';
 import { icon } from './icons.js';
 import { href } from './layout.js';
 
+// FAQ answer text → paragraphs, with "ขั้นตอนที่ 1 Title: text" / "Step 1: Title: text"
+// runs turned into a numbered list (the source often runs several steps together in
+// one paragraph). The wording itself is never changed.
+const STEP_SPLIT = /(?=(?:ขั้นตอนที่|Step)\s*\d)/;
+const STEP_PARTS = /^(?:ขั้นตอนที่|Step)\s*(\d+)\s*:?\s*([^:]{1,60}?)\s*:\s*([\s\S]+)$/;
+export function faqAnswer(text) {
+  const blocks = [];
+  for (const para of text.split(/\n{2,}/)) {
+    for (const seg of para.split(STEP_SPLIT)) {
+      const s = seg.trim();
+      if (!s) continue;
+      const m = s.match(STEP_PARTS);
+      const last = blocks.at(-1);
+      if (m) {
+        if (last?.steps) last.steps.push(m);
+        else blocks.push({ steps: [m] });
+      } else blocks.push({ text: s });
+    }
+  }
+  return blocks.map((b) => (b.steps
+    ? html`<ol class="faq__steps" role="list">${b.steps.map(([, n, title, body]) => html`<li><span class="faq__step-num" aria-hidden="true">${n}</span><p><strong>${title}</strong> ${body}</p></li>`)}</ol>`
+    : html`<p>${b.text}</p>`));
+}
+
 export const sectionHead = ({ eyebrow, title, lead, id, align = 'start' }) => html`
 <header class="section-head section-head--${align}">
   ${eyebrow ? html`<p class="eyebrow">${eyebrow}</p>` : ''}
   <h2 class="section-head__title"${attrs({ id })}>${title}</h2>
   ${lead ? html`<p class="section-head__lead">${lead}</p>` : ''}
 </header>`;
+
+// Breadcrumb trail: [{ label, href }, …]; the last item is the current page (no link).
+// The first item is the site root, drawn as a home icon with the brand name for screen readers.
+export const breadcrumb = (items, { lang }) => html`
+<nav class="breadcrumb" aria-label="${lang === 'th' ? 'เส้นทางนำทาง' : 'Breadcrumb'}">
+  <ol class="breadcrumb__list" role="list">
+    ${items.map((it, i) => {
+      const last = i === items.length - 1;
+      const label = i === 0 ? html`${icon('home', { size: 15 })}<span class="visually-hidden">${it.label}</span>` : it.label;
+      return html`<li class="breadcrumb__item">${last
+        ? html`<span aria-current="page">${label}</span>`
+        : html`<a href="${it.href}"${attrs({ class: i === 0 ? 'breadcrumb__home' : null })}>${label}</a>`}</li>`;
+    })}
+  </ol>
+</nav>`;
+
+// Largest generated derivative of an image (for full-screen viewing); the original
+// file when the image has no manifest entry.
+export const fullImage = (manifest, src) => {
+  const im = manifest[src];
+  return im ? `${im.base}-${im.widths.at(-1)}.webp` : src;
+};
+
+// Data handed to a page script: <script type="application/json" data-…>.
+export const jsonData = (attr, data) =>
+  raw(`<script type="application/json" ${attr}>${JSON.stringify(data).replace(/</g, '\\u003c')}</script>`);
+
+// Full-screen photo viewer, driven by scripts/lightbox.js. `note` is an optional
+// caption under every image (e.g. "visualisation"); `data` is the page's JSON payload.
+export const lightboxDialog = ({ t, label, total = 1, note = null, data = '' }) => html`
+<dialog class="lightbox" data-lightbox aria-label="${label}">
+  <div class="lightbox__bar">
+    <p class="lightbox__count" aria-live="polite"><span data-lb-index>1</span> / <span data-lb-total>${total}</span></p>
+    <button type="button" class="lightbox__btn" data-lb-close aria-label="${t('detail.lb_close')}">${icon('x', { size: 22 })}</button>
+  </div>
+  <figure class="lightbox__stage" data-lb-stage>
+    ${note ? html`<figcaption class="lightbox__note" data-lb-note>${note}</figcaption>` : ''}
+  </figure>
+  <button type="button" class="lightbox__btn lightbox__nav lightbox__nav--prev" data-lb-prev aria-label="${t('detail.lb_prev')}">${icon('arrow-left', { size: 22 })}</button>
+  <button type="button" class="lightbox__btn lightbox__nav lightbox__nav--next" data-lb-next aria-label="${t('detail.lb_next')}">${icon('arrow-right', { size: 22 })}</button>
+  ${data}
+</dialog>`;
 
 export const badge = (text, tone = 'neutral', title = null) =>
   html`<span${attrs({ class: `badge badge--${tone}`, title })}>${text}</span>`;

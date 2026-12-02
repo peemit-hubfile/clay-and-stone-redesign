@@ -5,7 +5,7 @@ import { makeT, pick, formatTHB, formatSqm } from '../lib/content.js';
 import { makePicture } from '../lib/picture.js';
 import { page, href, SITE_URL } from '../components/layout.js';
 import { icon } from '../components/icons.js';
-import { sectionHead, specList, modelSpecs, price, badge, contactCta } from '../components/ui.js';
+import { sectionHead, specList, modelSpecs, price, badge, contactCta, breadcrumb } from '../components/ui.js';
 
 // Bedroom filter bucket: open-plan and loft homes are grouped as "studio".
 const roomsKey = (m) => (m.sleeping === 'open-plan' || m.sleeping === 'loft' ? 'studio' : String(m.bedrooms));
@@ -26,25 +26,41 @@ export function renderHomes({ lang, content, route }) {
   const areas = models.map((m) => m.area_sqm.usable);
   const minPrice = Math.min(...prices);
   const days = settings.timeline.onsite_assembly_days;
+  // Hero collage: real photos of finished homes (no renders), shown no wider than
+  // the files themselves so they stay sharp. [model id, image]
+  const coverOf = (id) => models.find((m) => m.id === id);
+  const HERO_PHOTOS = [
+    ['unwind-1bed-2bath', '/images/source/projects/6973bab42483e43311742af3_1bed-2bath-16.webp'],
+    ['unwind-standard', '/images/source/projects/6973b6695263655c9f77d841_standard-11.webp'],
+    ['unwind-loft', coverOf('unwind-loft')?.images.cover],
+  ].filter(([id]) => coverOf(id));
+  const maxArea = Math.max(...models.map((m) => m.area_sqm.usable));
   const roomBuckets = ['studio', '1', '2'].filter((k) => models.some((m) => roomsKey(m) === k));
 
   /* 01 Page header ------------------------------------------------------------ */
   const head = html`
-<section class="homes-hero" aria-labelledby="homes-title">
+<section class="homes-hero homes-hero--split" aria-labelledby="homes-title">
   <div class="container">
-    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="${href(lang)}">Clay &amp; Stone</a> / <span aria-current="page">${t('homes.title')}</span></nav>
+    ${breadcrumb([{ label: 'Clay & Stone', href: href(lang) }, { label: t('homes.title') }], { lang })}
     <div class="homes-hero__grid">
-      <div>
-        <p class="eyebrow">${t('homes.eyebrow')}</p>
+      <div class="homes-hero__text">
+        <p class="homes-hero__eyebrow"><span aria-hidden="true">—</span> ${t('homes.eyebrow')}</p>
         <h1 class="homes-hero__title" id="homes-title">${t('homes.title')}</h1>
         <p class="homes-hero__lead">${t('homes.lead', { homes: models.length, series: live.length, days })}</p>
+        <dl class="homes-stats">
+          <div><dt>${t('homes.stat_homes')}</dt><dd>${models.length}</dd></div>
+          <div><dt>${t('homes.stat_area')}</dt><dd>${formatSqm(Math.min(...areas), lang)}–${formatSqm(Math.max(...areas), lang)} <span>${t('model.sqm')}</span></dd></div>
+          <div><dt>${t('homes.stat_price')}</dt><dd>${formatTHB(minPrice, lang)} <span>${t('model.currency')}</span></dd></div>
+          <div><dt>${t('homes.stat_onsite')}</dt><dd>~${days} <span>${t('homes.days')}</span></dd></div>
+        </dl>
       </div>
-      <dl class="homes-stats">
-        <div><dt>${t('homes.stat_homes')}</dt><dd>${models.length}</dd></div>
-        <div><dt>${t('homes.stat_area')}</dt><dd>${formatSqm(Math.min(...areas), lang)}–${formatSqm(Math.max(...areas), lang)} <span>${t('model.sqm')}</span></dd></div>
-        <div><dt>${t('homes.stat_price')}</dt><dd>${formatTHB(minPrice, lang)} <span>${t('model.currency')}</span></dd></div>
-        <div><dt>${t('homes.stat_onsite')}</dt><dd>~${days} <span>${t('homes.days')}</span></dd></div>
-      </dl>
+      <div class="homes-collage" aria-hidden="true">
+        ${HERO_PHOTOS.map(([id, src], i) => html`
+        <figure class="homes-collage__item homes-collage__item--${i + 1}">
+          ${picture(src, { alt: '', sizes: i === 0 ? '(min-width: 64em) 56vw, 120vw' : '(min-width: 64em) 32vw, 60vw', priority: i === 0 })}
+          <figcaption>${L(seriesOf(coverOf(id)).name).replace(' Series', '')} ${L(coverOf(id).name)}</figcaption>
+        </figure>`)}
+      </div>
     </div>
   </div>
 </section>`;
@@ -114,7 +130,7 @@ export function renderHomes({ lang, content, route }) {
       </figure>
     </div>
     <div class="home-row__body">
-      <p class="eyebrow">${L(seriesOf(m).name)}</p>
+      <p class="home-row__kicker"><span class="home-row__num" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span><span class="eyebrow">${L(seriesOf(m).name)}</span></p>
       <h3 class="home-row__title" id="${m.id}-title"><a href="${url}" data-track="view_product"><span class="visually-hidden">${L(seriesOf(m).name)} </span>${L(m.name)}</a></h3>
       ${desc ? html`<p class="home-row__desc">${desc}</p>` : html`<p class="home-row__desc muted">${L(seriesOf(m).tagline)}</p>`}
       ${specList(modelSpecs(m, { t, lang }))}
@@ -174,8 +190,8 @@ export function renderHomes({ lang, content, route }) {
         <tbody>
           ${models.map((m) => html`
           <tr>
-            <th scope="row"><a href="${href(lang, m.path)}"><span class="glance__series">${L(seriesOf(m).name)}</span> ${L(m.name)}</a></th>
-            <td class="num">${formatSqm(m.area_sqm.usable, lang)}</td>
+            <th scope="row"><a class="glance__home" href="${href(lang, m.path)}"><span class="glance__thumb" aria-hidden="true">${picture(m.images.cover, { alt: '', sizes: '4rem' })}</span><span><span class="glance__series">${L(seriesOf(m).name)}</span> ${L(m.name)}</span></a></th>
+            <td class="num"><span class="glance__area">${formatSqm(m.area_sqm.usable, lang)}<span class="glance__bar" aria-hidden="true"><span style="--w:${(m.area_sqm.usable / maxArea * 100).toFixed(1)}%"></span></span></span></td>
             <td class="num">${m.area_sqm.interior_incl_toilet != null ? formatSqm(m.area_sqm.interior_incl_toilet, lang) : '–'}</td>
             <td class="num">${m.area_sqm.terrace != null ? formatSqm(m.area_sqm.terrace, lang) : '–'}</td>
             <td>${roomsCell(m)}</td>
@@ -186,9 +202,12 @@ export function renderHomes({ lang, content, route }) {
         </tbody>
       </table>
     </div>
-    <p class="glance__foot">${t('homes.price_footnote')}</p>
+    <div class="glance__after">
+      <p class="glance__foot">${t('homes.price_footnote')}</p>
+      <a class="link-arrow" href="${href(lang, 'compare')}">${t('homes.compare_link')} ${icon('arrow-right', { size: 18 })}</a>
+    </div>
 
-    <div class="cost" data-reveal>
+    <div class="cost cost--cards" data-reveal>
       <h3 class="cost__title">${t('homes.cost_title')}</h3>
       <div class="cost__grid">
         <div class="cost__col">
@@ -201,6 +220,7 @@ export function renderHomes({ lang, content, route }) {
         </div>
         <div class="cost__col cost__note">
           <h4>${t('homes.cost_budget_label')}</h4>
+          <p class="cost__big" aria-hidden="true">+${budget.extra_percent_min}–${budget.extra_percent_max}<span>%</span></p>
           <p>${t('homes.cost_budget', { min: budget.extra_percent_min, max: budget.extra_percent_max })}</p>
         </div>
       </div>

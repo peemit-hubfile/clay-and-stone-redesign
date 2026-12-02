@@ -50,6 +50,9 @@ ref('project-galleries', 'model_id', 'models', false);
 ref('project-highlights', 'model_id', 'models', false);
 ref('testimonials', 'model_id', 'models');
 ref('faqs', 'series_id', 'series');
+ref('series-pages', 'series_id', 'series', false);
+ref('process-page', 'step_id', 'process-steps');
+ref('article-cards', 'article_id', 'articles', false);
 ref('articles', 'author_id', 'team', false);
 for (const m of items('models')) if (!ids('project-galleries').has(m.images.gallery_id)) err(`models/${m.id}: gallery ${m.images.gallery_id} missing`);
 

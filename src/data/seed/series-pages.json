@@ -1,0 +1,145 @@
+{
+  "_meta": {
+    "collection": "series-pages",
+    "hand_authored": true,
+    "description": "Section copy and images for the series pages (/homes/<series>/). Text is verbatim from the live product pages (docs/source-archive/text/*_products_*_series.txt) unless a flag says otherwise. null = not published in that language; the page falls back to a neutral UI string.",
+    "extracted_on": "2026-11-20"
+  },
+  "items": [
+    {
+      "id": "unwind",
+      "series_id": "unwind",
+      "why": {
+        "title": { "th": "จุดเด่นของบ้านโมดูลาร์ Unwind Series", "en": "Why Choose the Unwind Series?" },
+        "text": {
+          "th": "Unwind Series คือ “บ้านที่ออกแบบเพื่อการพักผ่อนและการใช้ชีวิตอย่างเรียบง่าย ท่ามกลางธรรมชาติ บ้านโมดูลาร์ซีรีส์นี้จึงถูกออกแบบโดยยึด 4 องค์ประกอบสำคัญที่เราให้ความสำคัญตั้งแต่วันแรกของ Clay & Stone เพื่อให้คุณตัดสินใจได้อย่างมั่นใจ คุณสามารถเปรียบเทียบฟังก์ชันและดีไซน์ของบ้านแต่ละ Type ภายใน Unwind Series เพื่อค้นหาบ้านที่ “ใช่” สำหรับคุณมากที่สุด",
+          "en": "The Unwind Series is thoughtfully created for rest, simplicity, and living in harmony with nature. Every design is guided by the four core principles Clay & Stone has believed in from day one, helping you choose with confidence. Explore and compare each home type within the Unwind Series to discover the one that feels truly right for you."
+        }
+      },
+      "size": {
+        "title": { "th": "บ้านโมดูลาร์ที่ออกแบบมาอย่างได้สัดส่วน (Size & Dimension)", "en": "Well-Proportioned Modular House Design" },
+        "text": {
+          "th": "ทุกระยะและขนาดวัสดุถูกวางแผนเป็นระบบโมดูลาร์ขนาดมาตรฐาน ช่วยลดของเสียจากการก่อสร้าง ประหยัดเวลา ทุกโมดูลถอดประกอบและต่อเติมได้ตลอด ให้คุณปรับบ้านตามชีวิต ไม่ใช่ปรับชีวิตตามบ้าน",
+          "en": "Every dimension and material size is engineered on a standardized modular system, reducing construction waste and saving time. Built to be completely flexible, each module can be disassembled and expanded at any time, allowing you to adapt your home to your life, not your life to your home."
+        },
+        "images": ["/images/source/unwind/694acd6bbdf13be6a0809bd0_unwind-img-08.webp", "/images/source/unwind/694acd6bd9f8bd55b66a2a58_unwind-img-09.webp"]
+      },
+      "functions": {
+        "title": { "th": "Flexible Function", "en": "Flexible Function" },
+        "text": {
+          "th": "ภายในพื้นที่โมดูลหลักขนาด 3 x 6 เมตร สามารถปรับแต่งให้รองรับฟังก์ชันการใช้งานได้หลากหลายตามความต้องการ",
+          "en": "The main 3 × 6 meter modular space can be flexibly customized to support a variety of functions according to individual needs."
+        },
+        "items": [
+          { "name": "Bedroom", "image": "/images/source/unwind/694acd6bc58fd9845d41a2f1_unwind-img-10.webp" },
+          { "name": "Party Room", "image": "/images/source/unwind/694acd6b5b97450155199fe1_unwind-img-11.webp" },
+          { "name": "Kid's Room", "image": "/images/source/unwind/694acd6bee21e205d0d78e70_unwind-img-12.webp" },
+          { "name": "Living & Dining Room", "image": "/images/source/unwind/694acd6b06c106e41ba3b29f_unwind-img-13.webp" },
+          { "name": "Family Room", "image": "/images/source/unwind/694acd6b3012aeab9ff13f7d_unwind-img-14.webp" },
+          { "name": "Working Studio", "image": "/images/source/unwind/694acd6b5d379c4f035c3fa8_unwind-img-15.webp" }
+        ]
+      },
+      "customise": {
+        "title": { "th": "บ้านโมดูลาร์ที่คุณปรับแต่งได้", "en": "A Modular Home You Can Customize" },
+        "text": {
+          "th": "บ้านระบบโมดูลาร์ของ Unwind Series ไม่ได้มีเพียงรูปแบบเดียว แต่ประกอบขึ้นจากโมดูลแยกชิ้นที่สามารถเลือกผสมผสานได้อย่างยืดหยุ่น ไม่ว่าจะต้องการเพิ่มห้องนอน หรือขยายพื้นที่นั่งเล่นกลางแจ้ง ก็สามารถปรับเปลี่ยนได้โดยไม่ต้องสร้างใหม่ทั้งหลัง พร้อมรองรับการรื้อย้ายและติดตั้งในทำเลใหม่ได้อย่างสะดวก",
+          "en": "The Unwind Series is far from a one-size-fits-all solution. Built on a flexible modular system, it allows you to freely combine individual modules to match your exact lifestyle. Whether you want to add an extra bedroom or expand your outdoor living terrace, the design can adapt seamlessly without the need for a full reconstruction. Plus, every module is engineered for easy relocation, allowing you to disassemble and reinstall your home in a brand-new location whenever you choose."
+        },
+        "images": ["/images/source/unwind/694acd6be01a2b5b62d4abf3_unwind-img-16.webp", "/images/source/unwind/696c926e13e832bcb95bac6c_Frame-205.webp"]
+      },
+      "combine": {
+        "title": { "th": "บ้านที่ปรับเปลี่ยนได้ตามความต้องการ", "en": "Module Combination" },
+        "text": {
+          "th": "นอกจากนี้โมดูลทุกชิ้นสามารถขยายและเชื่อมต่อกันได้ ช่วยให้คุณต่อเติมหรือปรับเปลี่ยนบ้านได้อย่างยืดหยุ่น เมื่อความต้องการเปลี่ยนไปในอนาคต",
+          "en": "In addition, all modules are designed to expand and connect, giving you the flexibility to grow or adapt your home as your needs change over time."
+        },
+        "items": [
+          { "name": "Living / Dining & Bedroom", "image": "/images/source/unwind/699387cc32607bc55ce8be4e_unwind-module-1.webp" },
+          { "name": "Living / Dining & Working Studio", "image": "/images/source/unwind/699387cc48316c52962b91b1_unwind-module-2.webp" },
+          { "name": "Family & Working Studio", "image": "/images/source/unwind/699387cc7a95b740193dc072_unwind-module-3.webp" },
+          { "name": "Family & Party Room", "image": "/images/source/unwind/699387ccd51e8b544ba5d1de_unwind-module-4.webp" },
+          { "name": "Family & Kid's Room", "image": "/images/source/unwind/699387cc88fcb3f6fcddb5d8_unwind-module-5.webp" }
+        ]
+      },
+      "materials": {
+        "title": { "th": "วัสดุที่เลือกสรรมาอย่างดี", "en": "Materials" },
+        "text": {
+          "th": "วัสดุทุกชิ้นใน Unwind Series เลือกมาเพื่อความทนทานและความสบายในระยะยาว ไม่ใช่แค่ความสวยงามตอนแรกเห็น แต่ละส่วนทำงานร่วมกันเป็นระบบ",
+          "en": "Every single material in the Unwind Series is handpicked for long-term durability and comfort, not just initial aesthetic appeal. Each component is engineered to work together as a synchronized system."
+        }
+      },
+      "flags": [
+        "functions/combine names are English on both language pages (as on the live site)",
+        "combine: the live site lists 'Family & Working Studio' twice (module-3 and module-6); the duplicate is left out",
+        "combine: live spelling 'Living / Dinning' corrected to 'Dining'",
+        "materials.text: trailing clause that links to the process page dropped (the page links to How We Build separately)"
+      ],
+      "sources": ["/th/products/unwind-series", "/en/products/unwind-series"]
+    },
+    {
+      "id": "alive",
+      "series_id": "alive",
+      "why": {
+        "title": { "th": "จุดเด่นของบ้านโมดูลาร์ Alive Series", "en": "Brand Identity" },
+        "text": { "th": "บ้านที่ออกแบบเพื่อการใช้ชีวิตอย่างคล่องตัว ใกล้ชิดธรรมชาติ และเปิดรับประสบการณ์ใหม่", "en": null }
+      },
+      "size": {
+        "title": { "th": "บ้านโมดูลาร์ที่ออกแบบมาอย่างได้สัดส่วน (Size & Dimension)", "en": "Size & Dimension" },
+        "text": {
+          "th": "ทุกระยะและขนาดวัสดุถูกวางแผนเป็นระบบโมดูลาร์ขนาดมาตรฐาน ช่วยลดของเสียจากการก่อสร้าง ประหยัดเวลา ทุกโมดูลถอดประกอบและต่อเติมได้ตลอด ให้คุณปรับบ้านตามชีวิต ไม่ใช่ปรับชีวิตตามบ้าน",
+          "en": "All dimensions and material sizes are based on a standardized modular system, allowing for cost-efficiency, faster construction, and flexibility for future expansion or modification."
+        },
+        "images": ["/images/source/alive/6adca2f4744fdbb7b15d8c5a_alive-size-iso.webp", "/images/source/alive/6adca2f3e65018171dadf46b_alive-size-plan.webp"]
+      },
+      "functions": {
+        "title": { "th": "Flexible Function", "en": "Flexible Function" },
+        "text": {
+          "th": "ภายในพื้นที่โมดูลหลักขนาด 3 x 6 เมตร สามารถปรับแต่งให้รองรับฟังก์ชันการใช้งานได้หลากหลายตามความต้องการ",
+          "en": "The main 3 × 6 meter modular space can be flexibly customized to support a variety of functions according to individual needs."
+        },
+        "items": [
+          { "name": "Bedroom", "image": "/images/source/unwind/694acd6bc58fd9845d41a2f1_unwind-img-10.webp" },
+          { "name": "Bedroom & Kitchen Dining Room", "image": "/images/source/alive/6adbf5e3fa338d22ae3c174f_alive-ff-1-bedroom-kitchen-dining.webp" },
+          { "name": "Master Bedroom & Living Room", "image": "/images/source/alive/6adbf5e2f003da1430a8548b_alive-ff-2-master-bedroom-living.webp" },
+          { "name": "Bedroom & Working Room", "image": "/images/source/alive/6adbf5e3668757140aa16d29_alive-ff-4-bedroom-working.webp" },
+          { "name": "Kids & Kitchen Room", "image": "/images/source/alive/6adbf5e328b88f612a064de9_alive-ff-5-kids-kitchen.webp" },
+          { "name": "2 Bedrooms", "image": "/images/source/alive/6adbf5e38dfea2e9e386db78_alive-ff-6-2-bedrooms.webp" }
+        ]
+      },
+      "customise": {
+        "title": { "th": "บ้านโมดูลาร์ที่คุณปรับแต่งได้", "en": "Modules" },
+        "text": {
+          "th": "บ้านระบบโมดูลาร์ของ Alive Series ไม่ได้มีเพียงรูปแบบเดียว แต่ประกอบขึ้นจากโมดูลแยกชิ้นที่สามารถเลือกผสมผสานได้อย่างยืดหยุ่น ไม่ว่าจะต้องการเพิ่มห้องนอน หรือขยายพื้นที่นั่งเล่นกลางแจ้ง ก็สามารถปรับเปลี่ยนได้โดยไม่ต้องสร้างใหม่ทั้งหลัง พร้อมรองรับการรื้อย้ายและติดตั้งในทำเลใหม่ได้อย่างสะดวก",
+          "en": "Our homes are composed of multiple modular components that can be selected and combined to suit individual needs. Each module is designed for easy disassembly and reassembly, allowing the home to be relocated and installed at different locations when required."
+        },
+        "images": ["/images/source/alive/6adc7fa7eaf072fb5bde2abb_alive-module-isometric-tight.webp", "/images/source/alive/6adc7a82201fda999cc46954_alive-module-plan-split-bg.webp"]
+      },
+      "combine": {
+        "title": { "th": "บ้านที่ปรับเปลี่ยนได้ตามความต้องการ", "en": "Module Combination" },
+        "text": {
+          "th": "นอกจากนี้โมดูลทุกชิ้นสามารถขยายและเชื่อมต่อกันได้ ช่วยให้คุณต่อเติมหรือปรับเปลี่ยนบ้านได้อย่างยืดหยุ่น เมื่อความต้องการเปลี่ยนไปในอนาคต",
+          "en": "In addition, all modules are designed to expand and connect, giving you the flexibility to grow or adapt your home as your needs change over time."
+        },
+        "items": [
+          { "name": "Bedroom + Dining Pantry & Bedroom + Living", "image": "/images/source/alive/6adc06c332e4a685b69d6088_alive-cb-1-bedroom-kitchen-dining-bg.webp" },
+          { "name": "2 Bedroom & Living + Kitchen", "image": "/images/source/alive/6adc06c39c390f6d76b8f6fc_alive-cb-2-2bed-living-kitchen-bg.webp" },
+          { "name": "Kids Room + Kitchen & Bedroom + Living", "image": "/images/source/alive/6adc06c3d8c8836febd00722_alive-cb-3-kids-kitchen-master-living-bg.webp" },
+          { "name": "Bedroom + Working & Living + Kitchen", "image": "/images/source/alive/6adc06c347f2c6a779723c61_alive-cb-4-bed-working-living-kitchen-bg.webp" },
+          { "name": "Bedroom + Living & Bedroom + Dining Pantry", "image": "/images/source/alive/6adc06c47a6046ce02bd81d3_alive-cb-5-master-living-bed-kitchen-bg.webp" },
+          { "name": "2 Bedroom & Kids Room + Kitchen", "image": "/images/source/alive/6adc06c4613289a40425f83a_alive-cb-6-2bed-kids-kitchen-bg.webp" }
+        ]
+      },
+      "materials": {
+        "title": { "th": "วัสดุที่เลือกสรรมาอย่างดี", "en": "Materials" },
+        "text": { "th": null, "en": null }
+      },
+      "flags": [
+        "why.text.en: missing (the live EN page shows the Thai sentence)",
+        "customise.text.th: the live TH page says 'Unwind Series' (copied from Unwind); shown here as 'Alive Series' pending client confirmation",
+        "materials.text: the live copy on both pages names the Unwind Series (copied); a neutral UI line is used instead",
+        "functions: 'Bedroom' reuses the Unwind photo, as on the live site; there is no ff-3 image on the live site"
+      ],
+      "sources": ["/th/products/alive-series", "/en/products/alive-series"]
+    }
+  ]
+}

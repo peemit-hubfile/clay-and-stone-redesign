@@ -6,6 +6,13 @@
 @import './components.css';
 @import './home.css';
 @import './homes.css';
+@import './model.css';
+@import './series.css';
+@import './projects.css';
+@import './process.css';
+@import './contact.css';
+@import './knowledge.css';
+@import './compare.css';
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }

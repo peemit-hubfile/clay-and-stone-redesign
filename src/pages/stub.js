@@ -5,7 +5,7 @@ import { makeT, pick } from '../lib/content.js';
 import { makePicture } from '../lib/picture.js';
 import { page, href } from '../components/layout.js';
 import { icon } from '../components/icons.js';
-import { price, specList, modelSpecs, badge } from '../components/ui.js';
+import { price, specList, modelSpecs, badge, breadcrumb } from '../components/ui.js';
 
 export function renderStub({ lang, content, route }) {
   const t = makeT(content.i18n[lang]);
@@ -32,7 +32,7 @@ export function renderStub({ lang, content, route }) {
   const body = html`
 <section class="section stub">
   <div class="container">
-    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="${href(lang)}">Clay &amp; Stone</a> / <span aria-current="page">${title}</span></nav>
+    ${breadcrumb([{ label: 'Clay & Stone', href: href(lang) }, { label: title }], { lang })}
     <h1 class="stub__title">${title}</h1>
     ${route.lead ? html`<p class="stub__lead">${L(route.lead)}</p>` : ''}
     ${modelBlock}

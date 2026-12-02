@@ -88,6 +88,9 @@
   --radius-pill: 999px;
   --shadow-1: 0 1px 2px rgb(36 33 30 / 0.06), 0 2px 8px rgb(36 33 30 / 0.05);
   --shadow-2: 0 10px 30px -12px rgb(36 33 30 / 0.28);
+  /* Long, low-contrast shadows for floating cards (contact page); lift on hover. */
+  --shadow-soft: 0 1px 1px rgb(36 33 30 / 0.04), 0 24px 48px -24px rgb(36 33 30 / 0.22);
+  --shadow-lift: 0 1px 1px rgb(36 33 30 / 0.04), 0 32px 64px -28px rgb(36 33 30 / 0.32);
 
   /* Motion */
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);

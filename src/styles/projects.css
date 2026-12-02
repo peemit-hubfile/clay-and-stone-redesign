@@ -1,0 +1,61 @@
+/* Projects page (/projects/), see docs/projects-page-v1.md. The hero reuses the Our
+   Homes header (.homes-hero), the story and owner cards reuse the homepage styles. */
+.page-projects main { padding-block-start: var(--header-h); }
+.projects-hero .homes-hero__lead { font-size: var(--step-0); line-height: var(--leading-body); max-inline-size: 44rem; }
+.projects-hero + .owner-story { margin-block-start: var(--space-6); }
+
+/* 03 Completed homes, grouped by design --------------------------------------------------- */
+.projects-filter { margin-block-end: var(--space-2); }
+.projects-filter .toolbar__group { flex: 1 1 100%; min-inline-size: 0; } /* small screens: chips scroll sideways (shared toolbar rule) */
+.chip__count { margin-inline-start: 0.35em; font-size: 0.75em; font-variant-numeric: tabular-nums; opacity: 0.65; }
+.projects-list { display: grid; }
+.project { display: grid; gap: var(--space-5); padding-block: var(--space-8); border-block-end: 1px solid var(--color-line); scroll-margin-block-start: calc(var(--header-h-compact) + var(--space-4)); }
+.project:last-child { border-block-end: 0; padding-block-end: 0; }
+.project[hidden] { display: none; }
+.project__head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: var(--space-3) var(--space-6); }
+.project__head .eyebrow { margin: 0 0 var(--space-2); }
+.project__title { font-size: var(--step-4); font-weight: var(--weight-light); line-height: 1.05; }
+:lang(th) .project__title { font-weight: var(--weight-regular); }
+.project__meta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3) var(--space-6); }
+.project__places { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.project__places > span { display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.2rem 0.75rem; border-radius: var(--radius-pill); background: var(--color-surface); font-size: var(--step--1); }
+.project__places .icon { color: var(--color-ink-muted); }
+
+/* Bento: one large photo and four small ones (two full rows); the last carries "+n". */
+.project__grid { display: grid; gap: 6px; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: clamp(8rem, 13vw, 13rem); }
+.project__tile { position: relative; min-inline-size: 0; overflow: hidden; border-radius: var(--radius-xs); background: var(--color-surface-2); }
+.project__tile--lead { grid-column: span 2; grid-row: span 2; }
+.project__tile a { display: block; inline-size: 100%; block-size: 100%; }
+.project__tile picture, .project__tile img { display: block; inline-size: 100%; block-size: 100%; object-fit: cover; }
+.project__tile img { transition: transform var(--dur-slow) var(--ease-out), filter var(--dur-med); }
+.project__tile a:hover img { transform: scale(1.04); filter: brightness(0.9); }
+.project__tile a:focus-visible { outline-offset: -4px; }
+.project__more { position: absolute; inset: 0; display: grid; place-items: center; background: rgb(20 19 19 / 0.55); color: var(--c-paper); font-family: var(--font-latin); font-size: var(--step-2); font-weight: var(--weight-light); }
+.project__all { justify-self: start; }
+.project__all[hidden] { display: none; }
+@media (max-width: 47.99em) {
+  .project { padding-block: var(--space-7); }
+  .project__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 9rem; }
+  .project__tile--lead { grid-column: 1 / -1; grid-row: span 2; }
+}
+
+/* 04 Where homes have been handed over ---------------------------------------------------- */
+.projects-places { background: var(--color-inverse-bg); color: var(--color-inverse-ink); }
+.projects-places__grid { display: grid; gap: var(--space-7); }
+.projects-places__title { font-size: var(--step-4); font-weight: var(--weight-light); margin-block-end: var(--space-4); }
+:lang(th) .projects-places__title { font-weight: var(--weight-regular); font-size: var(--step-3); }
+.projects-places__lead { color: var(--color-inverse-muted); max-inline-size: 30rem; margin-block-end: var(--space-6); }
+/* Wrapping row: items grow to fill each line, so no empty cells show the divider colour. */
+.places { display: flex; flex-wrap: wrap; gap: 1px; background: color-mix(in srgb, var(--c-paper) 16%, transparent); border: 1px solid color-mix(in srgb, var(--c-paper) 16%, transparent); border-radius: var(--radius-md); overflow: hidden; }
+.place { flex: 1 1 11rem; display: grid; gap: var(--space-3); align-content: start; padding: var(--space-5); background: var(--color-inverse-bg); }
+.place__name { display: flex; align-items: center; gap: var(--space-2); font-size: var(--step-2); font-weight: var(--weight-light); }
+:lang(th) .place__name { font-weight: var(--weight-regular); }
+.place__name .icon { color: var(--color-inverse-muted); flex: none; }
+.place__models { display: grid; gap: var(--space-1); font-size: var(--step--1); }
+.place__models a { display: inline-flex; min-block-size: 1.5rem; align-items: center; color: var(--color-inverse-muted); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--c-paper) 30%, transparent); text-underline-offset: 0.25em; }
+.place__models a:hover { color: var(--color-inverse-ink); }
+@media (min-width: 64em) { .projects-places__grid { grid-template-columns: 4fr 7fr; gap: var(--space-9); align-items: start; } }
+
+/* 06 Designs with renders only ---------------------------------------------------------------- */
+.projects-renders { background: var(--color-surface); }
+.projects-renders__grid { display: grid; gap: var(--space-6) var(--space-5); grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); max-inline-size: 60rem; }

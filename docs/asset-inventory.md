@@ -44,7 +44,7 @@ Format mix: 142 WebP, 30 PNG, 2 JPEG, 2 SVG. **Only 2 of ~170 content images hav
 | Process / factory | 4 process images at 453 px | **No factory or installation-day photography or video stills** at quality |
 | Team | 3 portraits, 617×420 | Need high-res portraits |
 | Testimonials | 3 screenshots + 2 avatars + 1 placeholder | Need consented, proper photos |
-| Logo | Not extracted as a file | **Need SVG logo** (light and dark) |
+| Logo | 3 inline SVGs from the live site header/CTA/footer (`currentColor`), kept in `public/images/source/brand/` (git-ignored) | Confirm with the client; master files still preferred |
 | Video | 10 s hero clip; 13.4 MB Netlify clip; 7 YouTube episodes | Need source files to produce a compressed hero loop + poster |
 
 ## 4. Asset quality issues on the live site

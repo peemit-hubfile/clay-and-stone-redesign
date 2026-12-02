@@ -159,6 +159,33 @@ if (materialsRoot) import('./materials.js').then((m) => m.initMaterials(material
 const homesRoot = document.querySelector('[data-homes]');
 if (homesRoot) import('./homes.js').then((m) => m.initHomes(homesRoot));
 
+// Model detail page: lightbox, swipe counter, in-page nav, mobile price bar.
+if (document.body.classList.contains('page-model')) import('./model.js').then((m) => m.initModel(document.body));
+// Series page: in-page navigation highlight.
+const seriesJump = document.querySelector('.series-jump');
+if (seriesJump) import('./model.js').then((m) => m.initJump(seriesJump));
+
+// How We Build: step tabs.
+const stepperRoot = document.querySelector('[data-stepper]');
+if (stepperRoot) import('./stepper.js').then((m) => m.initStepper(stepperRoot));
+
+// How We Build: budget estimate.
+const estimateRoot = document.querySelector('[data-estimate]');
+if (estimateRoot) import('./estimate.js').then((m) => m.initEstimate(estimateRoot));
+
+// Contact page: booking form (demo), map on request, copy address.
+if (document.body.classList.contains('page-contact')) import('./contact.js').then((m) => m.initContact(document.body));
+
+// Good to Know: FAQ search/filter, videos on request.
+const compareRoot = document.querySelector('[data-cmp]');
+if (compareRoot) import('./compare.js').then((m) => m.initCompare(compareRoot));
+
+if (document.body.classList.contains('page-knowledge')) import('./knowledge.js').then((m) => m.initKnowledge(document.body));
+
+// Projects page: design filter and photo viewer.
+const projectsRoot = document.querySelector('[data-projects]');
+if (projectsRoot) import('./projects.js').then((m) => m.initProjects(projectsRoot));
+
 // Home Finder (loaded only where present).
 const finderRoot = document.querySelector('[data-finder]');
 if (finderRoot) import('./finder-ui.js').then((m) => m.initFinder(finderRoot));

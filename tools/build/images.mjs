@@ -17,6 +17,10 @@ const FORCE = process.argv.includes('--force');
 const EXTRA = [
   '/images/source/misc/694722e5b5351c705601b75d_contact-banner.webp',
   '/images/source/projects/6973b669a84a9e740e476ed4_standard-07.webp',
+  // Contact page: interior photos from the live contact page.
+  '/images/source/misc/6947227ec290d2303cbd848f_contact-img-1.webp',
+  '/images/source/misc/6947227e5eaa2b1d7aede238_contact-img-2.webp',
+  '/images/source/misc/6947227e8e251d0a6ad18993_contact-img-3.webp',
 ];
 
 const refs = new Set(EXTRA);

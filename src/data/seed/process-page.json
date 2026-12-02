@@ -1,0 +1,75 @@
+{
+  "_meta": {
+    "collection": "process-page",
+    "hand_authored": true,
+    "description": "Who does what at each step of the build, for /how-we-build. One item per process step (step_id → process-steps.json) plus an after-handover item. Every line restates a published fact; `source` says where. `pending: true` marks a line whose timing within the process is a layout suggestion, not a published fact. Maps to a Webflow CMS collection: we / you become two multi-line (rich text) fields.",
+    "extracted_on": "2026-11-20"
+  },
+  "items": [
+    {
+      "id": "step-1",
+      "step_id": "step-1",
+      "we": [
+        { "th": "ทีมออกแบบทำงานร่วมกับคุณอย่างใกล้ชิด เพื่อพัฒนาแบบบ้านให้ตรงตามความต้องการ", "en": "Our design team works closely with you to develop the design around your needs", "source": "/process step 1" },
+        { "th": "ปรับผัง ตำแหน่งห้อง หรือเพิ่มฟังก์ชันเฉพาะจุดได้ ก่อนเริ่มผลิต", "en": "Adjust the layout and room placement, or add specific functions, before production starts", "source": "faq-projects-06" }
+      ],
+      "you": [
+        { "th": "แจ้งความต้องการและฟังก์ชันที่อยากได้", "en": "Tell us how you want to live and the functions you need", "source": "/process step 1" },
+        { "th": "สรุปแบบให้ลงตัวก่อนสั่งซื้อ", "en": "Settle the design before you place an order", "source": "/process step 1" }
+      ]
+    },
+    {
+      "id": "step-2",
+      "step_id": "step-2",
+      "we": [
+        { "th": "เริ่มผลิตที่โรงงานตามแบบที่อนุมัติ ใช้เวลาประมาณ 60–90 วัน ขึ้นอยู่กับคิวงาน", "en": "Manufacture your home in the factory from the approved design: about 60–90 days, depending on the production queue", "source": "/process step 2; faq-unwind-series-05" },
+        { "th": "การผลิตในโรงงานควบคุมมาตรฐานได้แม่นยำ และไม่ขึ้นกับสภาพอากาศหน้างาน", "en": "Factory production keeps quality consistent and does not depend on the weather on site", "source": "faq-unwind-series-05" }
+      ],
+      "you": [
+        { "th": "เซ็นสัญญาสั่งผลิตและชำระเงินงวดแรก", "en": "Sign the contract and make the first payment", "source": "/process step 2" },
+        { "th": "เตรียมฐานราก: จ้างผู้รับเหมาในพื้นที่ตามแบบที่เราให้ หรือให้เราประสานงานให้", "en": "Prepare the foundation: hire a local contractor using our specifications, or ask us to coordinate it", "source": "faq-projects-05; settings.offer.customer_prepares", "pending": true },
+        { "th": "เตรียมการเชื่อมต่อระบบน้ำ-ไฟภายนอก", "en": "Arrange the external water and electricity connections", "source": "settings.offer.customer_prepares", "pending": true }
+      ]
+    },
+    {
+      "id": "step-3",
+      "step_id": "step-3",
+      "we": [
+        { "th": "ทีมวิศวกรเข้าประเมินหน้างานก่อนติดตั้ง ดูจุดติดตั้งและทางเข้า-ออกของรถขนส่ง", "en": "Our engineers assess the site before installation, including the installation point and access for delivery vehicles", "source": "faq-unwind-series-04; faq-projects-05" },
+        { "th": "เมื่อผลิตเสร็จราว 70% ขนส่งโมดูลไปยังที่ดินของคุณ", "en": "Deliver the modules to your land once production is about 70% complete", "source": "/process step 3" },
+        { "th": "หน้างานไม่มีงานก่อสร้างขนาดใหญ่ ลดฝุ่น เสียง และการรบกวนพื้นที่โดยรอบ", "en": "No heavy construction on your land, so less dust, noise and disturbance to neighbours", "source": "faq-unwind-series-05" }
+      ],
+      "you": [
+        { "th": "ให้มีทางเข้าที่รถเครนหรือรถบรรทุกเข้าถึงจุดติดตั้งได้", "en": "Make sure a crane or truck can reach the installation point", "source": "settings.offer.site_requirements" }
+      ]
+    },
+    {
+      "id": "step-4",
+      "step_id": "step-4",
+      "we": [
+        { "th": "ติดตั้งและประกอบโมดูลทั้งหมดที่หน้างาน ใช้เวลาประมาณ 15 วัน", "en": "Assemble all modules on site in about 15 days", "source": "/process step 4" },
+        { "th": "ส่งมอบบ้านที่เสร็จสมบูรณ์ ทั้งโครงสร้าง ผนัง หลังคา พื้น ระบบไฟฟ้า และระบบสุขาภิบาลภายใน", "en": "Hand over a complete home: structure, walls, roof, floors, internal electrics and plumbing", "source": "faq-projects-04" }
+      ],
+      "you": [
+        { "th": "รับมอบบ้าน แล้วเข้าอยู่ได้ทันที", "en": "Take the keys and move in", "source": "/process step 4; faq-projects-04" }
+      ]
+    },
+    {
+      "id": "after",
+      "step_id": null,
+      "title": { "th": "หลังส่งมอบ", "en": "After handover" },
+      "text": { "th": "ทีมงาน Clay & Stone ดูแลหลังการขายโดยตรง ไม่ได้โอนให้ผู้รับเหมาภายนอก", "en": "After-sales care comes directly from the Clay & Stone team, not an outside contractor." },
+      "we": [
+        { "th": "รับประกันงานทั่วไป 1 ปี และงานโครงสร้าง 5 ปี", "en": "One-year warranty on general workmanship, five years on the structure", "source": "settings.offer.warranty" },
+        { "th": "หากพบปัญหาหลังเข้าอยู่ ทีมช่างเทคนิคพร้อมเข้าตรวจสอบและแก้ไข", "en": "If something comes up after you move in, our technical team comes out to inspect and fix it", "source": "faq-home-05" }
+      ],
+      "you": [
+        { "th": "แจ้งทีมงานได้โดยตรงทาง LINE โทรศัพท์ หรืออีเมล", "en": "Contact the team directly on LINE, by phone or by email", "source": "settings.contact" }
+      ]
+    }
+  ],
+  "flags": [
+    "step-2 you[1..2]: the live site says the customer prepares the foundation and external connections, but not when; placing them during production (before the modules arrive) is a layout suggestion to confirm with the client"
+  ],
+  "sources": ["/th/process", "/en/process", "faqs.json", "settings.json"]
+}
