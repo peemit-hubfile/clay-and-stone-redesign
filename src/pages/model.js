@@ -84,8 +84,8 @@ export function renderModel({ lang, content, route }) {
   <h2 class="model-sec__title" id="overview-title">${t('detail.overview_title')}</h2>
   ${desc ? html`<p class="model-overview__desc">${desc}</p>` : html`<p class="muted">${L(s.tagline)}</p>`}
   <dl class="model-facts">
-    <div><dt>${t('detail.suits')}</dt><dd><ul class="tag-list" role="list">${uses.map((u) => html`<li>${u}</li>`)}</ul></dd></div>
-    ${places.length ? html`<div><dt>${t('detail.built_in')}</dt><dd><ul class="tag-list" role="list">${places.map((p) => html`<li>${icon('map-pin', { size: 14 })}${provinceName(p)}</li>`)}</ul></dd></div>` : ''}
+    <div><dt>${t('detail.suits')}</dt><dd><ul class="model-facts__run" role="list">${uses.map((u) => html`<li>${u}</li>`)}</ul></dd></div>
+    ${places.length ? html`<div><dt>${t('detail.built_in')}</dt><dd><ul class="model-facts__run" role="list">${places.map((p) => html`<li>${icon('map-pin', { size: 16 })}${provinceName(p)}</li>`)}</ul></dd></div>` : ''}
     <div><dt>${t('model.series')}</dt><dd><a href="${href(lang, `homes/${s.slug}`)}">${L(s.name)}</a> · <span lang="en">${s.concept.en}</span></dd></div>
   </dl>
   ${features ? html`
@@ -154,14 +154,17 @@ export function renderModel({ lang, content, route }) {
   <h2 class="model-sec__title" id="price-title">${t('detail.price_title')}</h2>
   <p class="model-sec__lead">${t('detail.price_lead')}</p>
   <div class="model-cost">
-    <div class="model-cost__col">
+    <div class="model-cost__col model-cost__col--in">
       <h3>${t('model.included')}</h3>
-      <ul role="list" class="cost__list">${offer.included.map((x) => html`<li>${icon('check', { size: 18 })}${L(x)}</li>`)}</ul>
+      <ul role="list" class="model-cost__list">${offer.included.map((x) => html`<li>${icon('check', { size: 18 })}${L(x)}</li>`)}</ul>
     </div>
-    <div class="model-cost__col">
+    <div class="model-cost__col model-cost__col--prep">
       <h3>${t('model.customer_prepares')}</h3>
-      <ul role="list" class="cost__list cost__list--prep">${offer.customer_prepares.map((x) => html`<li>${icon('arrow-right', { size: 18 })}${L(x)}</li>`)}</ul>
-      <p class="model-cost__note">${t('homes.cost_budget', { min: offer.budget_guidance.extra_percent_min, max: offer.budget_guidance.extra_percent_max })}</p>
+      <ul role="list" class="model-cost__list">${offer.customer_prepares.map((x) => html`<li>${icon('arrow-right', { size: 18 })}${L(x)}</li>`)}</ul>
+      <p class="model-cost__budget">
+        <span class="model-cost__pct" aria-hidden="true">+${offer.budget_guidance.extra_percent_min}–${offer.budget_guidance.extra_percent_max}%</span>
+        <span>${t('homes.cost_budget', { min: offer.budget_guidance.extra_percent_min, max: offer.budget_guidance.extra_percent_max })}</span>
+      </p>
     </div>
   </div>
   <div class="model-offer">
@@ -184,21 +187,29 @@ export function renderModel({ lang, content, route }) {
   <a class="link-arrow" href="${href(lang, 'how-we-build')}">${t('detail.timeline_more')} ${icon('arrow-right', { size: 18 })}</a>
 </section>`;
 
+  // Materials: a list of parts beside one photo + description (tabs, wired up in
+  // scripts/model.js from 48em); a swipe row of cards on phones and without JS.
   const mats = content.materials.filter((x) => x.applies_to.includes(m.series_id));
+  const matName = (x) => t(`detail.mat_${x.id.replace(/-/g, '_')}`);
   const materials = mats.length ? html`
 <section class="model-sec" id="materials" aria-labelledby="materials-title">
   <h2 class="model-sec__title" id="materials-title">${t('detail.materials_title')}</h2>
   <p class="model-sec__lead">${t('detail.materials_lead', { series: L(s.name) })}</p>
-  <div class="model-mats">
-    ${mats.map((x) => html`
-    <details class="model-mat">
-      <summary>
-        <span class="model-mat__thumb">${picture(x.image, { alt: '', sizes: '4rem' })}</span>
-        <h3 lang="en">${x.name.en}</h3>
-        ${icon('chevron-down')}
-      </summary>
-      <p>${L(x.text)}</p>
-    </details>`)}
+  <div class="model-mats" data-mats>
+    <ol class="model-mats__tabs" aria-label="${t('detail.materials_title')}" hidden>
+      ${mats.map((x, i) => html`<li><button type="button" id="mat-tab-${x.id}" aria-controls="mat-${x.id}"><span class="model-mats__n">${String(i + 1).padStart(2, '0')}</span>${matName(x)}</button></li>`)}
+    </ol>
+    <div class="model-mats__panels" role="group" tabindex="0" aria-labelledby="materials-title">
+    ${mats.map((x, i) => html`
+      <article class="model-mat" id="mat-${x.id}" aria-labelledby="mat-title-${x.id}">
+        <figure class="model-mat__photo">${picture(x.image, { alt: '', sizes: '(min-width: 64em) 34rem, (min-width: 48em) 55vw, 80vw' })}</figure>
+        <div class="model-mat__body">
+          <p class="model-mats__n" aria-hidden="true">${String(i + 1).padStart(2, '0')}</p>
+          <h3 id="mat-title-${x.id}">${matName(x)}${lang === 'th' ? html` <span lang="en">${x.name.en}</span>` : ''}</h3>
+          <p>${L(x.text)}</p>
+        </div>
+      </article>`)}
+    </div>
   </div>
 </section>` : '';
 
@@ -225,9 +236,6 @@ export function renderModel({ lang, content, route }) {
   <div class="model-summary__card">
     <p class="model-summary__name" id="summary-title"><span>${L(s.name)}</span> ${L(m.name)}</p>
     ${price(m, { t, lang, size: 'lg' })}
-    <dl class="model-summary__specs">
-      ${specLine.map((x) => html`<div><dt>${icon(x.icon, { size: 18 })}${x.label}</dt><dd>${x.text}</dd></div>`)}
-    </dl>
     <ul class="model-summary__quick" role="list">
       <li>${icon('clock', { size: 16 })}${t('detail.quick_production', { min: tl.production_days.min, max: tl.production_days.max })}</li>
       <li>${icon('home', { size: 16 })}${t('detail.quick_onsite', { d: tl.onsite_assembly_days })}</li>
@@ -245,7 +253,7 @@ export function renderModel({ lang, content, route }) {
   </div>
 </aside>`;
 
-  const jump = [['overview', 'nav_overview'], ['plan', 'nav_plan'], ['price', 'nav_price'], faqs.length && ['faq', 'nav_faq']].filter(Boolean);
+  const jump = [['overview', 'nav_overview'], ['plan', 'nav_plan'], ['price', 'nav_price'], mats.length && ['materials', 'nav_materials'], faqs.length && ['faq', 'nav_faq']].filter(Boolean);
   const body = html`
 <div class="container model-layout">
   ${summary}

@@ -8,7 +8,8 @@ export function initRail(root) {
   if (!track) return;
 
   const step = () => {
-    const card = track.firstElementChild;
+    // The first card that is shown (a filter may hide some).
+    const card = [...track.children].find((c) => c.offsetWidth > 0);
     const gap = parseFloat(getComputedStyle(track).columnGap) || 0;
     return card ? card.getBoundingClientRect().width + gap : track.clientWidth * 0.8;
   };

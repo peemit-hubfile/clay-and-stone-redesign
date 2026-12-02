@@ -26,6 +26,7 @@ export function loadContent() {
     seriesPages: items('series-pages.json'),
     processPage: items('process-page.json'),
     articleCards: items('article-cards.json'),
+    articleBodies: items('article-bodies.json'),
     team: items('team.json'),
     articles: items('articles.json'),
     videos: items('videos.json'),

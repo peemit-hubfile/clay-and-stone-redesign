@@ -1,0 +1,3183 @@
+{
+  "_meta": {
+    "collection": "article-bodies",
+    "generated_by": "tools/seed/article-content.mjs",
+    "generated_from": "docs/source-archive/text/<lang>_blogs_<slug>.txt (verbatim text of the live articles)",
+    "note": "img blocks keep the live CDN URL; the page shows an image only once it is in the local image pipeline."
+  },
+  "items": [
+    {
+      "id": "prefab-homes-lifespan",
+      "article_id": "prefab-homes-lifespan",
+      "body": {
+        "th": [
+          {
+            "t": "p",
+            "parts": [
+              "เวลาพูดถึงการสร้างบ้าน หลายคนมักเริ่มต้นจากการเลือกแบบบ้าน งบประมาณ หรือระยะเวลาก่อสร้าง แต่เมื่อเริ่มศึกษาข้อมูลอย่างจริงจัง คำถามหนึ่งที่มักตามมาเสมอก็คือ"
+            ]
+          },
+          {
+            "t": "quote",
+            "text": "บ้านสำเร็จรูปอยู่ได้กี่ปี?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "เพราะบ้านไม่ใช่สินค้าที่ซื้อแล้วเปลี่ยนทุกไม่กี่ปี แต่เป็นพื้นที่ที่เราอยากใช้ชีวิตกับครอบครัวไปอีกนาน หลายคนจึงกังวลว่า บ้านสำเร็จรูปหรือบ้านโมดูลาร์จะมีความแข็งแรงเพียงพอสำหรับการอยู่อาศัยระยะยาวหรือไม่"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ความจริงแล้ว คำตอบไม่ได้อยู่ที่ว่าบ้านหลังนั้นสร้างด้วยระบบใด แต่อยู่ที่ คุณภาพของการออกแบบ มาตรฐานการผลิต การเลือกใช้วัสดุ และรายละเอียดของงานก่อสร้าง มากกว่าค่ะ"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ปัจจุบัน เทคโนโลยี",
+              {
+                "text": "บ้านสำเร็จรูป",
+                "href": "https://youtu.be/Uo16eHa15rk?si=zz06qwkrOdHlf4sI",
+                "internal": false
+              },
+              "ได้พัฒนาไปไกลกว่าภาพจำในอดีตมาก แม้แต่",
+              {
+                "text": "บ้านน็อคดาวน์ สไตล์รีสอร์ท",
+                "href": "knowledge/knockdown-house-ideas",
+                "internal": true
+              },
+              "หรือบ้านโมดูลาร์คุณภาพสูง ก็สามารถออกแบบให้เป็นบ้านพักอาศัยถาวรที่แข็งแรง อยู่สบาย และรองรับการใช้งานในระยะยาวได้ไม่ต่างจากบ้านก่อสร้างทั่วไป"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "บทความนี้ Clay & Stone อยากชวนทุกคนมาทำความเข้าใจว่า อะไรคือปัจจัยที่ส่งผลต่ออายุการใช้งานของบ้านสำเร็จรูป และควรเลือกบ้านอย่างไร เพื่อให้บ้านหลังนี้อยู่กับเราไปได้อีกหลายสิบปีค่ะ"
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s1",
+            "text": "บ้านสำเร็จรูปมีอายุการใช้งานกี่ปี?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "หากถามว่าบ้านสำเร็จรูปมีอายุการใช้งานกี่ปี คำตอบคือ ไม่มีตัวเลขตายตัวค่ะ เพราะขึ้นอยู่กับทั้งระบบโครงสร้าง คุณภาพของวัสดุ มาตรฐานการผลิต สภาพแวดล้อม และการดูแลรักษาในระยะยาว"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "อย่างไรก็ตาม หากเป็น",
+              {
+                "text": "แบบบ้านสำเร็จรูป",
+                "href": "homes/unwind-series",
+                "internal": true
+              },
+              "ที่ได้รับการออกแบบตามหลักวิศวกรรม เลือกใช้วัสดุที่มีคุณภาพ และมีการบำรุงรักษาอย่างเหมาะสม ก็สามารถรองรับการอยู่อาศัยได้ หลายสิบปี ไม่ต่างจากบ้านพักอาศัยทั่วไป"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ที่ Clay & Stone เอง เรามีลูกค้าบางท่านที่ยังใช้งานบ้านสำเร็จรูปซึ่งสร้างมาตั้งแต่รุ่นคุณพ่อ ปัจจุบันผ่านมานานกว่า 20 ปี บ้านยังคงแข็งแรงและใช้งานได้ตามปกติ ซึ่งสะท้อนให้เห็นว่า อายุการใช้งานของบ้านไม่ได้ขึ้นอยู่กับคำว่า \"บ้านสำเร็จรูป\" เพียงอย่างเดียว แต่ขึ้นอยู่กับคุณภาพของการออกแบบ การเลือกใช้วัสดุ และการดูแลรักษาตลอดอายุการใช้งานด้วยค่ะ"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ดังนั้น แทนที่จะมองหาตัวเลขว่า \"บ้านอยู่ได้กี่ปี\" อาจลองเปลี่ยนคำถามเป็นว่า \"บ้านหลังนี้ถูกออกแบบและสร้างมาให้ใช้งานได้ยาวนานแค่ไหน?\" เพราะคำถามนี้จะช่วยให้เราเห็นคุณภาพของบ้านได้มากกว่าตัวเลขเพียงอย่างเดียวค่ะ"
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s2",
+            "text": "ความเข้าใจผิดที่พบบ่อยเกี่ยวกับบ้านสำเร็จรูป"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "หลายคนยังคุ้นเคยกับภาพของบ้านสำเร็จรูปในอดีต ไม่ว่าจะเป็นบ้านสำนักงาน บ้านไซต์งาน หรืออาคารชั่วคราว จึงทำให้เกิดความเข้าใจว่าบ้านประเภทนี้มีอายุการใช้งานสั้น และไม่เหมาะกับการอยู่อาศัยในระยะยาว"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "แต่ในความเป็นจริง บ้านสำเร็จรูปในปัจจุบันมีหลายระบบ และได้รับการพัฒนาอย่างต่อเนื่อง โดยเฉพาะ บ้านโมดูลาร์ (Modular House) ซึ่งถูกออกแบบให้เป็นบ้านพักอาศัยตั้งแต่ต้น ทั้งในด้านโครงสร้าง งานระบบ และรายละเอียดทางสถาปัตยกรรม"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ข้อดีของระบบนี้คือ ชิ้นส่วนหลักของบ้านผลิตภายในโรงงานที่สามารถควบคุมคุณภาพได้อย่างแม่นยำ ก่อนนำมาติดตั้งที่หน้างาน จึงช่วยลดความคลาดเคลื่อนจากการก่อสร้าง ลดผลกระทบจากสภาพอากาศ และทำให้คุณภาพของงานมีความสม่ำเสมอมากขึ้น"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "สุดท้ายแล้ว สิ่งที่กำหนดอายุการใช้งานของบ้าน จึงไม่ใช่คำว่า \"บ้านสำเร็จรูป\" แต่คือมาตรฐานของผู้ผลิตและความใส่ใจในรายละเอียดตั้งแต่วันแรกของการออกแบบค่ะ"
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s3",
+            "text": "ปัจจัยสำคัญที่กำหนดอายุการใช้งานของบ้านสำเร็จรูป"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "การที่บ้านหลังหนึ่งจะอยู่ได้นานแค่ไหน ไม่ได้ขึ้นอยู่กับโชคชะตา แต่ขึ้นอยู่กับปัจจัยหลักๆ 5 ประการต่อไปนี้:"
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "1. โครงสร้างที่แข็งแรง เริ่มต้นจากวัสดุที่เลือกใช้"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "เวลาพูดถึงความแข็งแรงของบ้าน หลายคนมักนึกถึงความหนาของโครงสร้างเป็นอันดับแรก ซึ่งก็ไม่ผิดค่ะ เพราะโครงสร้างคือหัวใจของบ้านทุกหลัง"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "แต่ในความเป็นจริง ความแข็งแรงไม่ได้ขึ้นอยู่กับเหล็กเพียงอย่างเดียว ระบบป้องกันสนิมก็มีความสำคัญไม่แพ้กัน โดยเฉพาะในประเทศไทยที่ต้องเผชิญทั้งแดดจัด ฝนตกหนัก และความชื้นเกือบตลอดทั้งปี"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ที่ Clay & Stone เราเลือกใช้โครงสร้างเหล็กมาตรฐาน มอก. พร้อมเคลือบสีกันสนิมเกรดสูงจาก BEGER ทั้งระบบ GLIPTECH และสีทับหน้าหนาถึง 2 ชั้น เพื่อช่วยปกป้องโครงสร้างจากการกัดกร่อนและยืดอายุการใช้งานในระยะยาว"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "รายละเอียดเหล่านี้อาจมองไม่เห็นเมื่อบ้านสร้างเสร็จแล้ว แต่กลับเป็นส่วนสำคัญที่ช่วยให้บ้านยังคงแข็งแรงและใช้งานได้อย่างมั่นใจไปอีกหลายปีค่ะ"
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a4cbe8a753361e1b7a73cfe_1%20(14).png",
+            "alt": ""
+          },
+          {
+            "t": "h3",
+            "text": "2. ระบบผนังและรายละเอียดรอยต่อที่ได้รับการออกแบบอย่างใส่ใจ"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "เวลาชมบ้าน หลายคนมักมองเห็นเพียงดีไซน์ภายนอก แต่สิ่งที่ช่วยให้บ้านอยู่กับเราไปได้อีกนาน กลับเป็นรายละเอียดเล็ก ๆ ที่ซ่อนอยู่ภายในผนังและรอยต่อต่าง ๆ"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Clay & Stone เลือกใช้แผ่น Smartboard ที่มีความหนามากกว่าระดับที่พบได้ทั่วไป ช่วยเพิ่มความแข็งแรง ลดความเปราะบาง และรองรับการใช้งานในระยะยาวได้ดียิ่งขึ้น"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "อีกหนึ่งจุดที่เราให้ความสำคัญคือ รอยต่อของผนัง ซึ่งเป็นบริเวณที่ต้องเผชิญทั้งแดด ฝน และการเปลี่ยนแปลงของอุณหภูมิอยู่เสมอ เราจึงใช้ระบบ PU Sealant เพื่อปิดรอยต่อ ก่อนปิดทับด้วยวัสดุตกแต่งอีกชั้นหนึ่ง ช่วยลดการสัมผัสของรอยต่อกับน้ำฝนโดยตรง และช่วยเพิ่มความมั่นใจในการป้องกันความชื้นเมื่อใช้งานจริง"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "แม้จะเป็นรายละเอียดเล็ก ๆ แต่กลับเป็นหนึ่งในปัจจัยที่ช่วยให้บ้านใช้งานได้อย่างมั่นใจในระยะยาวค่ะ"
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a4cbeb43225164897efcc20_2%20(13).png",
+            "alt": ""
+          },
+          {
+            "t": "h3",
+            "text": "3. การออกแบบที่เหมาะกับสภาพอากาศของประเทศไทย"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "บ้านที่สวย ไม่ได้แปลว่าจะอยู่สบายเสมอไปค่ะ"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ประเทศไทยมีทั้งแดดจัด ฝนตกหนัก และความชื้นสูงเกือบตลอดทั้งปี บ้านที่ออกแบบมาสำหรับประเทศเขตหนาว อาจดูสวยในภาพ แต่เมื่อนำมาใช้งานจริง ก็อาจไม่ตอบโจทย์สภาพอากาศของบ้านเรา"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ด้วยเหตุนี้ Clay & Stone จึงให้ความสำคัญกับการออกแบบที่เหมาะกับการอยู่อาศัยในเมืองไทย ไม่ว่าจะเป็นชายคาที่ยื่นยาวเพื่อช่วยลดฝนสาด พื้นที่ระเบียงที่ใช้งานได้จริง รวมถึงการวางตำแหน่งช่องเปิดเพื่อส่งเสริมการระบายอากาศตามธรรมชาติ"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "รายละเอียดเหล่านี้ไม่เพียงช่วยให้บ้านอยู่สบายขึ้น แต่ยังช่วยลดผลกระทบจากแดด ฝน และความชื้น ซึ่งล้วนส่งผลต่ออายุการใช้งานของวัสดุในระยะยาวด้วยค่ะ"
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a4cbee140c3b471dd90deb4_3%20(13).png",
+            "alt": ""
+          },
+          {
+            "t": "h3",
+            "text": "4. ฐานรากที่ได้มาตรฐาน ช่วยให้บ้านมั่นคงตั้งแต่เริ่มต้น"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "หลายคนให้ความสำคัญกับตัวบ้าน แต่กลับลืมว่า",
+              {
+                "text": "ฐานราก",
+                "href": "https://youtu.be/Y3KcE5FpbS4?si=DmwHvmwlYS8aPBPA",
+                "internal": false
+              },
+              "คือสิ่งที่รองรับบ้านทั้งหลัง"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ต่อให้ตัวบ้านแข็งแรงเพียงใด หากฐานรากไม่เหมาะกับสภาพดิน ก็อาจเกิดปัญหาการทรุดตัวหรือการใช้งานในระยะยาวได้"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Clay & Stone จึงมีบริการระบบฐานรากสำเร็จรูปจากโรงงาน (Precast Foundation) ที่ช่วยให้การติดตั้งมีความรวดเร็ว ควบคุมคุณภาพได้ดี และลดความคลาดเคลื่อนที่อาจเกิดขึ้นจากการทำงานหน้างาน"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "เมื่อโครงสร้างและฐานรากทำงานร่วมกันอย่างเหมาะสม ก็ช่วยเพิ่มความมั่นใจให้กับการอยู่อาศัยในระยะยาวได้มากยิ่งขึ้นค่ะ"
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a4cbeeedd2163b309cd9829_4%20(16).png",
+            "alt": ""
+          },
+          {
+            "t": "h3",
+            "text": "5. การดูแลรักษาอย่างสม่ำเสมอ ช่วยยืดอายุการใช้งานของบ้าน"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ไม่ว่าจะเป็นบ้านสำเร็จรูปหรือบ้านก่อสร้างทั่วไป ทุกบ้านล้วนต้องการการดูแลรักษาค่ะ"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "การตรวจสอบหลังคา รางน้ำ สีภายนอก รวมถึงรอยต่อของผนังและหน้าต่างอย่างสม่ำเสมอ จะช่วยป้องกันปัญหาเล็ก ๆ ไม่ให้กลายเป็นค่าใช้จ่ายก้อนใหญ่ในอนาคต"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "การดูแลบ้านเป็นประจำ ยังช่วยให้วัสดุต่าง ๆ ทำงานได้เต็มประสิทธิภาพ และทำให้บ้านยังคงน่าอยู่เหมือนวันแรกไปได้อีกหลายปี"
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s4",
+            "text": "ก่อนเลือกบ้านสำเร็จรูป ลองถามผู้ผลิต 5 ข้อนี้"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ก่อนตัดสินใจสร้างบ้าน ควรศึกษาข้อมูลของผู้ผลิตอย่างรอบด้าน ไม่ว่าจะเป็นประสบการณ์ในการก่อสร้าง ผลงานที่ผ่านมา ทีมสถาปนิกและวิศวกร มาตรฐานของวัสดุ รวมถึงบริการหลังการขาย"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "นอกจากนี้ ควรสอบถามรายละเอียดเกี่ยวกับการรับประกันโครงสร้าง การดูแลหลังส่งมอบ และคำแนะนำในการบำรุงรักษา เพราะบริการเหล่านี้สะท้อนถึงความมั่นใจของผู้ผลิตที่มีต่อคุณภาพของบ้าน สำหรับผู้ที่กำลังเบ้านสำเร็จรูปหลายแบรนด์ คำถามอย่าง “",
+              {
+                "text": "บ้านโมดูลาร์ราคาเท่าไหร่?",
+                "href": "knowledge/modular-house-price",
+                "internal": true
+              },
+              "” หรือ “",
+              {
+                "text": "บ้านโมดูลาร์อยู่หน้าฝนได้จริงไหม?",
+                "href": "knowledge/modular-house-rainy-season-problems",
+                "internal": true
+              },
+              "” เป็นคำถามที่ควรถามตั้งแต่ช่วงแรก เพื่อประเมินทั้งงบประมาณ ความเหมาะสมของวัสดุ และความพร้อมของบ้านต่อสภาพอากาศจริงในประเทศไทย"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ลองใช้คำถามเหล่านี้ประกอบการตัดสินใจค่ะ"
+            ]
+          },
+          {
+            "t": "ul",
+            "items": [
+              {
+                "parts": [
+                  "ใช้โครงสร้างเหล็กมาตรฐานอะไร และมีระบบป้องกันสนิมอย่างไร?"
+                ]
+              },
+              {
+                "parts": [
+                  "ผนังและวัสดุที่เลือกใช้เหมาะกับสภาพอากาศของประเทศไทยหรือไม่?"
+                ]
+              },
+              {
+                "parts": [
+                  "รายละเอียดรอยต่อและระบบป้องกันน้ำฝนออกแบบไว้อย่างไร?"
+                ]
+              },
+              {
+                "parts": [
+                  "ฐานรากและการติดตั้งเป็นมาตรฐานเดียวกันทุกโครงการหรือไม่?"
+                ]
+              },
+              {
+                "parts": [
+                  "มีบริการหลังการขายและการรับประกันอย่างไร?"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "คำถามเหล่านี้อาจสำคัญกว่าการเปรียบเทียบราคาเพียงอย่างเดียว เพราะช่วยให้มองเห็นคุณภาพของบ้านในระยะยาวได้ชัดเจนขึ้นค่ะ"
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a4cbefc847c9a992459565d_06)%20%E0%B8%81%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%81%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%A3%E0%B9%87%E0%B8%88%E0%B8%A3%E0%B8%B9%E0%B8%9B.png",
+            "alt": ""
+          },
+          {
+            "t": "h2",
+            "id": "s5",
+            "text": "วิธีดูแลบ้านสำเร็จรูปให้ใช้งานได้ยาวนาน"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "การดูแลบ้านสำเร็จรูปไม่ได้แตกต่างจากบ้านทั่วไปมากนัก แต่การตรวจสอบอย่างสม่ำเสมอจะช่วยรักษาสภาพของบ้านให้พร้อมใช้งานอยู่เสมอ"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ควรตรวจสอบหลังคาและรางน้ำอย่างน้อยปีละหนึ่งครั้ง โดยเฉพาะหลังฤดูฝน เพื่อป้องกันปัญหาน้ำรั่วและการอุดตันของระบบระบายน้ำ นอกจากนี้ควรสังเกตรอยต่อของผนัง หน้าต่าง และประตู หากพบว่าซีลเริ่มเสื่อมสภาพก็ควรเปลี่ยนทันทีเพื่อป้องกันความชื้นสะสมภายในอาคาร"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "การดูแลสีภายนอกก็เป็นอีกเรื่องที่ไม่ควรมองข้าม เพราะสีไม่ได้มีหน้าที่ด้านความสวยงามเพียงอย่างเดียว แต่ยังช่วยปกป้องวัสดุจากแสงแดด ความชื้น และฝนอีกด้วย"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "หากมีการตรวจสอบระบบไฟฟ้า ระบบประปา และอุปกรณ์ต่าง ๆ เป็นประจำ บ้านก็จะสามารถใช้งานได้อย่างปลอดภัยและมีประสิทธิภาพในระยะยาว"
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s6",
+            "text": "บ้านสำเร็จรูปกับบ้านก่อสร้างทั่วไป อายุการใช้งานต่างกันหรือไม่?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "คำถามนี้เป็นหนึ่งในข้อสงสัยที่คาใจใครหลายคนอย่างแน่นอน หากเปรียบเทียบกันแบบตรงไปตรงมาในแง่ของโครงสร้างและระบบการทำงาน คำตอบคือ \"มีทั้งส่วนที่ต่างและไม่ต่างกัน\" ขึ้นอยู่กับปัจจัยเหล่านี้ค่ะ"
+            ]
+          },
+          {
+            "t": "ul",
+            "items": [
+              {
+                "label": "ระบบโครงสร้างกับการรับมือสภาพแวดล้อม",
+                "parts": [
+                  "บ้านก่อสร้างทั่วไปจะใช้โครงสร้างคอนกรีตเสริมเหล็ก ซึ่งเด่นเรื่องความทนทานต่อความชื้นสูง มีอายุการใช้งานยาวนานหลายสิบปี ส่วนบ้านสำเร็จรูปคุณภาพสูงมักเลือกใช้โครงสร้างเหล็กมาตรฐาน มอก. ซึ่งถ้าหากได้รับการปกป้องด้วยระบบสีกันสนิมเกรดพรีเมียมหนา 2 ชั้น (เช่น ระบบสีทับหน้าของ BEGER) โครงสร้างเหล็กนี้ก็จะถูกตัดขาดจากความชื้นและอ็อกซิเจนภายนอก ทำให้มีความทนทานและอายุการใช้งานที่ยาวนาน 30-50 ปีขึ้นไป ได้ยาวนานเพียงพอสำหรับการอยู่อาศัยหลักชั่วอายุคนเช่นกันค่ะ"
+                ]
+              },
+              {
+                "label": "การเสื่อมสภาพและการดูแลรักษาวัสดุผิว",
+                "parts": [
+                  "บ้านปูนทั่วไปมักเจอปัญหารอยร้าวลายงาตามผนัง คราบเชื้อรา หรือสีลอกล่อนจากความชื้นใต้ดินเมื่อเวลาผ่านไป ในขณะที่บ้านสำเร็จรูปโมดูลาร์ยุคใหม่ที่เลือกใช้แผ่นผนังเบาเกรดสูง เช่น แผ่น Smartboard ที่มีความหนาพิเศษ จะไม่มีปัญหารอยแตกร้าวแบบบ้านปูน แต่อาจมีจุดที่ต้องใส่ใจเพิ่มคือบริเวณรอยต่อของแผ่นผนัง ซึ่งถ้าเลือกใช้ระบบอุดรอยต่อที่มีความยืดหยุ่นสูงอย่าง PU Sealant พร้อมมีวัสดุตกแต่งปิดทับอีกชั้น ก็จะช่วยยืดรอบการดูแลรักษาและป้องกันการรั่วซึมได้อย่างมีประสิทธิภาพในระยะยาว"
+                ]
+              },
+              {
+                "label": "ความยืดหยุ่นและการต่อเติมในอนาคต",
+                "parts": [
+                  "บ้านปูนที่ก่อสร้างหน้างานอาจจะรองรับการทุบ เจาะ หรือดัดแปลงในอนาคตได้ยืดหยุ่นกว่า แต่อาจต้องแลกมากับความฟุ้งกระจายของฝุ่นและระยะเวลาซ่อมแซมที่นาน ในขณะที่บ้านสำเร็จรูปจะถูกคำนวณการรับน้ำหนักทางวิศวกรรมมาอย่างสมดุลตั้งแต่ในโรงงาน การปรับเปลี่ยนโครงสร้างหลักในภายหลังจึงทำได้จำกัดกว่าและต้องปรึกษาวิศวกรผู้เชี่ยวชาญเสมอ เพื่อไม่ให้ส่งผลกระทบต่ออายุการใช้งานของตัวบ้านค่ะ"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "สรุปความต่าง:"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "หากมองในแง่ของตัวเลขดิบ ๆ บ้านปูนแบบเดิมอาจจะขึ้นชื่อเรื่องความความแข็งแรงทนทาน แต่ถ้าคุณเลือกบ้านสำเร็จรูปที่ใส่ใจตั้งแต่โครงสร้างเหล็กกันสนิม ผนังที่หนาแน่น และระบบซีลรอยต่อที่ได้มาตรฐาน ความแตกต่างเรื่องอายุการใช้งานสำหรับการอยู่อาศัยจริงจะแคบลงจนแทบไม่ต่างกันเลยค่ะ แถมยังได้เปรียบในเรื่องของความรวดเร็ว งานเสร็จไว และงบประมาณที่นิ่งสนิทไม่บานปลายอีกด้วย"
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s7",
+            "text": "บ้านที่ดี ไม่ได้วัดจากตัวเลขว่าอยู่ได้กี่ปี"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "สุดท้ายแล้ว คำถามว่า \"บ้านสำเร็จรูปอยู่ได้กี่ปี?\" อาจไม่มีคำตอบที่เป็นตัวเลขเดียวสำหรับทุกหลัง แต่สิ่งที่ตอบได้อย่างชัดเจนคือ บ้านที่ได้รับการออกแบบอย่างเหมาะสม เลือกใช้วัสดุที่มีคุณภาพ ผลิตตามมาตรฐาน และดูแลรักษาอย่างต่อเนื่อง ย่อมมีโอกาสรองรับการอยู่อาศัยในระยะยาวได้อย่างมั่นใจ"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "การลงทุนในวัสดุโครงสร้างที่ดีและการตกแต่งด้วยวัสดุผิวที่มีคุณภาพตั้งแต่เริ่มต้น จะช่วยลดค่าใช้จ่ายในการซ่อมบำรุงในอนาคต ทำให้บ้านสำเร็จรูปหลังงามของคุณเป็นสถานที่สร้างความสุขและความทรงจำที่ดีไปอีกแสนนาน"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "สำหรับผู้ที่กำลังมองหาบ้านโมดูลาร์หรือบ้านสำเร็จรูปที่ให้ความสำคัญกับคุณภาพในทุกขั้นตอน ",
+              {
+                "text": "Clay & Stone",
+                "href": "",
+                "internal": true
+              },
+              " เราเชื่อว่าบ้านสำเร็จรูปไม่ควรเป็นเพียงบ้านที่สร้างเสร็จเร็ว แต่ควรเป็นบ้านที่ได้รับการออกแบบเพื่อการอยู่อาศัยจริง ทั้งในด้านความแข็งแรง ความสบาย และรายละเอียดที่ตอบโจทย์สภาพอากาศของประเทศไทย เพราะสำหรับเรา บ้านที่ดีไม่ใช่บ้านที่อยู่ได้ \"นานที่สุด\" แต่คือบ้านที่ยังคงน่าอยู่ แข็งแรง และเป็นพื้นที่แห่งความสุขของทุกคนในครอบครัวไปอีกหลายสิบปีค่ะ",
+              {
+                "text": "ติดต่อเรา",
+                "href": "contact",
+                "internal": true
+              }
+            ]
+          }
+        ],
+        "en": [
+          {
+            "t": "p",
+            "parts": [
+              "When people think about building a house, they usually start with the design, the budget, or the construction timeline. But once you start digging deeper, one question almost always comes up:"
+            ]
+          },
+          {
+            "t": "quote",
+            "text": "How long does a prefab home actually last?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "A house isn't something you replace every few years - it's a space where you want to live with your family for a long time. So it's natural to wonder whether a prefab or modular home can really hold up for the long haul."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "The truth is, the answer has nothing to do with which construction system was used. What matters is the quality of the design, manufacturing standards, material selection, and the attention to detail in construction."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Today, ",
+              {
+                "text": "prefab home",
+                "href": "https://youtu.be/Uo16eHa15rk?si=zz06qwkrOdHlf4sI",
+                "internal": false
+              },
+              " technology has come a long way from what people imagine. Even a ",
+              {
+                "text": "resort-style knockdown house",
+                "href": "knowledge/knockdown-house-ideas",
+                "internal": true
+              },
+              " or a high-quality modular home can be designed as a strong, comfortable, permanent residence that holds up just as well as any conventionally built home."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "In this article, Clay & Stone breaks down the real factors that determine how long a prefab home lasts, and how to choose a home that will stay with you for decades to come."
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s1",
+            "text": "How Many Years Does a Prefab Home Really Last?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "If you're asking for an exact number, the honest answer is: there isn't one. It depends on the structural system, material quality, manufacturing standards, environmental conditions, and long-term maintenance."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "That said, a ",
+              {
+                "text": "prefab home",
+                "href": "homes/unwind-series",
+                "internal": true
+              },
+              " that's engineered properly, built with quality materials, and maintained well can easily support decades of living - no different from a conventionally built house."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "At Clay & Stone, we have clients whose prefab homes were built for their parents' generation and are still standing strong over 20 years later. That's proof that a home's lifespan isn't determined by the word \"prefab\" alone - it comes down to design quality, material choice, and ongoing care."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "So instead of asking \"how many years will this house last,\" a better question might be: \"was this house designed and built to last?\" That question tells you far more about quality than a number ever could."
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s2",
+            "text": "Common Misconceptions About Prefab Homes"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Many people still picture prefab homes the way they used to be - site offices, temporary structures, or worksite shelters - which leads to the assumption that they're short-lived and unsuitable for long-term living."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "In reality, today's prefab homes come in many different systems and have evolved significantly. Modular houses in particular are engineered from the ground up as permanent residences, with proper structural design, building systems, and architectural detailing."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "The advantage of this approach is that the core components are manufactured in a factory where quality can be tightly controlled, before being installed on site. This reduces construction inconsistencies, minimizes weather-related risks, and results in more consistent build quality."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Ultimately, what determines a home's lifespan isn't the word \"prefab\" - it's the manufacturer's standards and attention to detail from day one of the design process."
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s3",
+            "text": "Key Factors That Determine a Prefab Home's Lifespan"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "How long a home lasts isn't a matter of luck - it comes down to five key factors:"
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "1. A Strong Structure Starts With the Right Materials"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "When people talk about structural strength, they usually think first about the thickness of the frame - and that's not wrong, since the structure is the heart of every home."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "But in reality, strength isn't just about steel. Rust protection matters just as much, especially in Thailand, where homes face intense sun, heavy rain, and near-constant humidity throughout the year."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "At Clay & Stone, we use TIS-standard steel structures coated with premium anti-rust paint from BEGER, including the GLIPTECH system with two thick topcoat layers, to protect the structure from corrosion and extend its lifespan."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "These details may be invisible once the house is finished, but they're what keeps the structure strong and dependable for years to come."
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a4cbe8a753361e1b7a73cfe_1%20(14).png",
+            "alt": "__wf_reserved_inherit"
+          },
+          {
+            "t": "h3",
+            "text": "2. Thoughtfully Designed Wall Systems and Joint Details"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "When touring a home, most people only notice the exterior design. But what really keeps a house standing for the long term are the small details hidden inside the walls and joints."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Clay & Stone uses Smartboard panels that are thicker than the industry standard, improving strength, reducing brittleness, and supporting long-term use."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Another area we pay close attention to is wall joints - the parts most exposed to sun, rain, and constant temperature changes. We use a PU sealant system to seal every joint, then cover it with a layer of finishing material. This reduces the joint's direct exposure to rainwater and adds confidence in moisture protection during real-world use."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "These may be small details, but they're a key reason a home can be used with confidence for years to come."
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a4cbeb43225164897efcc20_2%20(13).png",
+            "alt": "__wf_reserved_inherit"
+          },
+          {
+            "t": "h3",
+            "text": "3. Designed for Thailand's Climate"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "A beautiful house doesn't always mean a comfortable one."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Thailand experiences intense sun, heavy rain, and high humidity nearly year-round. Homes designed for cold climates may look stunning in photos but often fail to perform once built here."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "That's why Clay & Stone prioritizes designing for real Thai living conditions - with extended roof eaves to reduce rain splash, functional terrace spaces, and window placements that promote natural ventilation."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "These details don't just make a home more comfortable - they also reduce the long-term impact of sun, rain, and humidity on building materials."
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a4cbee140c3b471dd90deb4_3%20(13).png",
+            "alt": "__wf_reserved_inherit"
+          },
+          {
+            "t": "h3",
+            "text": "4. A Solid Foundation Keeps the Home Stable From Day One"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Many people focus entirely on the house itself and forget that the ",
+              {
+                "text": "foundation",
+                "href": "https://youtu.be/Y3KcE5FpbS4?si=DmwHvmwlYS8aPBPA",
+                "internal": false
+              },
+              " is what supports the entire structure."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "No matter how strong the house is, if the foundation isn't suited to the soil conditions, settlement issues or long-term problems can follow."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "That's why Clay & Stone offers a factory-made precast foundation system that allows for faster installation, better quality control, and fewer inconsistencies compared to traditional on-site foundation work."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "When the structure and foundation work together properly, it adds significant confidence for long-term living."
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a4cbeeedd2163b309cd9829_4%20(16).png",
+            "alt": "__wf_reserved_inherit"
+          },
+          {
+            "t": "h3",
+            "text": "5. Regular Maintenance Extends a Home's Lifespan"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Whether it's a prefab home or a conventionally built house, every home needs maintenance."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Regularly checking the roof, gutters, exterior paint, and joints around walls and windows helps prevent small issues from turning into major expenses down the road."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Routine upkeep also keeps materials performing at their best, helping the home stay just as livable as the day it was finished for years to come."
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s4",
+            "text": "5 Questions to Ask Before Choosing a Prefab Home Builder"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Before committing to build, it's worth researching a builder thoroughly - their construction experience, past projects, architecture and engineering team, material standards, and after-sales service."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "You should also ask about structural warranties, post-handover support, and maintenance guidance, since these reflect how confident a builder is in their own quality. If you're comparing multiple prefab brands, questions like \"",
+              {
+                "text": "how much does a modular house cost?",
+                "href": "knowledge/modular-house-price",
+                "internal": true
+              },
+              "\" or \"",
+              {
+                "text": "can a modular house really handle the rainy season?",
+                "href": "knowledge/modular-house-rainy-season-problems",
+                "internal": true
+              },
+              "\" are worth asking early on, so you can evaluate budget, material suitability, and real-world weather performance together."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Here are a few questions worth using to guide your decision:"
+            ]
+          },
+          {
+            "t": "ul",
+            "items": [
+              {
+                "parts": [
+                  "What steel standard is used, and what's the rust protection system?"
+                ]
+              },
+              {
+                "parts": [
+                  "Are the wall materials suited to Thailand's climate?"
+                ]
+              },
+              {
+                "parts": [
+                  "How are joints detailed, and what's the waterproofing system?"
+                ]
+              },
+              {
+                "parts": [
+                  "Is the foundation and installation process standardized across every project?"
+                ]
+              },
+              {
+                "parts": [
+                  "What after-sales service and warranty coverage is provided?"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "These questions may matter more than price comparison alone, since they reveal a much clearer picture of long-term quality."
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a4cbefc847c9a992459565d_06)%20%E0%B8%81%E0%B9%88%E0%B8%AD%E0%B8%99%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%81%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%A3%E0%B9%87%E0%B8%88%E0%B8%A3%E0%B8%B9%E0%B8%9B.png",
+            "alt": "__wf_reserved_inherit"
+          },
+          {
+            "t": "h2",
+            "id": "s5",
+            "text": "How to Maintain a Prefab Home for Long-Term Use"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Maintaining a prefab home isn't much different from a conventional house - but regular inspection is key to keeping it in top condition."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Check the roof and gutters at least once a year, especially after the rainy season, to prevent leaks and drainage blockages. Also inspect the joints around walls, windows, and doors - if the sealant shows signs of wear, replace it promptly to prevent moisture buildup inside the structure."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Exterior paint maintenance shouldn't be overlooked either. Paint isn't just aesthetic - it also protects materials from sunlight, humidity, and rain."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Regularly checking the electrical and plumbing systems, along with other equipment, will keep your home safe and functioning efficiently for the long term."
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s6",
+            "text": "Do Prefab Homes and Conventionally Built Homes Really Differ in Lifespan?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "This is one question that's on a lot of people's minds. Comparing the two systems directly, the honest answer is: \"there are similarities and differences,\" depending on these factors:"
+            ]
+          },
+          {
+            "t": "ul",
+            "items": [
+              {
+                "label": "Structural systems and environmental resistance",
+                "parts": [
+                  "Conventional homes use reinforced concrete, known for excellent moisture resistance and a lifespan of many decades. High-quality prefab homes typically use TIS-standard steel structures, and when protected with a premium two-layer anti-rust coating system (like BEGER's topcoat system), the steel is effectively sealed off from moisture and oxygen - giving it a durability and lifespan of 30-50 years or more, long enough to serve as a primary residence for generations."
+                ]
+              },
+              {
+                "label": "Surface deterioration and maintenance",
+                "parts": [
+                  "Conventional concrete homes commonly develop hairline cracks, mold stains, or peeling paint from ground moisture over time. Modern modular homes using high-grade lightweight wall panels, such as extra-thick Smartboard, don't suffer from the same cracking issues - though the panel joints require some extra attention. Using a highly flexible sealing system like PU sealant, finished with a covering material layer, extends maintenance intervals and effectively prevents leaks long-term."
+                ]
+              },
+              {
+                "label": "Flexibility for future renovations",
+                "parts": [
+                  "On-site conventional construction allows for more flexible demolition, drilling, or modification later on - though often at the cost of dust and lengthy repair times. Prefab homes have their load-bearing calculated precisely at the factory, so major structural changes later are more limited and always require consulting a qualified engineer to avoid affecting the home's lifespan."
+                ]
+              }
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "The bottom line:"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Looking at raw numbers alone, traditional concrete homes may be known for strength and durability. But when you choose a prefab home built with rust-protected steel structures, dense wall systems, and standardized joint sealing, the lifespan gap for real-world living narrows to almost nothing - while you gain the added benefits of speed, faster completion, and a fixed budget that won't spiral out of control."
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s7",
+            "text": "A Good Home Isn't Measured By How Many Years It Lasts"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Ultimately, the question \"how long does a prefab home last?\" may not have a single number that applies to every house. But what's clear is that a home designed properly, built with quality materials, manufactured to standard, and maintained consistently has every chance of supporting confident, long-term living."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Investing in quality structural materials and finishes from the start reduces future maintenance costs, turning your beautiful prefab home into a place of happiness and lasting memories."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "If you're looking for a modular or prefab home built with quality in mind at every step, ",
+              {
+                "text": "Clay & Stone",
+                "href": "",
+                "internal": true
+              },
+              " believes a prefab home shouldn't just be one that's built quickly - it should be a home designed for real living, with strength, comfort, and details that suit Thailand's climate. Because for us, a good home isn't the one that lasts the \"longest\" - it's the one that stays livable, strong, and a source of happiness for your whole family for decades to come. ",
+              {
+                "text": "Contact us",
+                "href": "contact",
+                "internal": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "modular-house-rainy-season-problems",
+      "article_id": "modular-house-rainy-season-problems",
+      "body": {
+        "th": [
+          {
+            "t": "p",
+            "parts": [
+              "เมื่อพูดถึง",
+              {
+                "text": "บ้านสำเร็จรูป",
+                "href": "https://youtu.be/Uo16eHa15rk?si=5pk7rUspckq11Ioc",
+                "internal": false
+              },
+              "หรือบ้านโมดูลาร์ หนึ่งในคำถามที่เราได้ยินอยู่เสมอคือ"
+            ]
+          },
+          {
+            "t": "quote",
+            "text": "บ้านแบบนี้จะอยู่หน้าฝนได้จริงหรือ?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "โดยเฉพาะในประเทศไทยที่ต้องเผชิญทั้งฝนตกหนัก ลมแรง ความชื้นสูง และบางพื้นที่ยังมีปัญหาน้ำขังในช่วงฤดูฝนอีกด้วย หลายคนจึงกังวลว่าบ้านโมดูลาร์จะมีปัญหาเรื่องน้ำรั่ว ความอับชื้น หรืออายุการใช้งานที่สั้นกว่าบ้านทั่วไปหรือไม่"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ความจริงแล้ว คำตอบไม่ได้อยู่ที่ว่าบ้านหลังนั้นเป็น \"บ้านโมดูลาร์\" หรือ \"บ้านก่ออิฐฉาบปูน\" แต่อยู่ที่การออกแบบ รายละเอียดงานก่อสร้าง และการเลือกใช้วัสดุที่เหมาะสมกับสภาพอากาศมากกว่าค่ะ"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "บ้านที่ออกแบบมาเพื่อสภาพอากาศเมืองหนาว อาจดูสวยในภาพ แต่ไม่จำเป็นต้องเหมาะกับสภาพอากาศร้อนชื้นของประเทศไทยเสมอไป ในทางกลับกัน บ้านโมดูลาร์ที่ได้รับการออกแบบอย่างถูกต้อง ก็สามารถรองรับฝน ความชื้น และการใช้งานในระยะยาวได้ไม่ต่างจากบ้านรูปแบบอื่น"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "แล้วอะไรคือปัจจัยสำคัญที่ทำให้บ้านอยู่สบายในหน้าฝน? มาดูกันค่ะ"
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s1",
+            "text": "1. การออกแบบเพื่อสภาพอากาศประเทศไทยสำคัญกว่าระบบก่อสร้าง"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "หลายคนมักเริ่มต้นจากการถามว่า บ้านโมดูลาร์ดีไหม? หรือบ้านน็อคดาวน์จะอยู่ได้นานหรือไม่ แต่ในความเป็นจริง สิ่งที่ส่งผลต่อคุณภาพการอยู่อาศัยมากกว่าคือแนวคิดการออกแบบตั้งแต่ต้น"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ประเทศไทยเป็นประเทศร้อนชื้นที่มีทั้งแดดจัดและฝนตกหนักตลอดทั้งปี บ้านที่อยู่สบายจึงควรออกแบบให้สามารถรับมือกับทั้งสองสภาพอากาศได้พร้อมกัน ไม่ว่าจะเป็นการระบายอากาศที่ดี การป้องกันฝนสาด และการลดความร้อนสะสมภายในตัวบ้าน"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ด้วยเหตุนี้ บ้านของ ",
+              {
+                "text": "Clay & Stone",
+                "href": "",
+                "internal": true
+              },
+              " จึงถูกออกแบบโดยคำนึงถึงสภาพอากาศประเทศไทยเป็นหลัก ทั้งชายคาที่ยื่นยาว พื้นที่ระเบียงที่ใช้งานได้จริง และช่องเปิดที่ช่วยให้อากาศถ่ายเทได้ดีตลอดวัน"
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a3266a44f1db6237383c18f_1.png",
+            "alt": ""
+          },
+          {
+            "t": "h2",
+            "id": "s2",
+            "text": "2. ชายคาและหลังคาคือด่านแรกในการป้องกันฝน"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "หากมีองค์ประกอบใดที่ส่งผลต่อการอยู่อาศัยในหน้าฝนมากที่สุด องค์ประกอบนั้นคือ \"หลังคา\""
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "หลังคาที่ดีไม่ใช่เพียงแค่ช่วยกันแดด แต่ต้องสามารถระบายน้ำฝนได้อย่างมีประสิทธิภาพ และลดโอกาสที่ฝนจะสาดเข้ามายังผนัง ประตู หรือหน้าต่างโดยตรง"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "บ้านสมัยใหม่จำนวนไม่น้อยนิยมออกแบบให้เส้นสายเรียบสะอาดและลดความยาวของชายคาลงเพื่อความสวยงาม แต่สำหรับสภาพอากาศของประเทศไทย ชายคาที่ยื่นยาวอย่างเหมาะสมยังคงมีบทบาทสำคัญอย่างมากในการช่วยปกป้องตัวอาคารจากฝนและแสงแดด"
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a3266b0f5f949fd53847eac_2.png",
+            "alt": ""
+          },
+          {
+            "t": "h2",
+            "id": "s3",
+            "text": "3. รอยต่อและระบบกันซึมต้องถูกออกแบบตั้งแต่โรงงาน"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "เมื่อพูดถึงบ้านโมดูลาร์ หลายคนมักนึกถึงรอยต่อระหว่างชิ้นส่วนต่างๆ ของตัวบ้าน ความจริงแล้ว รอยต่อไม่ใช่ปัญหา หากได้รับการออกแบบและติดตั้งอย่างถูกต้อง"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "สิ่งสำคัญคือความแม่นยำในการผลิตจากโรงงาน และระบบการเก็บรายละเอียดหน้างานที่คำนึงถึงทิศทางการไหลของน้ำฝน รวมถึงการเลือกใช้วัสดุยาแนวที่สามารถรองรับสภาพอากาศร้อนชื้นและแสงแดดของประเทศไทยได้ในระยะยาว",
+              {
+                "text": "การป้องกันน้ำรั่วซึม",
+                "href": "https://youtu.be/oUIimGhSgyA?si=jTqqrRrNIt4zKKWn",
+                "internal": false
+              },
+              "ที่ดีจึงไม่ได้เกิดจากการอุดรอยรั่วภายหลัง แต่เกิดจากการออกแบบระบบรอยต่อให้รองรับการใช้งานจริงตั้งแต่แรก"
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a3266d29dd1e3aef1e00f80_3.png",
+            "alt": ""
+          },
+          {
+            "t": "h2",
+            "id": "s4",
+            "text": "4. โครงสร้างและระบบป้องกันสนิมมีผลต่ออายุการใช้งาน"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "สภาพอากาศที่มีความชื้นสูงตลอดทั้งปีทำให้การป้องกันสนิมเป็นอีกหนึ่งปัจจัยสำคัญสำหรับบ้านโครงสร้างเหล็ก"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Clay & Stone เลือกใช้โครงสร้างเหล็กมาตรฐาน มอก. ที่มีความหนามากกว่ามาตรฐานทั่วไป พร้อมระบบเคลือบสีกันสนิมเกรดสูงจาก BEGER ทั้งระบบ GLIPTECH และสีทับหน้าหนาถึง 2 ชั้น เพื่อช่วยปกป้องโครงสร้างในระยะยาว"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "แนวคิดนี้ไม่ได้ช่วยเพียงเรื่องความแข็งแรงเท่านั้น แต่ยังช่วยให้บ้านสามารถรองรับสภาพอากาศร้อนชื้นของประเทศไทยได้ดียิ่งขึ้นอีกด้วย"
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a3266be0aea4d354f778a8f_4.png",
+            "alt": ""
+          },
+          {
+            "t": "h2",
+            "id": "s5",
+            "text": "5. ฐานรากและการจัดการน้ำรอบบ้านสำคัญไม่แพ้ตัวบ้าน"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "หลายครั้งปัญหาความชื้นไม่ได้เกิดจากตัวบ้าน แต่เกิดจากสภาพพื้นที่รอบบ้านต่างหาก"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "หากมีน้ำขังสะสมเป็นเวลานาน หรือไม่มีการวางแผนการระบายน้ำที่เหมาะสม ก็อาจส่งผลต่อการใช้งานในระยะยาวได้"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "นอกจากตัวบ้านแล้ว Clay & Stone ยังมีบริการเสริมระบบฐานราก Precast สำเร็จรูปจากโรงงาน ซึ่งช่วยให้การติดตั้งมีความแม่นยำ ควบคุมคุณภาพได้ดี และลดข้อจำกัดที่มักพบในการทำฐานรากหน้างานแบบดั้งเดิม"
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a3266e87c898564a73941c3_5.png",
+            "alt": ""
+          },
+          {
+            "t": "h2",
+            "id": "s6",
+            "text": "6. วัสดุและผนังต้องเหมาะกับสภาพอากาศร้อนชื้น"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "การเลือกวัสดุภายนอกไม่ควรพิจารณาเพียงเรื่องความสวยงาม แต่ควรคำนึงถึงการใช้งานในระยะยาวด้วย"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "วัสดุที่เหมาะกับสภาพอากาศของประเทศไทยควรสามารถทนแดด ทนฝน และไม่กักเก็บความชื้นจนเกิดปัญหาเชื้อราหรือการเสื่อมสภาพก่อนเวลาอันควร"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "สำหรับบ้านสำเร็จรูปของ Clay & Stone เราเลือกใช้แผ่น Smartboard ที่มีความหนามากกว่าระดับที่พบได้ทั่วไปในตลาด ช่วยเพิ่มความแข็งแรง ลดความเปราะบาง และรองรับการใช้งานในระยะยาวได้ดียิ่งขึ้น"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ในส่วนของรอยต่อผนัง ซึ่งเป็นอีกหนึ่งจุดสำคัญของบ้านสำเร็จรูป เราให้ความสำคัญกับการป้องกันความชื้นและน้ำฝนเป็นพิเศษ โดยใช้ระบบยิง PU Sealant เพื่อปิดรอยต่อ และปิดทับด้วยวัสดุตกแต่งอีกชั้นหนึ่ง ช่วยลดการสัมผัสของรอยต่อกับสภาพอากาศโดยตรง และเพิ่มความมั่นใจในการใช้งานเมื่อเผชิญกับฝนและความชื้นตลอดทั้งปี"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "รายละเอียดเหล่านี้อาจเป็นสิ่งที่มองไม่เห็นจากภายนอก แต่เป็นส่วนสำคัญที่ช่วยให้บ้านสามารถรองรับการใช้งานจริงได้อย่างมั่นใจในระยะยาว"
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a3266f5fff5d1d45d1ae636_6.png",
+            "alt": ""
+          },
+          {
+            "t": "h2",
+            "id": "s7",
+            "text": "7. บ้านที่อยู่สบายในหน้าฝน ต้องเริ่มจากการออกแบบที่เข้าใจการอยู่อาศัยจริง"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ท้ายที่สุดแล้ว บ้านที่ดีไม่ใช่บ้านที่ผ่านฝนได้เพียงฤดูกาลเดียว แต่คือบ้านที่ยังคงอยู่สบายได้ตลอดหลายปีของการใช้งาน"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ไม่ว่าจะเป็นบ้านโมดูลาร์ บ้านสำเร็จรูป หรือบ้านระบบใดก็ตาม สิ่งที่สำคัญที่สุดคือการออกแบบที่เข้าใจสภาพอากาศ การเลือกวัสดุที่เหมาะสม และการใส่ใจในรายละเอียดตั้งแต่ต้นทาง"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ที่ Clay & Stone เราเชื่อว่าบ้านสำเร็จรูปไม่ควรเป็นเพียงบ้านที่สร้างเสร็จเร็ว แต่ควรเป็นบ้านที่ออกแบบมาเพื่อการอยู่อาศัยจริงในสภาพอากาศของประเทศไทย ทั้งในด้านความแข็งแรง ความสบาย และคุณภาพการใช้งานในระยะยาว เพราะบ้านที่ดี ไม่ใช่เพียงบ้านที่สวยในวันส่งมอบ แต่คือบ้านที่ยังคงน่าอยู่ในทุกฤดูกาลของการใช้ชีวิตค่ะ"
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s8",
+            "text": "สรุปส่งท้าย"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "บ้านโมดูลาร์ไม่ได้รั่วง่าย และสามารถอยู่อาศัยในหน้าฝนได้อย่างปลอดภัยสบายใจค่ะ สิ่งสำคัญคือการใส่ใจในรายละเอียดตั้งแต่ขั้นตอนการออกแบบ การเลือกใช้วัสดุกันความชื้น การเตรียมฐานราก ตลอดจนการเก็บงานรอยต่ออย่างประณีต"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "สำหรับคนที่กำลังมองหาบ้านโมดูลาร์เพื่ออยู่อาศัยจริง ควรเลือกผู้ให้บริการที่เข้าใจทั้งงานวิศวกรรมโครงสร้าง วัสดุศาสตร์ และสภาพอากาศร้อนชื้นของไทย สามารถเข้าไปดูแบบบ้านและรายละเอียดเพิ่มเติมได้ที่ Clay and Stone เรามุ่งสร้างมาตรฐานใหม่ให้บ้านสำเร็จรูปด้วยทีมสถาปนิกและวิศวกรมืออาชีพ โดดเด่นด้วยดีไซน์ที่ออกแบบให้มีชายคายื่นยาวรองรับน้ำฝนเป็นพิเศษ พร้อมฟังก์ชันที่ยืดหยุ่นปรับเปลี่ยนได้ตามใจชอบ เช่น บ้านพักตากอากาศสไตล์รีสอร์ตใน ",
+              {
+                "text": "Unwind Series",
+                "href": "homes/unwind-series",
+                "internal": true
+              },
+              " หรือซีรีส์อื่น ๆ เพื่อให้คุณได้ครอบครองบ้านที่สวยตรงปก ปลอดภัย แห้งสนิท และอยู่สบายใจในทุกฤดูกาลอย่างแท้จริงค่ะ",
+              {
+                "text": "ปรึกษาทีมงานฟรี",
+                "href": "contact",
+                "internal": true
+              }
+            ]
+          }
+        ],
+        "en": [
+          {
+            "t": "p",
+            "parts": [
+              "When it comes to ",
+              {
+                "text": "prefab homes",
+                "href": "https://youtu.be/Uo16eHa15rk?si=5pk7rUspckq11Ioc",
+                "internal": false
+              },
+              " or modular houses, one question we hear all the time is:"
+            ]
+          },
+          {
+            "t": "quote",
+            "text": "Can a house like this really hold up during the rainy season?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "This is especially true in Thailand, where heavy rain, strong winds, high humidity, and standing water in some areas are all part of the rainy season. Many people worry that a modular home might struggle with leaks, dampness, or a shorter lifespan compared to a conventionally built house."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "The truth is, the answer has nothing to do with whether a home is \"modular\" or \"brick and mortar\" - it comes down to the design, construction details, and choosing materials suited to the climate."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "A home designed for a cold climate might look great in photos, but that doesn't mean it's suited to Thailand's hot, humid weather. On the other hand, a properly designed modular home can handle rain, humidity, and long-term use just as well as any other type of home."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "So what are the key factors that keep a home comfortable during the rainy season? Let's take a look."
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s1",
+            "text": "1. Designing for Thailand's Climate Matters More Than the Construction System"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Many people start by asking whether modular homes are good, or whether knockdown houses can last. But in reality, what matters more for living quality is the design philosophy from the very start."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Thailand is a hot, humid country with intense sun and heavy rain year-round. A comfortable home needs to be designed to handle both conditions at once - good ventilation, protection from rain splash, and reduced heat buildup inside the house."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "That's why every ",
+              {
+                "text": "Clay & Stone",
+                "href": "",
+                "internal": true
+              },
+              " home is designed with Thailand's climate as a top priority - from extended roof eaves to functional terrace spaces and window placements that keep air flowing throughout the day."
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a3266a44f1db6237383c18f_1.png",
+            "alt": "__wf_reserved_inherit"
+          },
+          {
+            "t": "h2",
+            "id": "s2",
+            "text": "2. Eaves and Roofing Are the First Line of Defense Against Rain"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "If there's one element that matters most during the rainy season, it's the roof."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "A good roof does more than just block the sun - it needs to drain rainwater efficiently and reduce the chance of rain splashing directly onto walls, doors, or windows."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Many modern homes favor clean, minimal lines and shorter eaves for aesthetic reasons. But in Thailand's climate, properly extended eaves still play a major role in protecting the building from rain and sun."
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a3266b0f5f949fd53847eac_2.png",
+            "alt": "__wf_reserved_inherit"
+          },
+          {
+            "t": "h2",
+            "id": "s3",
+            "text": "3. Joints and Waterproofing Need to Be Designed at the Factory"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "When people think of modular homes, they often think of the joints between the panel sections. In reality, joints aren't a problem in themselves - as long as they're designed and installed correctly."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "What matters is precision in factory manufacturing, along with on-site detailing that accounts for the direction rainwater flows, plus choosing a sealant material that can withstand Thailand's hot, humid climate and sun exposure long-term."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Good ",
+              {
+                "text": "leak prevention",
+                "href": "https://youtu.be/oUIimGhSgyA?si=jTqqrRrNIt4zKKWn",
+                "internal": false
+              },
+              " doesn't come from patching leaks after the fact - it comes from designing the joint system to handle real-world use from the very start."
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a3266d29dd1e3aef1e00f80_3.png",
+            "alt": "__wf_reserved_inherit"
+          },
+          {
+            "t": "h2",
+            "id": "s4",
+            "text": "4. Structural Rust Protection Affects Long-Term Lifespan"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Year-round high humidity makes rust protection a critical factor for any steel-framed home."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Clay & Stone uses TIS-standard steel structures that are thicker than the industry standard, coated with premium anti-rust paint from BEGER, including the GLIPTECH system with two thick topcoat layers, to protect the structure long-term."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "This approach doesn't just improve strength - it also helps the home better withstand Thailand's hot, humid climate."
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a3266be0aea4d354f778a8f_4.png",
+            "alt": "__wf_reserved_inherit"
+          },
+          {
+            "t": "h2",
+            "id": "s5",
+            "text": "5. Foundation and Water Management Matter as Much as the House Itself"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Many moisture problems don't actually come from the house itself - they come from the surrounding land conditions."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "If water pools for extended periods, or if there's no proper drainage plan, it can affect the home's long-term performance."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Beyond the house itself, Clay & Stone also offers a factory-made precast foundation system, which allows for more precise installation, better quality control, and fewer of the limitations typically found in traditional on-site foundation work."
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a3266e87c898564a73941c3_5.png",
+            "alt": "__wf_reserved_inherit"
+          },
+          {
+            "t": "h2",
+            "id": "s6",
+            "text": "6. Wall Materials Need to Suit Thailand's Hot, Humid Climate"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Choosing exterior materials shouldn't be about looks alone - long-term performance matters just as much."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Materials suited to Thailand's climate should withstand sun and rain without trapping moisture that leads to mold or premature deterioration."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "For our prefab homes, Clay & Stone uses Smartboard panels that are thicker than what's typically found on the market, improving strength, reducing brittleness, and supporting long-term use."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "We also pay special attention to wall joints - a key area for any prefab home - using a PU sealant system to seal every joint, then covering it with a layer of finishing material. This reduces the joint's direct exposure to weather and adds confidence during rainy, humid conditions throughout the year."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "These details may not be visible from the outside, but they're what allow a home to perform reliably over the long term."
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a3266f5fff5d1d45d1ae636_6.png",
+            "alt": "__wf_reserved_inherit"
+          },
+          {
+            "t": "h2",
+            "id": "s7",
+            "text": "7. A Rain-Ready Home Starts With Design That Understands Real Living"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "At the end of the day, a good home isn't one that just survives a single rainy season - it's one that stays comfortable year after year of use."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Whether it's a modular home, a prefab home, or any other construction system, what matters most is design that understands the climate, materials that are properly chosen, and attention to detail from the very start."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "At Clay & Stone, we believe a prefab home shouldn't just be built quickly - it should be designed for real living in Thailand's climate, with strength, comfort, and long-term performance. A good home isn't just beautiful on handover day - it's a home that stays livable through every season of life."
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s8",
+            "text": "The Bottom Line"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Modular homes don't leak easily, and they can absolutely be lived in safely and comfortably during the rainy season. What matters is attention to detail from the design stage, choosing moisture-resistant materials, proper foundation preparation, and carefully finished joint work."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "If you're looking for a modular home for real, long-term living, choose a builder who understands structural engineering, materials science, and Thailand's hot, humid climate. You can explore our house designs and get more details at Clay and Stone - we're setting a new standard for prefab homes with a professional team of architects and engineers, distinctive designs with extended eaves for extra rain protection, and flexible functions you can customize to your needs, like a resort-style getaway home in the ",
+              {
+                "text": "Unwind Series",
+                "href": "homes/unwind-series",
+                "internal": true
+              },
+              " or our other series - so you can own a home that's exactly as beautiful as promised, safe, completely dry, and genuinely comfortable in every season. ",
+              {
+                "text": "Get a free consultation with our team",
+                "href": "contact",
+                "internal": true
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "modular-house-price",
+      "article_id": "modular-house-price",
+      "body": {
+        "th": [
+          {
+            "t": "p",
+            "parts": [
+              "หนึ่งในคำถามที่ทีม ",
+              {
+                "text": "Clay & Stone",
+                "href": "",
+                "internal": true
+              },
+              " ได้รับบ่อยที่สุดจากลูกค้าคือ “บ้านโมดูลาร์ราคาเท่าไหร่?” แม้จะเป็นคำถามที่ดูตอบได้ง่าย แต่ในความเป็นจริง ราคาของบ้านไม่ได้ขึ้นอยู่กับขนาดพื้นที่ใช้สอยเพียงอย่างเดียว ยังมีปัจจัยอื่นอีกหลายด้านที่ส่งผลต่องบประมาณโดยรวม ไม่ว่าจะเป็นฟังก์ชันภายในบ้าน วัสดุที่เลือกใช้ ระบบโครงสร้าง รวมถึงค่าใช้จ่ายหน้างานที่หลายคนมักมองข้าม การทำความเข้าใจภาพรวมของงบประมาณตั้งแต่ต้น จะช่วยให้สามารถวางแผนได้อย่างเหมาะสม และเลือกบ้านที่ตอบโจทย์การใช้งานได้จริงในระยะยาว"
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s1",
+            "text": "บ้านโมดูลาร์แต่ละขนาด ใช้งบประมาณประมาณเท่าไหร่?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ปัจจุบันบ้านโมดูลาร์มีให้เลือกหลากหลายขนาด ตั้งแต่บ้านพักผ่อนขนาดกะทัดรัด ไปจนถึงบ้านสำหรับการอยู่อาศัยของครอบครัว โดยแต่ละขนาดก็มีฟังก์ชันและงบประมาณที่แตกต่างกัน"
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "บ้านโมดูลาร์ขนาด 40-50 ตร.ม."
+          },
+          {
+            "t": "p",
+            "parts": [
+              "บ้านในกลุ่มนี้เหมาะสำหรับผู้ที่ต้องการบ้านพักผ่อน บ้านสวน บ้านตากอากาศ หรือพื้นที่ส่วนตัวสำหรับการพักผ่อนในวันหยุด ตัวอย่างเช่น Standard Type และ Loft Type จาก ",
+              {
+                "text": "Unwind Series",
+                "href": "homes/unwind-series",
+                "internal": true
+              },
+              " ซึ่งมีพื้นที่ใช้สอยรวม 43.5 และ 47 ตารางเมตรตามลำดับ โดยมีงบประมาณเริ่มต้นประมาณ 830,000 - 1,190,000 บาท แม้จะมีขนาดกะทัดรัด แต่ยังสามารถรองรับการใช้งานพื้นฐานได้อย่างครบถ้วน พร้อมพื้นที่ระเบียงขนาดใหญ่ที่ช่วยขยายพื้นที่ใช้สอยออกสู่ภายนอก เหมาะสำหรับการพักผ่อนและใช้ชีวิตใกล้ชิดธรรมชาติ"
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a326418487f2c32cfb724e5_1.png",
+            "alt": ""
+          },
+          {
+            "t": "h3",
+            "text": "บ้านโมดูลาร์ขนาดประมาณ 80 ตร.ม."
+          },
+          {
+            "t": "p",
+            "parts": [
+              "เมื่อพื้นที่ใช้สอยเพิ่มขึ้นเป็นประมาณ 80 ตารางเมตร บ้านจะเริ่มตอบโจทย์การอยู่อาศัยในชีวิตประจำวันได้มากขึ้น ตัวอย่างเช่น 1 Bed 2 Bath Type ที่มีพื้นที่ใช้สอยรวม 82 ตารางเมตร และราคาเริ่มต้นประมาณ 1.66 ล้านบาท จุดเด่นของบ้านขนาดนี้คือการมีฟังก์ชันที่จำเป็นสำหรับการอยู่อาศัยครบถ้วน ไม่ว่าจะเป็นห้องนอนแยก ห้องน้ำ 2 ห้อง พื้นที่ครัว และพื้นที่ซักล้าง จึงเหมาะสำหรับคู่รัก ผู้เกษียณ หรือผู้ที่ต้องการบ้านหลังที่สองที่สามารถพักอาศัยได้จริงในระยะยาว"
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a32643f88129d7b4a9b1a84_2.png",
+            "alt": ""
+          },
+          {
+            "t": "h3",
+            "text": "บ้านโมดูลาร์ขนาด 120 ตร.ม. ขึ้นไป"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "สำหรับผู้ที่ต้องการพื้นที่มากขึ้น บ้านในกลุ่มนี้จะให้ประสบการณ์ใกล้เคียงกับบ้านเดี่ยวทั่วไปมากขึ้น"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ตัวอย่างเช่น"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "2 Bed 2 Bath Type ซึ่งมีพื้นที่ใช้สอยรวม 123 ตารางเมตร และราคาเริ่มต้นประมาณ 2.66 ล้านบาท ด้วยพื้นที่ที่กว้างขึ้น จึงสามารถรองรับการใช้งานของครอบครัวขนาดเล็กได้อย่างสะดวก ทั้งพื้นที่ส่วนตัว พื้นที่ส่วนกลาง และพื้นที่พักผ่อนภายนอก เหมาะสำหรับการอยู่อาศัยระยะยาว หรือใช้เป็นบ้านพักตากอากาศสำหรับทั้งครอบครัว"
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a326454d767842b39af706b_3.png",
+            "alt": ""
+          },
+          {
+            "t": "h2",
+            "id": "s2",
+            "text": "ตารางเปรียบเทียบขนาดและฟังก์ชันในงบไม่เกินล้าน"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "เพื่อให้เห็นภาพชัดเจนขึ้น ลองมาดูตารางสรุปคร่าวๆ กันค่ะว่า บ้านโมดูลาร์ราคาช่วงต่างๆ จะได้อะไรบ้าง"
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a3cfb3103d82aa06f2ac198_%E0%B8%95%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%9B%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%9A%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B8%A2%E0%B8%9A%20(1)%20(1).png",
+            "alt": "บ้านโมดูลาร์แต่ละขนาด เหมาะกับใคร"
+          },
+          {
+            "t": "h2",
+            "id": "s3",
+            "text": "อะไรคือปัจจัยที่ส่งผลต่อราคาบ้านโมดูลาร์?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "แม้บ้านสองหลังจะมีขนาดใกล้เคียงกัน แต่ราคาอาจแตกต่างกันได้จากหลายปัจจัย ดังนี้"
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "1. ขนาดพื้นที่ใช้สอย"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ขนาดพื้นที่ใช้สอยเป็นปัจจัยที่ส่งผลต่อราคามากที่สุด ยิ่งพื้นที่มาก วัสดุและงานก่อสร้างก็ยิ่งเพิ่มขึ้นตามไปด้วย"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "อย่างไรก็ตาม การเลือกบ้านที่ใหญ่เกินความจำเป็นอาจทำให้ใช้งบประมาณสูงขึ้นโดยไม่จำเป็น ดังนั้นควรเริ่มจากการวิเคราะห์รูปแบบการใช้งานจริงก่อนเสมอ ว่าต้องการกี่ห้อง และมีผู้อยู่อาศัยกี่คน"
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "2. ฟังก์ชันภายในบ้าน"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "บ้านที่มีพื้นที่เท่ากันอาจมีราคาต่างกันได้ หากมีจำนวนห้องน้ำ ห้องนอน หรือพื้นที่ใช้งานพิเศษแตกต่างกัน"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ตัวอย่างเช่น"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "บ้านที่มีห้องน้ำ 2 ห้อง พื้นที่ครัวเต็มรูปแบบ หรือพื้นที่ซักล้างแยกเป็นสัดส่วน ย่อมมีต้นทุนสูงกว่าบ้านที่เน้นพื้นที่ใช้งานพื้นฐาน"
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "3. วัสดุและงานตกแต่ง"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "วัสดุที่เลือกใช้ส่งผลทั้งต่อภาพลักษณ์ อายุการใช้งาน และงบประมาณของบ้าน นอกจากความสวยงามแล้ว ควรพิจารณาความเหมาะสมกับสภาพอากาศของประเทศไทย ความทนทานต่อความชื้นและแสงแดด รวมถึงความสะดวกในการดูแลรักษาในระยะยาว"
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "4. ระบบโครงสร้าง"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ระบบโครงสร้างถือเป็นหัวใจสำคัญของบ้านโมดูลาร์ เพราะส่งผลโดยตรงต่อความแข็งแรง ความปลอดภัย และอายุการใช้งานในระยะยาว"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "บ้านแต่ละแบรนด์อาจมีมาตรฐานการเลือกใช้วัสดุแตกต่างกัน ตัวอย่างเช่น Clay & Stone เลือกใช้โครงสร้างเหล็กมาตรฐาน มอก. ที่มีความหนามากกว่าสเปกทั่วไป พร้อมระบบเคลือบสีกันสนิมคุณภาพสูงเพื่อช่วยปกป้องโครงสร้างจากสภาพอากาศร้อนชื้นของประเทศไทยดังนั้น นอกจากการเปรียบเทียบราคาแล้ว ควรพิจารณาคุณภาพของโครงสร้าง วัสดุ และมาตรฐานการผลิตควบคู่กันไปด้วย เพราะสิ่งเหล่านี้มีผลต่อความทนทานและค่าบำรุงรักษาในระยะยาว"
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "5. ค่าขนส่งและการติดตั้ง"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "บ้านโมดูลาร์ผลิตจากโรงงานและนำมาติดตั้งที่หน้างาน ดังนั้นระยะทางและสภาพพื้นที่ติดตั้งจึงอาจมีผลต่อค่าใช้จ่ายเพิ่มเติมในการขนส่งและติดตั้งในบางกรณี โดยเฉพาะพื้นที่ที่เข้าถึงยาก หรือจำเป็นต้องใช้อุปกรณ์พิเศษในการขนย้ายและติดตั้ง"
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s4",
+            "text": "เช็กลิสต์ค่าใช้จ่ายที่ควรเตรียมเพิ่มเติม"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "นอกจากค่าตัวบ้านแล้ว ยังมีค่าใช้จ่ายอื่นที่ควรวางแผนควบคู่กันไปตั้งแต่ต้น เพื่อป้องกันงบประมาณบานปลายในภายหลัง"
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "งานปรับพื้นที่"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "หากที่ดินยังไม่ได้รับการปรับระดับหรือถมดิน อาจมีค่าใช้จ่ายเพิ่มเติมสำหรับการเตรียมพื้นที่ก่อนติดตั้งบ้าน"
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "งานฐานราก"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "แม้บ้านโมดูลาร์จะมีน้ำหนักน้อยกว่าการก่อสร้างแบบดั้งเดิม แต่ยังคงต้องการฐานรากที่เหมาะสมกับสภาพดินของแต่ละพื้นที่"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ปัจจุบันผู้ผลิตหลายรายเริ่มนำระบบฐานรากสำเร็จรูปมาใช้เพื่อลดระยะเวลาก่อสร้างและควบคุมคุณภาพให้ได้มาตรฐานมากขึ้น โดยที่ Clay & Stone เลือกใช้ระบบฐานรากสำเร็จรูปที่ผลิตจากโรงงาน ช่วยลดงานหล่อคอนกรีตหน้างาน ทำให้พื้นที่ก่อสร้างเรียบร้อยกว่า ควบคุมคุณภาพได้ดี และสามารถติดตั้งได้รวดเร็วกว่าระบบก่อสร้างแบบดั้งเดิม"
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "ระบบไฟฟ้าและประปา"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "รวมถึงค่าติดตั้งมิเตอร์ ระบบท่อน้ำดี ท่อน้ำเสีย ถังบำบัด และการเชื่อมต่อสาธารณูปโภคต่างๆ ซึ่งควรวางแผนไว้ตั้งแต่ต้นเพื่อหลีกเลี่ยงค่าใช้จ่ายเพิ่มเติมภายหลัง"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "สำหรับเจ้าของบ้านหลายคน การประสานงานผู้รับเหมาหลายฝ่ายอาจเป็นเรื่องที่ใช้เวลาและมีรายละเอียดค่อนข้างมาก จึงนิยมเลือกผู้ให้บริการที่สามารถดูแลงานระบบควบคู่ไปกับงานตัวบ้านได้ เพื่อช่วยให้การดำเนินงานเป็นไปอย่างต่อเนื่องและควบคุมคุณภาพได้ง่ายขึ้น"
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "งานภูมิทัศน์และพื้นที่ภายนอก"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "เช่น ทางเดิน สวน รั้ว หรือพื้นที่นั่งเล่นภายนอก ซึ่งมักเป็นงบประมาณที่หลายคนลืมคำนวณไว้ตั้งแต่แรก ในความเป็นจริง พื้นที่ภายนอกมีผลต่อทั้งบรรยากาศการอยู่อาศัยและการใช้งานไม่แพ้ตัวบ้าน การวางแผนงานภูมิทัศน์ควบคู่ไปกับการออกแบบบ้านตั้งแต่ต้น จะช่วยให้ภาพรวมของโครงการมีความต่อเนื่องมากขึ้น ทั้งในด้านความสวยงาม การใช้งาน และการบริหารงบประมาณ"
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "เฟอร์นิเจอร์และเครื่องใช้ไฟฟ้า"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "แม้ตัวบ้านจะพร้อมใช้งาน แต่การเข้าอยู่อาศัยจริงยังต้องมีงบประมาณสำหรับการตกแต่งภายในและเครื่องใช้ไฟฟ้าเพิ่มเติมตามความต้องการ"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "สำหรับผู้ที่ต้องการความสะดวกมากขึ้น ปัจจุบันผู้ให้บริการหลายรายมีบริการงานตกแต่งภายในและเฟอร์นิเจอร์บิลท์อินควบคู่กับงานตัวบ้าน ซึ่งช่วยให้การออกแบบพื้นที่ภายในมีความสอดคล้องกับสถาปัตยกรรมโดยรวม และสามารถใช้พื้นที่ได้อย่างมีประสิทธิภาพมากขึ้น โดยที่ Clay & Stone ก็มีทีมงานที่สามารถดูแลและประสานงานในส่วนนี้ได้เช่นกัน"
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a3cfb6c1c283dde6c69dca7_Untitled%20design%20(4)%20(1).png",
+            "alt": ""
+          },
+          {
+            "t": "h2",
+            "id": "s5",
+            "text": "ควรเผื่องบประมาณไว้เท่าไหร่?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "โดยทั่วไป ควรเผื่องบประมาณเพิ่มเติมประมาณ 20-30% ของค่าตัวบ้าน สำหรับงานเตรียมพื้นที่ งานฐานราก ระบบสาธารณูปโภค และงานภายนอกที่เกี่ยวข้อง"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "การวางแผนงบประมาณอย่างครบถ้วนตั้งแต่ต้น จะช่วยลดความเสี่ยงเรื่องค่าใช้จ่ายที่ไม่คาดคิด และทำให้โครงการสามารถดำเนินไปได้อย่างราบรื่นมากขึ้น"
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s6",
+            "text": "บ้านที่เหมาะสม คือบ้านที่พอดีกับการใช้งาน"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "การเลือกบ้านโมดูลาร์ไม่ได้ขึ้นอยู่กับการเลือกบ้านที่ใหญ่ที่สุด หรือมีฟังก์ชันมากที่สุดเสมอไป แต่ควรเริ่มจากการทำความเข้าใจรูปแบบการใช้ชีวิต งบประมาณ และความต้องการที่แท้จริงของผู้อยู่อาศัย ไม่ว่าจะเป็นบ้านพักผ่อนขนาดกะทัดรัด บ้านหลังที่สอง หรือบ้านสำหรับการอยู่อาศัยของครอบครัว การเลือกขนาดบ้านให้เหมาะสมตั้งแต่ต้นจะช่วยให้ได้พื้นที่ที่ใช้งานได้คุ้มค่า และตอบโจทย์การใช้ชีวิตในระยะยาวมากที่สุด"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "สำหรับคนที่ชอบบรรยากาศบ้านอบอุ่น เรียบง่าย และอยู่ใกล้ธรรมชาติ เช่น มีชายคาที่ยื่นยาว พื้นที่ระเบียงที่ใช้งานได้จริง และฟังก์ชันภายในที่ตอบโจทย์ชีวิตประจำวัน ซึ่งเป็นแนวทางที่ Clay & Stone ให้ความสำคัญในการออกแบบบ้านสำเร็จรูปของแบรนด์"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "เรามุ่งออกแบบ",
+              {
+                "text": "บ้านสำเร็จรูป",
+                "href": "https://youtu.be/Uo16eHa15rk?si=kIAJv19Bi1peE2qd",
+                "internal": false
+              },
+              "ที่ไม่ใช่แค่สวยในภาพ แต่ต้องอยู่สบาย แข็งแรง และส่งมอบได้ตรงตามแบบที่เลือก โดยเรามีทีมสถาปนิกและวิศวกรมืออาชีพดูแลกระบวนการออกแบบ ก่อสร้าง และติดตั้ง พร้อมบริการหลังการขายจากทีม Clay & Stone โดยตรง เพื่อให้เจ้าของบ้านอุ่นใจมากกว่าช่วงส่งมอบบ้านเท่านั้น เพราะบ้านที่ดีไม่จำเป็นต้องใหญ่ที่สุดหรือแพงที่สุด แต่ควรเป็นบ้านที่พอดีกับชีวิต งบประมาณ และความรู้สึกของคนที่อยู่อาศัยในทุกวัน",
+              {
+                "text": "ติดต่อ Clay & Stone เพื่อพูดคุยกับทีมงาน",
+                "href": "contact",
+                "internal": true
+              },
+              "และค้นหาแบบบ้านสำเร็จรูปที่เหมาะกับคุณ"
+            ]
+          }
+        ],
+        "en": [
+          {
+            "t": "p",
+            "parts": [
+              "One of the most common questions the ",
+              {
+                "text": "Clay & Stone",
+                "href": "",
+                "internal": true
+              },
+              " team gets from customers is, \"How much does a modular house cost?\" It sounds like a simple question, but in reality, the price of a house depends on much more than just the floor area. Several other factors shape the overall budget - interior layout, material choices, structural systems, and on-site costs that many people tend to overlook. Understanding the full budget picture from the start helps you plan appropriately and choose a home that truly fits your needs long-term."
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s1",
+            "text": "How Much Should You Budget For Each Modular House Size?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Today, modular houses come in a wide range of sizes, from compact getaway homes to full family residences - and each size comes with its own functions and budget."
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "40-50 sqm Modular Houses"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Homes in this range are ideal for those looking for a getaway house, garden house, holiday home, or a private retreat for weekends. Examples include the Standard Type and Loft Type from our ",
+              {
+                "text": "Unwind Series",
+                "href": "homes/unwind-series",
+                "internal": true
+              },
+              ", with total floor areas of 43.5 and 47 square meters respectively, starting from around 830,000 - 1,190,000 baht. Despite their compact size, they still fully support essential everyday needs, with a large terrace that extends the living space outdoors - perfect for relaxing and living closer to nature."
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a326418487f2c32cfb724e5_1.png",
+            "alt": "__wf_reserved_inherit"
+          },
+          {
+            "t": "h3",
+            "text": "Around 80 sqm Modular Houses"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Once floor area reaches around 80 square meters, a home starts to comfortably support day-to-day living. For example, our 1 Bed 2 Bath Type has a total floor area of 82 square meters, starting from around 1.66 million baht. What makes this size stand out is that it includes all the essentials for real living - a separate bedroom, 2 bathrooms, a kitchen area, and a laundry area - making it ideal for couples, retirees, or anyone wanting a genuinely livable second home for the long term."
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a32643f88129d7b4a9b1a84_2.png",
+            "alt": "__wf_reserved_inherit"
+          },
+          {
+            "t": "h3",
+            "text": "120+ sqm Modular Houses"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "For those wanting more space, homes in this range start to feel much closer to a conventional single-family house."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "For example,"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "our 2 Bed 2 Bath Type has a total floor area of 123 square meters, starting from around 2.66 million baht. With more room to work with, it comfortably accommodates a small family - with private areas, shared living space, and outdoor relaxation space - ideal for long-term living or as a family getaway home."
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a326454d767842b39af706b_3.png",
+            "alt": "__wf_reserved_inherit"
+          },
+          {
+            "t": "h2",
+            "id": "s2",
+            "text": "Size and Function Comparison for Under-a-Million Budgets"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "For a clearer picture, here's a quick comparison of what you get across different modular house price ranges."
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a3cfb3103d82aa06f2ac198_%E0%B8%95%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%9B%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%9A%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B8%A2%E0%B8%9A%20(1)%20(1).png",
+            "alt": "Modular house sizes - who each is suited for"
+          },
+          {
+            "t": "h2",
+            "id": "s3",
+            "text": "What Factors Affect the Price of a Modular House?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Even two homes of similar size can vary in price for several reasons:"
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "1. Floor Area"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Floor area is the single biggest factor affecting price - the larger the space, the more materials and construction work required."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "That said, choosing a home larger than you actually need can push your budget up unnecessarily. It's always worth starting by analyzing your real usage needs first - how many rooms you need, and how many people will be living there."
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "2. Interior Functions"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Homes with the same floor area can vary in price depending on the number of bathrooms, bedrooms, or special-use spaces."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "For example,"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "a home with 2 bathrooms, a full kitchen, or a dedicated laundry area will naturally cost more than one focused on the basics."
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "3. Materials and Finishes"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "The materials you choose affect appearance, lifespan, and budget all at once. Beyond aesthetics, it's worth considering suitability for Thailand's climate, resistance to humidity and sunlight, and ease of long-term maintenance."
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "4. Structural System"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "The structural system is at the heart of every modular home, since it directly affects strength, safety, and long-term lifespan."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Every brand may have different material standards. For example, Clay & Stone uses TIS-standard steel structures that are thicker than typical specs, along with a premium anti-rust coating system to help protect the structure from Thailand's hot, humid climate. So beyond comparing prices, it's worth considering structural quality, materials, and manufacturing standards together, since these directly affect durability and long-term maintenance costs."
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "5. Transportation and Installation"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Modular houses are manufactured at the factory and installed on site, so distance and site conditions can add extra transportation and installation costs in certain cases - especially for hard-to-access locations or sites requiring special equipment for delivery and setup."
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s4",
+            "text": "Additional Costs to Plan For"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Beyond the cost of the house itself, there are other expenses worth planning for from the start to avoid budget overruns later."
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "Site Preparation"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "If your land hasn't been leveled or filled, there may be additional costs for preparing the site before installation."
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "Foundation Work"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Even though modular homes are lighter than conventional construction, they still need a foundation suited to the soil conditions of each site."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Many builders today are shifting to precast foundation systems to reduce construction time and improve quality control. At Clay & Stone, we use a factory-made precast foundation system that reduces on-site concrete pouring, keeps the construction site tidier, ensures better quality control, and allows for faster installation than traditional foundation methods."
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "Electrical and Plumbing Systems"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "This includes meter installation, water supply and drainage pipes, septic tanks, and utility connections - all of which should be planned from the start to avoid unexpected costs later."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "For many homeowners, coordinating multiple contractors can be time-consuming and detail-heavy, which is why many prefer a provider who can manage the building systems alongside the house construction itself, keeping the process smooth and easier to control for quality."
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "Landscaping and Outdoor Areas"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "This includes walkways, gardens, fencing, or outdoor seating areas - a budget item many people forget to account for early on. In reality, outdoor space affects both the atmosphere and functionality of a home just as much as the house itself. Planning your landscaping alongside your home design from the start creates a more cohesive project, both aesthetically and functionally, while keeping the budget under control."
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "Furniture and Appliances"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Even though the house itself is move-in ready, actually settling in still requires a budget for interior decor and appliances based on your needs."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "For those wanting extra convenience, many providers today offer interior design and built-in furniture services alongside the home build, which helps keep the interior design cohesive with the overall architecture and makes the space more efficient to use. Clay & Stone has a team that can handle and coordinate this for you as well."
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a3cfb6c1c283dde6c69dca7_Untitled%20design%20(4)%20(1).png",
+            "alt": "__wf_reserved_inherit"
+          },
+          {
+            "t": "h2",
+            "id": "s5",
+            "text": "How Much Extra Budget Should You Set Aside?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "As a general rule, set aside an additional 20-30% of the cost of the house itself for site preparation, foundation work, utility systems, and related outdoor work."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Planning your budget thoroughly from the start reduces the risk of unexpected costs and helps your project move forward smoothly."
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s6",
+            "text": "The Right House Is the One That Fits Your Needs"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Choosing a modular house isn't about picking the biggest or most feature-packed option - it should start with understanding your lifestyle, budget, and real needs. Whether it's a compact getaway home, a second home, or a family residence, choosing the right size from the start ensures you get space that's genuinely worth the investment and suited for long-term living."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "For those who love a warm, simple atmosphere close to nature - with extended eaves, a functional terrace, and interior functions that suit everyday life - that's exactly the approach Clay & Stone takes in designing our prefab homes."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "We design ",
+              {
+                "text": "prefab homes",
+                "href": "https://youtu.be/Uo16eHa15rk?si=kIAJv19Bi1peE2qd",
+                "internal": false
+              },
+              " that aren't just beautiful in photos, but genuinely comfortable, strong, and delivered exactly as designed. Our professional team of architects and engineers oversees the entire design, construction, and installation process, backed by direct after-sales support from the Clay & Stone team, so homeowners feel supported well beyond the handover. Because a good home doesn't need to be the biggest or the most expensive - it should be the one that fits your life, your budget, and how you feel every day. ",
+              {
+                "text": "Contact Clay & Stone to talk with our team",
+                "href": "contact",
+                "internal": true
+              },
+              " and find the prefab house design that's right for you."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "modular-vs-knockdown-house",
+      "article_id": "modular-vs-knockdown-house",
+      "body": {
+        "th": [
+          {
+            "t": "p",
+            "parts": [
+              "หากคุณกำลังหาข้อมูลเพื่อสร้างบ้านหลังใหม่ มีโอกาสสูงเลยค่ะที่คุณจะเคยเจอทั้งคำว่า \"บ้านน็อคดาวน์\" \"บ้านโมดูลาร์\" และ \"บ้านสำเร็จรูป\" จนเริ่มสงสัยว่าจริงๆ แล้วคำเหล่านี้หมายถึงสิ่งเดียวกันหรือไม่"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "หลายคนเข้าใจว่าบ้านน็อคดาวน์กับบ้านโมดูลาร์เป็นคนละประเภทกันโดยสิ้นเชิง แต่ในความเป็นจริง เรื่องนี้มีรายละเอียดมากกว่านั้นค่ะ"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "คำว่า \"บ้านสำเร็จรูป\" หรือ Prefabricated House เป็นคำเรียกรวมของระบบก่อสร้างที่มีการผลิตชิ้นส่วนบางส่วนหรือทั้งหมดจากโรงงานก่อนนำมาติดตั้งที่หน้างาน ส่วนคำว่า \"บ้านน็อคดาวน์\" และ \"บ้านโมดูลาร์\" เป็นเพียงหนึ่งในระบบหรือวิธีการก่อสร้างภายใต้กลุ่มบ้านสำเร็จรูปเท่านั้น"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "บทความนี้จะพาคุณมาทำความเข้าใจระบบบ้านสำเร็จรูปแต่ละประเภท พร้อมข้อดี ข้อควรพิจารณา และแนวทางเลือกบ้านที่เหมาะกับรูปแบบการใช้ชีวิตของคุณมากที่สุด"
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s1",
+            "text": "บ้านสำเร็จรูป คืออะไร?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ก่อนจะพูดถึงบ้านน็อคดาวน์หรือบ้านโมดูลาร์ เราอยากชวนให้เริ่มจากคำว่า \"บ้านสำเร็จรูป\" ก่อนค่ะ"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "บ้านสำเร็จรูป คือบ้านที่มีการผลิตชิ้นส่วนจากโรงงานล่วงหน้า แล้วนำมาประกอบหรือติดตั้งที่หน้างานภายหลัง แนวคิดนี้ช่วยลดระยะเวลาก่อสร้าง ลดความเสี่ยงจากสภาพอากาศ และช่วยควบคุมคุณภาพการผลิตได้ดีกว่าการก่อสร้างแบบดั้งเดิมในหลายกรณี"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ปัจจุบันบ้านสำเร็จรูปมีการพัฒนาไปไกลกว่าที่หลายคนคุ้นเคยมาก จากเดิมที่อาจถูกมองว่าเป็นบ้านชั่วคราวหรือบ้านพักขนาดเล็ก ปัจจุบันสามารถออกแบบให้เป็นบ้านพักอาศัยที่มีฟังก์ชันครบถ้วน สวยงาม และรองรับการอยู่อาศัยระยะยาวได้ไม่ต่างจากบ้านทั่วไป"
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s2",
+            "text": "บ้านน็อคดาวน์ คืออะไร?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "คำว่า \"Knock Down\" เดิมมีความหมายเกี่ยวกับการถอดประกอบหรือรื้อย้ายได้ คล้ายกับแนวคิดของเฟอร์นิเจอร์ Knock Down ที่หลายคนคุ้นเคย"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ในปัจจุบัน คำว่าบ้านน็อคดาวน์มักถูกใช้เรียกรวมบ้านสำเร็จรูปหลายประเภท โดยเฉพาะบ้านที่สามารถติดตั้งได้รวดเร็ว และมีการเตรียมชิ้นส่วนจากโรงงานล่วงหน้า"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "นั่นจึงเป็นเหตุผลว่าทำไมเวลาค้นหาคำว่า \"ตัวอย่างบ้านน็อคดาวน์\" ในปัจจุบัน เราจะพบบ้านหลากหลายรูปแบบมาก ตั้งแต่บ้านสวน บ้านพักตากอากาศ คาเฟ่ ไปจนถึงบ้านสำหรับอยู่อาศัยจริง"
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "บ้านน็อคดาวน์ดีไหม?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "คำตอบคือขึ้นอยู่กับวัตถุประสงค์การใช้งานค่ะ"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "หากคุณต้องการบ้านที่ก่อสร้างรวดเร็ว ลดความยุ่งยากของงานหน้างาน และสามารถวางแผนงบประมาณได้ค่อนข้างชัดเจน บ้านน็อคดาวน์ถือเป็นทางเลือกที่น่าสนใจ"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "อย่างไรก็ตาม สิ่งสำคัญไม่ใช่ชื่อเรียกของระบบ แต่คือคุณภาพของโครงสร้าง วัสดุ มาตรฐานการผลิต และประสบการณ์ของผู้ผลิตมากกว่า เพราะบ้านน็อคดาวน์จากผู้ผลิตแต่ละรายอาจมีคุณภาพแตกต่างกันอย่างมาก"
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s3",
+            "text": "บ้านโมดูลาร์ คืออะไร?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "บ้านโมดูลาร์ (Modular House) เป็นอีกหนึ่งรูปแบบของบ้านสำเร็จรูปที่ได้รับความนิยมมากขึ้นในช่วงหลายปีที่ผ่านมา คำว่า Modular มาจากคำว่า ",
+              {
+                "text": "Module",
+                "href": "https://youtu.be/0MDRduX63pY?si=Ggso0aOLIZpUWvmX",
+                "internal": false
+              },
+              " ซึ่งหมายถึงหน่วยหรือส่วนประกอบที่ถูกออกแบบให้ทำงานร่วมกันเป็นระบบ"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "พูดง่ายๆ คือ บ้านจะถูกแบ่งออกเป็นส่วนต่างๆ ที่ผลิตจากโรงงานภายใต้มาตรฐานเดียวกัน ก่อนนำมาติดตั้งและเชื่อมต่อกันที่หน้างาน"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ข้อดีของแนวทางนี้คือสามารถควบคุมคุณภาพการผลิตได้อย่างสม่ำเสมอ ลดผลกระทบจากฝน แดด หรือข้อจำกัดต่างๆ ที่มักเกิดขึ้นในงานก่อสร้างทั่วไป"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ปัจจุบัน",
+              {
+                "text": "แบบบ้านโมดูลาร์",
+                "href": "projects",
+                "internal": true
+              },
+              "มีความหลากหลายมาก ตั้งแต่บ้านพักผ่อนขนาดกะทัดรัด ไปจนถึงบ้านสำหรับครอบครัวที่มีห้องนอน ห้องครัว พื้นที่นั่งเล่น และฟังก์ชันครบถ้วนสำหรับการอยู่อาศัยจริง"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ตัวอย่างบ้านสำเร็จรูประบบโมดูลาร์จาก Clay & Stone"
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a3361c94710f2213a712e02_1.png",
+            "alt": ""
+          },
+          {
+            "t": "h2",
+            "id": "s4",
+            "text": "บ้านโมดูลาร์ กับบ้านน็อคดาวน์ ต่างกันอย่างไร?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "คำถามนี้อาจไม่มีคำตอบที่แบ่งได้ชัดเจน 100% เพราะในปัจจุบันคำว่า \"บ้านน็อคดาวน์\" ถูกใช้ในความหมายที่ค่อนข้างกว้าง"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "แต่หากมองในเชิงระบบก่อสร้าง ความแตกต่างหลักอยู่ที่วิธีการออกแบบและกระบวนการผลิต"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "บ้านน็อคดาวน์มักถูกพูดถึงในมุมของบ้านที่สามารถติดตั้งได้รวดเร็ว และมีการเตรียมชิ้นส่วนจากโรงงานล่วงหน้า"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ส่วนบ้านโมดูลาร์จะให้ความสำคัญกับการออกแบบเป็นระบบ การผลิตภายใต้มาตรฐานเดียวกัน และการควบคุมคุณภาพในโรงงานก่อนนำมาติดตั้งหน้างาน"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ดังนั้น แทนที่จะถามว่าระบบไหนดีกว่ากัน อาจเป็นคำถามที่ดีกว่าว่า \"ระบบไหนตอบโจทย์การใช้งานของเรามากกว่า\""
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a3b5a234445106dc944b5ad_04%20Revised%20(1).png",
+            "alt": "บ้านสำเร็จรูป คืออะไร"
+          },
+          {
+            "t": "h2",
+            "id": "s5",
+            "text": "บ้านน็อคดาวน์ ราคาเท่าไหร่? แล้วบ้านโมดูลาร์ราคาประมาณไหน?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "เรื่องงบประมาณเป็นอีกหนึ่งคำถามยอดนิยมที่หลายคนสงสัยค่ะ"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ในความเป็นจริง ราคาของบ้านไม่ได้ขึ้นอยู่กับระบบก่อสร้างเพียงอย่างเดียว แต่ยังขึ้นอยู่กับขนาดพื้นที่ใช้สอย วัสดุ โครงสร้าง งานตกแต่งภายใน งานฐานราก การขนส่ง และรายละเอียดเฉพาะของแต่ละโครงการ"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "บ้านพักผ่อนขนาดเล็กอาจเริ่มต้นที่งบประมาณไม่ถึงหนึ่งล้านบาท ขณะที่บ้านสำหรับอยู่อาศัยจริงที่มีฟังก์ชันครบถ้วน อาจมีงบประมาณตั้งแต่หลักล้านบาทขึ้นไปตามขนาดและคุณภาพวัสดุที่เลือกใช้"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ดังนั้นก่อนเปรียบเทียบบ้านโมดูลาร์ราคาเท่าไหร่ หรือบ้านน็อคดาวน์ราคาเท่าไหร่ ควรเริ่มจากการกำหนดความต้องการใช้งานของตัวเองให้ชัดเจนก่อนเสมอค่ะ"
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s6",
+            "text": "แล้วบ้านแบบไหนเหมาะกับคุณ?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "หากคุณกำลังมองหาบ้านพักผ่อน บ้านสวน ห้องทำงานส่วนตัว หรือพื้นที่ใช้งานขนาดกะทัดรัด บ้านสำเร็จรูปก็สามารถตอบโจทย์ได้เป็นอย่างดี"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "แต่หากคุณกำลังวางแผนสร้างบ้านสำหรับอยู่อาศัยจริงในระยะยาว สิ่งที่ควรพิจารณาเพิ่มเติมคือคุณภาพโครงสร้าง มาตรฐานการผลิต การออกแบบที่เหมาะกับสภาพอากาศ และความสามารถในการรองรับการใช้งานในอนาคต"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ท้ายที่สุดแล้ว สิ่งสำคัญอาจไม่ใช่การเลือกระหว่าง \"บ้านน็อคดาวน์\" หรือ \"บ้านโมดูลาร์\" แต่คือการเลือกบ้านที่ออกแบบมาให้เหมาะกับวิถีชีวิตของคุณ และเลือกผู้ผลิตที่มีมาตรฐานที่เชื่อถือได้"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ที่ ",
+              {
+                "text": "Clay & Stone",
+                "href": "",
+                "internal": true
+              },
+              " เราเชื่อว่าบ้านสำเร็จรูปควรเป็นมากกว่าบ้านที่สร้างเสร็จเร็ว แต่ควรเป็นบ้านที่ออกแบบมาเพื่อการอยู่อาศัยอย่างแท้จริง ทั้งในด้านความสวยงาม คุณภาพวัสดุ และความสบายในการใช้ชีวิตในระยะยาว เพราะบ้านที่ดีไม่ใช่เพียงบ้านที่สร้างเสร็จได้เร็วที่สุด แต่คือบ้านที่คุณอยากกลับมาใช้เวลาอยู่ทุกวันค่ะ",
+              {
+                "text": "ติดต่อทีมงาน",
+                "href": "contact",
+                "internal": true
+              },
+              "เพื่อรับคำปรึกษาฟรี"
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a3362344483d3d7261e6016_3.png",
+            "alt": ""
+          }
+        ],
+        "en": [
+          {
+            "t": "p",
+            "parts": [
+              "If you're researching how to build a new house, there's a good chance you've come across the terms \"knockdown house,\" \"modular house,\" and \"prefab house\" - and started wondering whether they actually mean the same thing."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Many people assume knockdown houses and modular houses are completely different categories. In reality, there's a bit more nuance to it."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "The term \"prefab house\" (Prefabricated House) is an umbrella term for construction systems where some or all components are manufactured at a factory before being installed on site. \"Knockdown house\" and \"modular house,\" on the other hand, are simply specific systems or construction methods that fall under the broader prefab house category."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "This article will walk you through the different types of prefab home systems, their advantages, key considerations, and how to choose the home that best fits your lifestyle."
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s1",
+            "text": "What Is a Prefab House?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Before we get into knockdown houses or modular houses, let's start with the term \"prefab house.\""
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "A prefab house is a home where components are manufactured at a factory in advance, then assembled or installed on site afterward. This approach reduces construction time, lowers weather-related risk, and in many cases allows for better manufacturing quality control than traditional on-site construction."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Today's prefab houses have come a long way from what many people picture. What was once seen as a temporary structure or small dwelling can now be designed as a fully-featured, beautiful home that supports long-term living just as well as a conventionally built house."
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s2",
+            "text": "What Is a Knockdown House?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "The term \"knock down\" originally referred to something that can be disassembled or relocated - similar to the concept of knock-down furniture that many people are familiar with."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Today, the term \"knockdown house\" is often used as an umbrella term for several types of prefab homes, particularly ones that can be installed quickly using components prepared in advance at a factory."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "That's why if you search for \"knockdown house examples\" today, you'll find a huge variety of styles - from garden homes and vacation retreats to cafes and full-time residences."
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "Are Knockdown Houses Any Good?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "The answer depends on what you plan to use it for."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "If you want a home that's quick to build, minimizes on-site construction hassle, and lets you plan your budget with relative clarity, a knockdown house is a compelling option."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "That said, what matters most isn't the name of the system - it's the quality of the structure, materials, manufacturing standards, and the builder's experience, since knockdown houses from different manufacturers can vary significantly in quality."
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s3",
+            "text": "What Is a Modular House?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "A modular house is another type of prefab home that has grown increasingly popular in recent years. The word \"modular\" comes from ",
+              {
+                "text": "module",
+                "href": "https://youtu.be/0MDRduX63pY?si=Ggso0aOLIZpUWvmX",
+                "internal": false
+              },
+              ", referring to units or components designed to work together as a system."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "In simple terms, the house is divided into sections manufactured at a factory under a single consistent standard, then installed and connected on site."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "The advantage of this approach is consistent manufacturing quality, along with reduced impact from rain, sun, and other limitations commonly found in traditional construction."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Today, ",
+              {
+                "text": "modular house designs",
+                "href": "projects",
+                "internal": true
+              },
+              " come in a huge variety - from compact getaway homes to full family residences with bedrooms, kitchens, living areas, and every function needed for real, everyday living."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Examples of prefab modular houses from Clay & Stone"
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a3361c94710f2213a712e02_1.png",
+            "alt": "__wf_reserved_inherit"
+          },
+          {
+            "t": "h2",
+            "id": "s4",
+            "text": "Modular House vs. Knockdown House: What's the Real Difference?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "This question doesn't have a 100% clean-cut answer, since the term \"knockdown house\" today is used fairly broadly."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "But looking at it from a construction systems perspective, the main difference comes down to design approach and manufacturing process."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Knockdown houses are typically discussed in terms of quick on-site installation, with components prepared in advance at a factory."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Modular houses, on the other hand, put more emphasis on systematic design, manufacturing under a single consistent standard, and factory-based quality control before on-site installation."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "So instead of asking which system is \"better,\" a more useful question might be: \"which system better fits how I actually plan to use the home?\""
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a3b5a234445106dc944b5ad_04%20Revised%20(1).png",
+            "alt": "What is a prefab house"
+          },
+          {
+            "t": "h2",
+            "id": "s5",
+            "text": "How Much Does a Knockdown House Cost? And What About a Modular House?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Budget is another question that comes up a lot."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "In reality, a home's price doesn't depend on the construction system alone - it's also shaped by floor area, materials, structure, interior finishes, foundation work, transportation, and the specific details of each project."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "A small getaway home might start at under a million baht, while a full-time residence with complete functionality could run into the millions, depending on size and material quality."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "So before comparing how much a modular house costs versus a knockdown house, it's always worth clearly defining your own needs first."
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s6",
+            "text": "So Which Type of House Is Right for You?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "If you're looking for a getaway home, garden house, private office space, or a compact-use area, a prefab house can absolutely deliver."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "But if you're planning to build a home for genuine long-term living, it's worth paying extra attention to structural quality, manufacturing standards, climate-appropriate design, and the home's ability to support future needs."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Ultimately, the important choice may not be between \"knockdown house\" or \"modular house\" - it's choosing a home designed to fit your lifestyle, from a builder with standards you can trust."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "At ",
+              {
+                "text": "Clay & Stone",
+                "href": "",
+                "internal": true
+              },
+              ", we believe a prefab house should be more than just quick to build - it should be genuinely designed for real living, with beautiful design, quality materials, and everyday comfort for the long run. Because a good home isn't the one built fastest - it's the one you actually want to spend your time in, every day. ",
+              {
+                "text": "Contact our team",
+                "href": "contact",
+                "internal": true
+              },
+              " for a free consultation."
+            ]
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a3362344483d3d7261e6016_3.png",
+            "alt": "__wf_reserved_inherit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "knockdown-house-ideas",
+      "article_id": "knockdown-house-ideas",
+      "body": {
+        "th": [
+          {
+            "t": "p",
+            "parts": [
+              "คุณกำลังคิดจะสร้างบ้านหลังใหม่ใช่ไหมค่ะ? ยุคนี้บอกเลยว่ามีทางเลือกน่าสนใจเยอะมาก โดยเฉพาะเทรนด์การสร้างบ้านที่เสร็จไว ไม่ต้องรอนานเป็นปีๆ เหมือนบ้านปูนสร้างล้อมอิฐแบบเดิม หนึ่งในคำถามยอดฮิตที่หลายคนสงสัยกันมากเวลารีเสิร์ชข้อมูลก็คือ “บ้านโมดูลาร์ กับบ้านน็อคดาวน์ ต่างกันอย่างไร?” หน้าตาภายนอกก็ดูคล้ายๆ กัน เป็นบ้านสำเร็จรูปเหมือนกัน แล้วมันมีความแตกต่างกันตรงไหน? เลือกแบบไหนจะคุ้มค่าและเหมาะกับเรามากที่สุด?"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "บทความนี้ Clay & Stone จะพาทุกคนไปเจาะลึกแบบเข้าใจง่ายๆ บ้านโมดูลาร์ กับบ้านน็อคดาวน์ต่างกันอย่างไร แต่ละแบบเหมาะกับใคร และควรดูอะไรบ้างก่อนตัดสินใจค่ะ"
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s1",
+            "text": "4 ไอเดียบ้านน็อคดาวน์ สไตล์รีสอร์ท จาก Unwind Series"
+          },
+          {
+            "t": "p",
+            "parts": [
+              {
+                "text": "Unwind Series",
+                "href": "homes/unwind-series",
+                "internal": true
+              },
+              " ถูกออกแบบเพื่อให้บ้านไม่ใช่แค่ “สร้างเสร็จเร็ว” แต่เป็นพื้นที่ที่คุณอยากกลับมาอยู่...ในทุกวัน ทั้ง 4 รูปแบบบ้านน็อคดาวน์ สามารถปรับใช้ได้จริงไม่ว่าจะเป็นบ้านพักส่วนตัว บ้านสวน หรือแม้แต่ทำเป็นรีสอร์ทขนาดเล็ก"
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "1) Standard Type: เรียบง่ายแต่ลงตัว สำหรับวันพักผ่อนส่วนตัว"
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a099477cef91fd425327600_1.webp",
+            "alt": ""
+          },
+          {
+            "t": "p",
+            "parts": [
+              "สำหรับใครที่มองหาบ้านน็อคดาวน์หลังเล็กที่ให้ความรู้สึกสงบและเป็นส่วนตัว Standard Type คือคำตอบที่ลงตัว ด้วยการออกแบบที่เน้น ความมินิมอล ตัดทอนสิ่งที่ไม่จำเป็นออก เหลือไว้เฉพาะฟังก์ชันที่ใช้งานจริง พื้นที่ขนาดกะทัดรัด เหมาะสำหรับเป็นบ้านพักตากอากาศ หรือมุม retreat ส่วนตัวที่คุณสามารถกลับมา “อยู่กับตัวเอง” ได้อย่างเต็มที่"
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "2) Loft Type: เพิ่มมิติการอยู่อาศัย ด้วยดีไซน์ฝ้าสูง โปร่ง โล่ง สบาย"
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a099488b1989f88efdfe9d6_2.webp",
+            "alt": ""
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Loft Type เหมาะสำหรับคนที่ชอบความรู้สึกของ “พื้นที่หายใจ” ด้วยการออกแบบฝ้าเพดานสูง ช่วยให้ภายในบ้านดูโปร่ง โล่ง และสบายมากขึ้น แสงธรรมชาติสามารถเข้าถึงได้ดี ทำให้บรรยากาศภายในเปลี่ยนไปตามช่วงเวลาของวัน เหมาะทั้งสำหรับบ้านพักผ่อนหรือบ้านที่ ต้องการสร้างความรู้สึกพิเศษ เหมือนได้เข้าพักในรีสอร์ททุกครั้งที่กลับมา"
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "3) 1 Bed 2 Bath: แยกสัดส่วนชัดเจน รองรับการใช้งานแบบรีสอร์ท"
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a099497de3395691da2db36_3.webp",
+            "alt": ""
+          },
+          {
+            "t": "p",
+            "parts": [
+              "สำหรับผู้ที่ต้องการยกระดับประสบการณ์การอยู่อาศัย หรือมีแผนต่อยอดเป็นบ้านน็อคดาวน์ทํารีสอร์ท Type นี้ถูกออกแบบให้มี 1 ห้องนอน และ 2 ห้องน้ำ ช่วยให้การใช้งานสะดวกและเป็นสัดส่วนมากขึ้น เหมาะสำหรับรองรับแขก หรือสร้างความรู้สึกแบบรีสอร์ทระดับ พรีเมียม ที่ให้ทั้งความเป็นส่วนตัวและความสบายในทุกการใช้งาน"
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "4) 2 Bed 2 Bath: บ้านพักครอบครัวขนาดเล็ก ในบรรยากาศอบอุ่น"
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a0994a3f1a88a8406e68737_4.webp",
+            "alt": ""
+          },
+          {
+            "t": "p",
+            "parts": [
+              "หากคุณอยากมีบ้านพักที่สามารถใช้เวลาร่วมกับครอบครัวได้ 2 Bed 2 Bath คือรูปแบบที่ตอบโจทย์ ด้วยการจัดสรรพื้นที่ให้มี 2 ห้องนอน รองรับการอยู่อาศัยร่วมกันได้อย่างลงตัว ไม่ว่าจะเป็นการพักผ่อนช่วงวันหยุด ใช้เป็นบ้านหลังที่สอง หรือรีสอร์ท บ้านน็อคดาวน์ บ้านหลังนี้จะกลายเป็นพื้นที่ของความทรงจำดีๆ ที่ทุกคนสามารถกลับมาใช้เวลาร่วมกันได้เสมอ"
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s2",
+            "text": "รีสอร์ทบ้านน็อคดาวน์ ทนไหม? อยู่ได้นานแค่ไหน?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "บ้านน็อคดาวน์ยุคใหม่ ไม่ได้เป็น “บ้านชั่วคราว” อีกต่อไป หากออกแบบและผลิตด้วยมาตรฐานที่ถูกต้องการันตีคุณภาพด้วย",
+              {
+                "text": "โครงการจริง จาก Clay and Stone",
+                "href": "projects",
+                "internal": true
+              }
+            ]
+          },
+          {
+            "t": "h3",
+            "text": "Unwind Series เลือกใช้:"
+          },
+          {
+            "t": "ul",
+            "items": [
+              {
+                "parts": [
+                  "โครงสร้างเหล็กมาตรฐาน มอก. พร้อมระบบกันสนิม"
+                ]
+              },
+              {
+                "parts": [
+                  "โครงพื้นแน่น เดินไม่ยวบ ไม่เกิดเสียง"
+                ]
+              },
+              {
+                "parts": [
+                  "ผนัง และฉนวนกันความร้อน ช่วยอยู่สบายจริง"
+                ]
+              },
+              {
+                "parts": [
+                  "หลังคาและวัสดุภายนอกที่ออกแบบเพื่อใช้งานระยะยาว"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "พูดง่ายๆ คือ “คิดเผื่อการอยู่จริง ไม่ใช่แค่ตั้งโชว์” เพื่อให้รีสอร์ท น็อคดาวน์ ของคุณสวยงามและทนทานนับสิบปี"
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s3",
+            "text": "บ้านน็อคดาวน์ สไตล์รีสอร์ท ราคาเท่าไหร่?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "บ้านน็อคดาวน์สไตล์รีสอร์ทจาก Unwind Series มีราคาเริ่มต้นโดยประมาณตั้งแต่ 830,000 - 2,660,000 บาท ขึ้นอยู่กับรูปแบบ ขนาด และการจัดสรรฟังก์ชันภายใน ด้วยโครงสร้างราคาที่ชัดเจนตั้งแต่ต้น จึงช่วยให้คุณสามารถวางแผนงบประมาณได้อย่างมั่นใจ ลดความ เสี่ยงจากค่าใช้จ่ายที่อาจบานปลาย และตัดสินใจได้ง่ายขึ้นในระยะยาว(สามารถดูรายละเอียดของแต่ละแบบเพิ่มเติมได้ในหน้าเว็บไซต์)"
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s4",
+            "text": "เลือกบ้านน็อคดาวน์ทำรีสอร์ท คุ้มค่ากว่าที่คิด"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "สำหรับนักลงทุนหรือเจ้าของธุรกิจที่อยากเริ่มต้นทำที่พัก บ้านน็อคดาวน์ เป็นทางเลือกที่ตอบโจทย์ ด้วยเหตุผลเหล่านี้"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "คืนทุนไว:"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ระยะเวลาก่อสร้างรวดเร็วมาก เมื่อเทียบกับการก่อสร้างแบบก่ออิฐฉาบปูน คุณจึงสามารถเปิดรับแขกและเริ่มสร้างรายได้ ได้เร็วกว่าหลายเท่าตัว"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ควบคุมต้นทุนได้ 100%:"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "หมดปัญหาเรื่อง \"งบบานปลาย\" ไม่ต้องคอยกังวลกับราคาค่าแรงช่างที่คุมไม่ได้ หรือราคาวัสดุก่อสร้าง ที่ผันผวนตลอดเวลา"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ยืดหยุ่นสูง:"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "นี่คือข้อได้เปรียบที่สุด หากในอนาคตต้องการปรับเปลี่ยนแผนธุรกิจ หรือเปลี่ยนตำแหน่งที่ตั้ง รีสอร์ท น็อคดาวน์ สามารถถอดประกอบและเคลื่อนย้ายไปติดตั้งในที่ดินผืนใหม่ได้ทันที โดยไม่เสียมูลค่าของตัวบ้านไปเปล่าๆ เหมือนอาคารถาวรทั่วไป"
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s5",
+            "text": "บ้านพักผ่อนที่ “เริ่มต้นง่าย และจบได้ในหลังเดียว”"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "การเลือกบ้านน็อคดาวน์ไม่ใช่แค่เรื่อง “สร้างเร็ว” แต่คือการเลือกความสบายใจตั้งแต่ต้นจนจบ ทั้งเรื่องเวลา งบประมาณ และคุณภาพงาน ไม่ว่าคุณจะกำลังมองหาพื้นที่พักผ่อนส่วนตัวในวันหยุด หรือกำลังวางแผนเริ่มต้นธุรกิจรีสอร์ทน็อคดาวน์ ขนาดเล็ก Unwind Series คือคำตอบที่ถูกออกแบบมาภายใต้แนวคิดให้บ้านทุกหลัง “อยู่จริงได้...และใช้ชีวิตได้ดีจริง” โดยไม่ต้องแลกด้วยความปวดหัวจากการก่อสร้าง แบบเดิมๆ"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "ที่ ",
+              {
+                "text": "Clay and Stone",
+                "href": "",
+                "internal": true
+              },
+              " เราเชื่อว่าบ้านคือส่วนผสมของสุนทรียภาพและการใช้งานที่ลงตัว เราจึงตั้งใจนำเสนอแบบบ้านน็อคดาวน์ สไตล์รีสอร์ท ที่มีความโดดเด่นด้านสถาปัตยกรรม พร้อมทีมงานมืออาชีพที่คอยให้คำปรึกษาเพื่อให้บ้านในฝันของคุณสอดคล้องกับสภาพที่ดินและ งบประมาณอย่างคุ้มค่าที่สุด"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "หากคุณพร้อมที่จะเปลี่ยนที่ดินว่างเปล่าให้กลายเป็นพื้นที่พักผ่อนระดับพรีเมียม ให้ Clay and Stone ดูแลคุณตั้งแต่การออกแบบไปจนถึง การติดตั้งที่สมบูรณ์แบบ",
+              {
+                "text": "ติดต่อทีม Clay & Stone วันนี้",
+                "href": "contact",
+                "internal": true
+              }
+            ]
+          }
+        ],
+        "en": [
+          {
+            "t": "p",
+            "parts": [
+              "Are you thinking of building a new house? This era tells us that there are a lot of interesting options, especially the trend of building finished houses, without having to wait for years like traditional brick masonry houses. One of the most popular questions that many people wonder a lot when searching for information is “What is the difference between a modular house and a knockdown house?” The exterior also looks similar, it's the same prefabricated house. So what's the difference? Which one to choose will be the most profitable and suitable for us?"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "In this article, Clay & Stone will take everyone on an easy to understand look at how modular homes and knockdown homes differ, who each is suitable for, and what to look out for before making a decision."
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s1",
+            "text": "4 Resort Style Knockdown House Ideas From The Unwind Series"
+          },
+          {
+            "t": "p",
+            "parts": [
+              {
+                "text": "Unwind Series",
+                "href": "homes/unwind-series",
+                "internal": true
+              },
+              " Designed so that the house is not just “built quickly”, but a space that you want to return to... On a daily basis, all 4 types of knockdown houses can be practically adapted as a private residence, garden house or even made into a small resort."
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s2",
+            "text": "1) Standard Type: Simple but perfect for a private holiday"
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a099477cef91fd425327600_1.webp",
+            "alt": ""
+          },
+          {
+            "t": "p",
+            "parts": [
+              "For those looking for a small knockdown home that feels peaceful and private, the Standard Type is the perfect answer, with an accentuated design. Minimalism cuts out the unnecessary, leaving only practical functions. Compact space, ideal for a holiday home or a private retreat corner where you can fully return to “yourself”."
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s3",
+            "text": "2) Loft Type: Increase the living dimension with high frost design, airy, comfortable"
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a099488b1989f88efdfe9d6_2.webp",
+            "alt": ""
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Loft Type is ideal for people who like the feeling of “breathing space”. Thanks to the high ceiling design, it allows the interior to look more airy, open and comfortable. Natural light has good access, allowing the interior atmosphere to change according to the time of day. Ideal for a holiday home or a house where Want to create a special feeling like staying at a resort every time you return."
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s4",
+            "text": "3) 1 Bed 2 Bath: clearly proportioned, accommodates resort use"
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a099497de3395691da2db36_3.webp",
+            "alt": ""
+          },
+          {
+            "t": "p",
+            "parts": [
+              "For those looking to elevate their living experience or plan to upgrade to a knockdown home, this Type Resort is designed with 1 bedroom and 2 bathrooms, allowing for a more convenient and proportionate use, perfect for accommodating guests or creating a resort-level feel. Premium that offers both privacy and comfort in every use"
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s5",
+            "text": "4) 2 Bed 2 Bath: Small family home in a cozy atmosphere"
+          },
+          {
+            "t": "img",
+            "src": "https://cdn.prod.website-files.com/6a09582bef83c88724230a19/6a0994a3f1a88a8406e68737_4.webp",
+            "alt": ""
+          },
+          {
+            "t": "p",
+            "parts": [
+              "If you want to have a home where you can spend time with your family, 2 Bed 2 Bath is the perfect choice. With the space allocated to two bedrooms, it is ideal for living together. Whether it is a holiday retreat, a second home or a resort, this house will become a place of good memories that everyone can always spend together."
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s6",
+            "text": "Does Baan Knockdown Resort tolerate? How long does it last?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Modern knockdown houses are no longer “temporary homes”. If they are designed and manufactured to the right standards, quality is guaranteed. ",
+              {
+                "text": "Actual project From Clay and Stone",
+                "href": "projects",
+                "internal": true
+              }
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s7",
+            "text": "Unwind Series opts for:"
+          },
+          {
+            "t": "ul",
+            "items": [
+              {
+                "parts": [
+                  "Standard steel construction. Moh. WITH ANTI-RUST SYSTEM"
+                ]
+              },
+              {
+                "parts": [
+                  "Tight floor frame, no bending, no noise"
+                ]
+              },
+              {
+                "parts": [
+                  "Walls and insulation provide real comfort"
+                ]
+              },
+              {
+                "parts": [
+                  "Roofing and exterior materials designed for long-term use"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Simply put, “Think about living, not just set a show” to keep your Knockdown Resort beautiful and durable for decades."
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s8",
+            "text": "How much does Baan Knockdown Style Resort cost?"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Resort-style knockdown homes from the Unwind Series have an estimated starting price of THB 830,000 - THB 2,660,000, depending on the layout, size and allocation of internal functions. With a clear price structure from the start, it allows you to plan your budget with confidence. Risk of escalating costs and make decisions easier in the long run (details of each can be found on the website)."
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s9",
+            "text": "Choosing a resort knockdown house is worth more than you think."
+          },
+          {
+            "t": "p",
+            "parts": [
+              "For investors or business owners looking to start a place to stay, Knockdown House is the right choice for these reasons."
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Sensitive Payback:"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "The construction period is very fast. Compared to stucco masonry construction, you can be open to guests and start making money. several times faster"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "100% cost control:"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "No more problems with “late statements”. Don't worry about uncontrollable labor prices or building material prices. THAT FLUCTUATES ALL THE TIME"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "High Flexibility:"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "This is the best advantage if you want to modify your business plan or change your location in the future. Resort Knockdown can be immediately disassembled and moved to a new piece of land, without losing the value of an empty house like a typical permanent building."
+            ]
+          },
+          {
+            "t": "h2",
+            "id": "s10",
+            "text": "A vacation home that is “easy to start and finish in one place”"
+          },
+          {
+            "t": "p",
+            "parts": [
+              "Choosing a Knockdown Home is not just about “building fast”, it's about choosing peace of mind from start to finish. It's a matter of time, budget and quality of work. Whether you're looking for a private vacation retreat or are planning to start a knockdown resort business, the small Unwind Series is the answer designed under the concept of “living... And live really well,” without in exchange for construction headaches. Conventional"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "which ",
+              {
+                "text": "Clay and Stone",
+                "href": "",
+                "internal": true
+              },
+              " We believe that homes are the perfect blend of aesthetics and functionality, so we aim to offer a resort style knockdown home design that is architecturally distinctive, with a professional team on hand to consult to ensure your dream home is in line with the land conditions and Budget in the best possible way"
+            ]
+          },
+          {
+            "t": "p",
+            "parts": [
+              "If you're ready to turn a vacant lot into a premium retreat, let Clay and Stone take care of you from design to Perfect installation ",
+              {
+                "text": "Contact the Clay & Stone Team Today",
+                "href": "contact",
+                "internal": true
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -181,6 +181,7 @@ const compareRoot = document.querySelector('[data-cmp]');
 if (compareRoot) import('./compare.js').then((m) => m.initCompare(compareRoot));
 
 if (document.body.classList.contains('page-knowledge')) import('./knowledge.js').then((m) => m.initKnowledge(document.body));
+if (document.body.classList.contains('page-article')) import('./article.js').then((m) => m.initArticle(document.body));
 
 // Projects page: design filter and photo viewer.
 const projectsRoot = document.querySelector('[data-projects]');

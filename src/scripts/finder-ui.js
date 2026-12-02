@@ -7,6 +7,11 @@
 // - Auto-advance happens only after a pointer click, never on keyboard selection
 //   (arrow keys change the radio and must not jump to the next question).
 // - The live match count is an aria-live region; results receive focus.
+//
+// On the Home Finder page (data.syncUrl) the answers are kept in the address
+// (#use=…&space=…&budget=…), so a results view can be bookmarked or shared and is
+// restored on load; data.share adds a "Copy link" button. With two or more results,
+// a link opens them side by side on the Compare page (#m=id,id).
 import { recommend } from './finder-engine.js';
 import { track } from './track.js';
 
@@ -124,7 +129,27 @@ export function initFinder(root) {
     return node;
   }
 
-  function renderResults() {
+  // Answers <-> address (page only). Unknown keys and values are ignored, so ordinary
+  // in-page anchors such as #how never restore anything.
+  const clearHash = () => { if (data.syncUrl && location.hash) history.replaceState(null, '', location.pathname + location.search); };
+  function restore() {
+    const p = new URLSearchParams(location.hash.slice(1));
+    let any = false;
+    for (const q of questions) {
+      const input = [...q.querySelectorAll('input')].find((x) => x.value === p.get(q.dataset.q));
+      if (input) { input.checked = true; any = true; }
+    }
+    if (!any) return false;
+    updateLive();
+    const first = questions.findIndex((q, i) => !answered(i) && !optional(i));
+    if (first !== -1) { reached = first; show(first); return true; }
+    reached = questions.length - 1;
+    show(reached);
+    renderResults({ restored: true });
+    return true;
+  }
+
+  function renderResults({ restored = false } = {}) {
     const a = answers();
     const r = recommend(models, finder, a, lang);
     // Answers recap: plain text, each answer is an inline button back to its step.
@@ -135,6 +160,13 @@ export function initFinder(root) {
     const n = r.matches.length;
     const title = n === 1 ? i18n.results_one : fill(i18n.results_many, { n });
     const notes = [...r.notes, data.alwaysNote].filter(Boolean);
+    const shownIds = (n ? r.matches : r.close).map((x) => x.model.id);
+    const compare = shownIds.length > 1 && data.compareHref
+      ? `<a class="btn btn--line btn--rect btn--sm" href="${esc(data.compareHref)}#m=${shownIds.map(encodeURIComponent).join(',')}" data-track="click_compare">${esc(fill(i18n.compare_n, { n: shownIds.length }))} ${ICON.arrow}</a>`
+      : '';
+    const share = data.share && navigator.clipboard
+      ? `<button type="button" class="finder__skip" data-share>${esc(i18n.share)}</button><span class="results__copied" role="status" data-share-status></span>`
+      : '';
     const consult = `<div class="results__consult">
         <h3 class="results__title">${esc(data.noMatch.title)}</h3>
         <p>${esc(data.noMatch.text)}</p>
@@ -154,8 +186,10 @@ export function initFinder(root) {
       <div class="results__list" data-results-list></div>
       ${notes.length ? `<div class="results__notes">${notes.map((x) => `<p>${esc(x)}</p>`).join('')}</div>` : ''}
       <div class="results__foot">
+        ${compare}
         <button type="button" class="finder__back" data-edit="0">${esc(i18n.edit)}</button>
         <button type="button" class="finder__skip" data-restart>${esc(i18n.restart)}</button>
+        ${share}
       </div>`;
     const list = resultsEl.querySelector('[data-results-list]');
     const shown = n ? r.matches : r.close;
@@ -165,12 +199,16 @@ export function initFinder(root) {
     form.hidden = true;
     resultsEl.hidden = false;
     section.classList.add('is-results');
+    if (data.syncUrl) history.replaceState(null, '', `#${new URLSearchParams(a)}`);
+    // A restored (shared) result is shown in place: no focus jump, no scroll, no event.
+    if (restored) return;
     resultsEl.focus({ preventScroll: true });
     resultsEl.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
     track('complete_home_finder', { matches: r.matches.map((x) => x.model.id).join(',') || 'none' });
   }
 
   function backToForm(i) {
+    clearHash();
     resultsEl.hidden = true;
     form.hidden = false;
     section.classList.remove('is-results');
@@ -180,6 +218,13 @@ export function initFinder(root) {
   resultsEl.addEventListener('click', (e) => {
     const edit = e.target.closest('[data-edit]');
     if (edit) { backToForm(Number(edit.dataset.edit)); return; }
+    if (e.target.closest('[data-share]')) {
+      const status = resultsEl.querySelector('[data-share-status]');
+      navigator.clipboard.writeText(location.href)
+        .then(() => { status.textContent = i18n.copied; track('share_home_finder'); })
+        .catch(() => { status.textContent = location.href; });
+      return;
+    }
     if (e.target.closest('[data-restart]')) {
       form.reset();
       reached = 0;
@@ -188,6 +233,8 @@ export function initFinder(root) {
     }
   });
 
-  updateLive();
-  show(0);
+  if (!(data.syncUrl && location.hash && restore())) {
+    updateLive();
+    show(0);
+  }
 }
